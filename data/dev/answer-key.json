@@ -2499,23 +2499,11 @@
   {
    "kind": "issued-before-collected",
    "group": "error",
-   "patient": "22c4e5cb-e3f1-bf3b-f24d-6299034f6fe6",
-   "record_ids": [
-    "22c4e5cb-e3f1-bf3b-a46f-1ccd8fcc8004"
-   ],
-   "note": "Erythrocytes [#/volume] in Blood by Automated count: issued is now 2024-06-25",
-   "variant": "",
-   "copies": {},
-   "also_changed": []
-  },
-  {
-   "kind": "issued-before-collected",
-   "group": "error",
    "patient": "2ac6008b-3013-9f57-1a9a-ff37c61a0ff8",
    "record_ids": [
-    "2ac6008b-3013-9f57-d097-e8829984d5d4"
+    "2ac6008b-3013-9f57-404b-77d2439b08a3"
    ],
-   "note": "Cholesterol [Mass/volume] in Serum or Plasma: issued is now 1983-06-30",
+   "note": "Erythrocyte [DistWidth] in Blood by Automated count: issued is now 1983-08-02",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -2525,9 +2513,9 @@
    "group": "error",
    "patient": "09ce6a01-8525-69d8-df99-911c150be7d2",
    "record_ids": [
-    "09ce6a01-8525-69d8-2cba-02fb6af98b19"
+    "09ce6a01-8525-69d8-5e1c-f44245f97af2"
    ],
-   "note": "Platelets [#/volume] in Blood by Automated count: issued is now 2018-10-20",
+   "note": "Platelet [Entitic mean volume] in Blood by Automated count: issued is now 2018-11-16",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -2537,9 +2525,9 @@
    "group": "error",
    "patient": "2cd35cd0-964a-f4f0-a928-3252c9bbcb23",
    "record_ids": [
-    "2cd35cd0-964a-f4f0-82e2-22141e555eca"
+    "2cd35cd0-964a-f4f0-ddbd-ca8e57182dc1"
    ],
-   "note": "MCH [Entitic mass] by Automated count: issued is now 2017-03-05",
+   "note": "Platelets [#/volume] in Blood by Automated count: issued is now 2022-03-11",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -2549,21 +2537,9 @@
    "group": "error",
    "patient": "9afa5105-0e7c-10dc-060d-fa18f1f5ecc9",
    "record_ids": [
-    "9afa5105-0e7c-10dc-1953-4f0c4b4d1cd7"
+    "9afa5105-0e7c-10dc-17f1-bb044de4ecdb"
    ],
-   "note": "Hematocrit [Volume Fraction] of Blood by Automated count: issued is now 2012-05-28",
-   "variant": "",
-   "copies": {},
-   "also_changed": []
-  },
-  {
-   "kind": "issued-before-collected",
-   "group": "error",
-   "patient": "b0e4980c-40a9-787d-feb7-05d07acd7923",
-   "record_ids": [
-    "b0e4980c-40a9-787d-3d2f-0e0d213cada1"
-   ],
-   "note": "Hemoglobin [Mass/volume] in Blood: issued is now 2024-09-04",
+   "note": "MCV [Entitic mean volume] in Red Blood Cells by Automated count: issued is now 2015-05-28",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -2573,9 +2549,9 @@
    "group": "error",
    "patient": "87272e64-663f-cbcb-f4f8-e1adc305cbb5",
    "record_ids": [
-    "87272e64-663f-cbcb-e79b-728cafa8edbc"
+    "87272e64-663f-cbcb-7bbd-6473a1b8ef05"
    ],
-   "note": "Albumin [Mass/volume] in Serum or Plasma: issued is now 2016-01-18",
+   "note": "Bilirubin.total [Mass/volume] in Serum or Plasma: issued is now 2016-06-20",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -2585,21 +2561,9 @@
    "group": "error",
    "patient": "ba5880f0-4a2c-b4ce-fbc9-32deef27017f",
    "record_ids": [
-    "ba5880f0-4a2c-b4ce-dc85-39da2ded5793"
+    "ba5880f0-4a2c-b4ce-8d1b-9a542e97306e"
    ],
-   "note": "Cholesterol [Mass/volume] in Serum or Plasma: issued is now 2023-10-21",
-   "variant": "",
-   "copies": {},
-   "also_changed": []
-  },
-  {
-   "kind": "issued-before-collected",
-   "group": "error",
-   "patient": "ebaf0266-f45b-bceb-cc88-8e259010cdd8",
-   "record_ids": [
-    "ebaf0266-f45b-bceb-36d2-be977d7dffd8"
-   ],
-   "note": "MCV [Entitic mean volume] in Red Blood Cells by Automated count: issued is now 2021-04-15",
+   "note": "Sodium [Moles/volume] in Blood: issued is now 2024-07-05",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -2609,9 +2573,45 @@
    "group": "error",
    "patient": "7aec4edb-18df-6e7d-c985-7aca09469bcc",
    "record_ids": [
-    "7aec4edb-18df-6e7d-4d50-2271c987309e"
+    "7aec4edb-18df-6e7d-0d3e-3885f847d175"
    ],
-   "note": "Hemoglobin [Mass/volume] in Blood: issued is now 2023-04-03",
+   "note": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay: issued is now 2021-07-19",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "issued-before-collected",
+   "group": "error",
+   "patient": "d3a69e08-ac0f-873b-3a6f-2789982b614e",
+   "record_ids": [
+    "d3a69e08-ac0f-873b-d67f-ea275f33b54a"
+   ],
+   "note": "Cholesterol [Mass/volume] in Serum or Plasma: issued is now 2020-12-27",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "issued-before-collected",
+   "group": "error",
+   "patient": "53c8be3f-0ab1-4bc7-b75b-c48e6ab17a1b",
+   "record_ids": [
+    "53c8be3f-0ab1-4bc7-a657-ae923511b4ad"
+   ],
+   "note": "MCV [Entitic mean volume] in Red Blood Cells by Automated count: issued is now 2024-07-25",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "issued-before-collected",
+   "group": "error",
+   "patient": "68f303dc-50ec-944e-68c5-b1877638b45d",
+   "record_ids": [
+    "68f303dc-50ec-944e-71c4-5761bcf8b085"
+   ],
+   "note": "Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma: issued is now 2021-02-28",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -3891,23 +3891,11 @@
   {
    "kind": "unit-wrong-scale",
    "group": "error",
-   "patient": "d3a69e08-ac0f-873b-3a6f-2789982b614e",
-   "record_ids": [
-    "d3a69e08-ac0f-873b-70dc-4880438f0fd3"
-   ],
-   "note": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay: 88.19 mg/dL relabelled g/dL",
-   "variant": "",
-   "copies": {},
-   "also_changed": []
-  },
-  {
-   "kind": "unit-wrong-scale",
-   "group": "error",
    "patient": "2f29008e-a4d1-a128-2793-0d0192de689d",
    "record_ids": [
-    "2f29008e-a4d1-a128-d734-f3a5da69c142"
+    "2f29008e-a4d1-a128-d7bf-38d4ebe663a1"
    ],
-   "note": "Creatinine [Mass/volume] in Blood: 1.13 mg/dL relabelled g/dL",
+   "note": "Cholesterol in HDL [Mass/volume] in Serum or Plasma: 54.13 mg/dL relabelled g/dL",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -3917,9 +3905,9 @@
    "group": "error",
    "patient": "b6019802-f0e6-2238-d002-027721b1a40f",
    "record_ids": [
-    "b6019802-f0e6-2238-d8e1-af9fee7d778f"
+    "b6019802-f0e6-2238-249f-b891ea448c2b"
    ],
-   "note": "Hemoglobin [Mass/volume] in Blood: 13.95 g/dL relabelled mg/dL",
+   "note": "Hemoglobin [Mass/volume] in Blood: 15.81 g/dL relabelled mg/dL",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -3929,9 +3917,9 @@
    "group": "error",
    "patient": "52241f69-7b1b-5fdd-f2fd-9050f583b3ac",
    "record_ids": [
-    "52241f69-7b1b-5fdd-d138-6afbcffacede"
+    "52241f69-7b1b-5fdd-0c03-7c1fa01fc6ae"
    ],
-   "note": "Bilirubin.total [Mass/volume] in Serum or Plasma: 0.4 mg/dL relabelled g/dL",
+   "note": "Bilirubin.total [Mass/volume] in Serum or Plasma: 0.6 mg/dL relabelled g/dL",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -3941,9 +3929,21 @@
    "group": "error",
    "patient": "dfc7572a-f352-1313-ff0a-9bc88843b676",
    "record_ids": [
-    "dfc7572a-f352-1313-6f4b-ee169e7dc4d1"
+    "dfc7572a-f352-1313-65a3-3e740fbde118"
    ],
-   "note": "Albumin [Mass/volume] in Serum or Plasma: 4.52 g/dL relabelled mg/dL",
+   "note": "Bilirubin.total [Mass/volume] in Serum or Plasma: 7.5 mg/dL relabelled g/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-scale",
+   "group": "error",
+   "patient": "5c8af563-da3b-ca70-0e11-7c5988a94941",
+   "record_ids": [
+    "5c8af563-da3b-ca70-94b3-9b642d341aff"
+   ],
+   "note": "Glucose [Mass/volume] in Urine by Test strip: 13.27 mg/dL relabelled g/dL",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -4516,15 +4516,15 @@
   {
    "kind": "corrected-result",
    "group": "trap",
-   "patient": "f694f8c1-f6ab-df13-d694-0f9e8e0541cb",
+   "patient": "6fcd8f32-f3be-2596-05b9-fe6908203cde",
    "record_ids": [
-    "f694f8c1-f6ab-df13-36d2-227476c7bbf1",
-    "f694f8c1-f6ab-df13-90c7-ee75be6ae234"
+    "6fcd8f32-f3be-2596-0912-2b3b5224ec37",
+    "6fcd8f32-f3be-2596-90c7-ee75be6ae234"
    ],
-   "note": "MCH [Entitic mass] by Automated count: corrected a day later",
+   "note": "Leukocytes [#/volume] in Blood by Automated count: corrected a day later",
    "variant": "",
    "copies": {
-    "f694f8c1-f6ab-df13-90c7-ee75be6ae234": "f694f8c1-f6ab-df13-36d2-227476c7bbf1"
+    "6fcd8f32-f3be-2596-90c7-ee75be6ae234": "6fcd8f32-f3be-2596-0912-2b3b5224ec37"
    },
    "also_changed": []
   },
@@ -4608,13 +4608,13 @@
    "group": "trap",
    "patient": "45cbf2e2-4f7b-9a57-5bc1-b602d3155980",
    "record_ids": [
-    "45cbf2e2-4f7b-9a57-8b55-249b721e37f8",
+    "45cbf2e2-4f7b-9a57-2547-49dc35ccc835",
     "45cbf2e2-4f7b-9a57-be5a-5d4870c3f59f"
    ],
-   "note": "Hemoglobin [Mass/volume] in Blood: corrected a day later",
+   "note": "Platelets [#/volume] in Blood by Automated count: corrected a day later",
    "variant": "",
    "copies": {
-    "45cbf2e2-4f7b-9a57-be5a-5d4870c3f59f": "45cbf2e2-4f7b-9a57-8b55-249b721e37f8"
+    "45cbf2e2-4f7b-9a57-be5a-5d4870c3f59f": "45cbf2e2-4f7b-9a57-2547-49dc35ccc835"
    },
    "also_changed": []
   },
@@ -5869,9 +5869,9 @@
    "group": "trap",
    "patient": "e606c1ca-444f-1916-c7f6-626700e82dc2",
    "record_ids": [
-    "e606c1ca-444f-1916-d5ae-9323b50c575d"
+    "e606c1ca-444f-1916-bf36-e46e6964e285"
    ],
-   "note": "Hematocrit [Volume Fraction] of Blood by Automated count: issued is now 2026-12-31",
+   "note": "Hematocrit [Volume Fraction] of Blood by Automated count: issued is now 2021-01-14",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -6603,15 +6603,30 @@
   {
    "kind": "repeat-test-same-value",
    "group": "trap",
-   "patient": "5fa7870f-a9d2-bdec-2984-932443f74363",
+   "patient": "45cbf2e2-4f7b-9a57-5bc1-b602d3155980",
    "record_ids": [
-    "5fa7870f-a9d2-bdec-890b-c44e2103bc98",
-    "5fa7870f-a9d2-bdec-aa98-22d001a4e584"
+    "45cbf2e2-4f7b-9a57-1269-6bf6ef3457fd",
+    "45cbf2e2-4f7b-9a57-aa98-22d001a4e584"
    ],
-   "note": "Hematocrit [Volume Fraction] of Blood by Automated count: repeated six hours later",
+   "note": "Platelet [Entitic mean volume] in Blood by Automated count: repeated six hours later",
    "variant": "",
    "copies": {
-    "5fa7870f-a9d2-bdec-aa98-22d001a4e584": "5fa7870f-a9d2-bdec-890b-c44e2103bc98"
+    "45cbf2e2-4f7b-9a57-aa98-22d001a4e584": "45cbf2e2-4f7b-9a57-1269-6bf6ef3457fd"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "repeat-test-same-value",
+   "group": "trap",
+   "patient": "5fa7870f-a9d2-bdec-2984-932443f74363",
+   "record_ids": [
+    "5fa7870f-a9d2-bdec-ce8c-92f5274bd2fb",
+    "5fa7870f-a9d2-bdec-8ddc-dca9129032b1"
+   ],
+   "note": "Platelets [#/volume] in Blood by Automated count: repeated six hours later",
+   "variant": "",
+   "copies": {
+    "5fa7870f-a9d2-bdec-8ddc-dca9129032b1": "5fa7870f-a9d2-bdec-ce8c-92f5274bd2fb"
    },
    "also_changed": []
   },
@@ -6621,57 +6636,42 @@
    "patient": "afddf110-c0c1-2f31-5236-c203707fb061",
    "record_ids": [
     "afddf110-c0c1-2f31-4702-e67ce941532c",
-    "afddf110-c0c1-2f31-8ddc-dca9129032b1"
+    "afddf110-c0c1-2f31-8d3f-4e0ef665ac33"
    ],
    "note": "Hemoglobin [Mass/volume] in Blood: repeated six hours later",
    "variant": "",
    "copies": {
-    "afddf110-c0c1-2f31-8ddc-dca9129032b1": "afddf110-c0c1-2f31-4702-e67ce941532c"
+    "afddf110-c0c1-2f31-8d3f-4e0ef665ac33": "afddf110-c0c1-2f31-4702-e67ce941532c"
    },
    "also_changed": []
   },
   {
    "kind": "repeat-test-same-value",
    "group": "trap",
-   "patient": "53c8be3f-0ab1-4bc7-b75b-c48e6ab17a1b",
+   "patient": "2b6af6dc-0aaa-7fe9-7c68-1dff6270fd01",
    "record_ids": [
-    "53c8be3f-0ab1-4bc7-268f-74b0b533a2c4",
-    "53c8be3f-0ab1-4bc7-8d3f-4e0ef665ac33"
+    "2b6af6dc-0aaa-7fe9-1219-b373576884d4",
+    "2b6af6dc-0aaa-7fe9-8717-427def956c0d"
    ],
    "note": "Erythrocytes [#/volume] in Blood by Automated count: repeated six hours later",
    "variant": "",
    "copies": {
-    "53c8be3f-0ab1-4bc7-8d3f-4e0ef665ac33": "53c8be3f-0ab1-4bc7-268f-74b0b533a2c4"
+    "2b6af6dc-0aaa-7fe9-8717-427def956c0d": "2b6af6dc-0aaa-7fe9-1219-b373576884d4"
    },
    "also_changed": []
   },
   {
    "kind": "repeat-test-same-value",
    "group": "trap",
-   "patient": "fe27e1ff-d2a7-4681-6f1a-c62497382abc",
+   "patient": "f3c3060a-598e-6f3c-94c6-88165dbc4508",
    "record_ids": [
-    "fe27e1ff-d2a7-4681-0df5-597a8b9404f8",
-    "fe27e1ff-d2a7-4681-8717-427def956c0d"
-   ],
-   "note": "Erythrocytes [#/volume] in Blood by Automated count: repeated six hours later",
-   "variant": "",
-   "copies": {
-    "fe27e1ff-d2a7-4681-8717-427def956c0d": "fe27e1ff-d2a7-4681-0df5-597a8b9404f8"
-   },
-   "also_changed": []
-  },
-  {
-   "kind": "repeat-test-same-value",
-   "group": "trap",
-   "patient": "19315315-a3a9-f775-42bf-895966389f3e",
-   "record_ids": [
-    "19315315-a3a9-f775-3b54-21e64484364c",
-    "19315315-a3a9-f775-9602-ea9fc9aa3b47"
+    "f3c3060a-598e-6f3c-c016-a99d96530b17",
+    "f3c3060a-598e-6f3c-9602-ea9fc9aa3b47"
    ],
    "note": "Leukocytes [#/volume] in Blood by Automated count: repeated six hours later",
    "variant": "",
    "copies": {
-    "19315315-a3a9-f775-9602-ea9fc9aa3b47": "19315315-a3a9-f775-3b54-21e64484364c"
+    "f3c3060a-598e-6f3c-9602-ea9fc9aa3b47": "f3c3060a-598e-6f3c-c016-a99d96530b17"
    },
    "also_changed": []
   },
@@ -6708,30 +6708,30 @@
   {
    "kind": "repeat-test-same-value",
    "group": "trap",
-   "patient": "2619fb0c-c6c5-04d3-e5a3-6ac971ba5bb1",
+   "patient": "b0e4980c-40a9-787d-feb7-05d07acd7923",
    "record_ids": [
-    "2619fb0c-c6c5-04d3-4936-fbdd674da808",
-    "2619fb0c-c6c5-04d3-a466-57fc4707efca"
+    "b0e4980c-40a9-787d-3d2f-0e0d213cada1",
+    "b0e4980c-40a9-787d-a466-57fc4707efca"
    ],
-   "note": "Leukocytes [#/volume] in Blood by Automated count: repeated six hours later",
+   "note": "Hemoglobin [Mass/volume] in Blood: repeated six hours later",
    "variant": "",
    "copies": {
-    "2619fb0c-c6c5-04d3-a466-57fc4707efca": "2619fb0c-c6c5-04d3-4936-fbdd674da808"
+    "b0e4980c-40a9-787d-a466-57fc4707efca": "b0e4980c-40a9-787d-3d2f-0e0d213cada1"
    },
    "also_changed": []
   },
   {
    "kind": "repeat-test-same-value",
    "group": "trap",
-   "patient": "5c8af563-da3b-ca70-0e11-7c5988a94941",
+   "patient": "2619fb0c-c6c5-04d3-e5a3-6ac971ba5bb1",
    "record_ids": [
-    "5c8af563-da3b-ca70-5faf-d0805782451d",
-    "5c8af563-da3b-ca70-9384-27c5ae81a466"
+    "2619fb0c-c6c5-04d3-5d30-c8b365413e4d",
+    "2619fb0c-c6c5-04d3-9384-27c5ae81a466"
    ],
-   "note": "Leukocytes [#/volume] in Blood by Automated count: repeated six hours later",
+   "note": "Erythrocyte [DistWidth] in Blood by Automated count: repeated six hours later",
    "variant": "",
    "copies": {
-    "5c8af563-da3b-ca70-9384-27c5ae81a466": "5c8af563-da3b-ca70-5faf-d0805782451d"
+    "2619fb0c-c6c5-04d3-9384-27c5ae81a466": "2619fb0c-c6c5-04d3-5d30-c8b365413e4d"
    },
    "also_changed": []
   },
@@ -6822,25 +6822,11 @@
   {
    "kind": "rounded-bmi",
    "group": "trap",
-   "patient": "68f303dc-50ec-944e-68c5-b1877638b45d",
-   "record_ids": [
-    "68f303dc-50ec-944e-f53f-6a27976ed30a",
-    "68f303dc-50ec-944e-e92d-ff6616e7f4c6",
-    "68f303dc-50ec-944e-8ae7-e08b9195d641"
-   ],
-   "note": "BMI 27.58 rounded to 28",
-   "variant": "",
-   "copies": {},
-   "also_changed": []
-  },
-  {
-   "kind": "rounded-bmi",
-   "group": "trap",
    "patient": "35854998-9edf-5cbc-13cc-c5d44c9d714b",
    "record_ids": [
-    "35854998-9edf-5cbc-05ed-a3a29a6801a9",
-    "35854998-9edf-5cbc-1be6-9b7250e9fb7b",
-    "35854998-9edf-5cbc-b03b-69175ea04141"
+    "35854998-9edf-5cbc-e351-7ad0924fcdf2",
+    "35854998-9edf-5cbc-93ee-eeffc28f5daa",
+    "35854998-9edf-5cbc-b1f8-6e071d2e0c80"
    ],
    "note": "BMI 14.76 rounded to 15",
    "variant": "",
@@ -6852,11 +6838,11 @@
    "group": "trap",
    "patient": "ac8422ce-aa95-506a-a234-8a2c8219129c",
    "record_ids": [
-    "ac8422ce-aa95-506a-ef6a-a60dc90f213c",
-    "ac8422ce-aa95-506a-0abe-a030db74993d",
-    "ac8422ce-aa95-506a-e498-2ac675182b32"
+    "ac8422ce-aa95-506a-c22c-7a1d86acb853",
+    "ac8422ce-aa95-506a-8b7a-2f100ee5cfb6",
+    "ac8422ce-aa95-506a-63ee-1fc2b790a997"
    ],
-   "note": "BMI 30.24 rounded to 30",
+   "note": "BMI 28.86 rounded to 29",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -6871,6 +6857,20 @@
     "6d051dff-95b9-1073-41e2-acd980c40f73"
    ],
    "note": "BMI 28.31 rounded to 28",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "rounded-bmi",
+   "group": "trap",
+   "patient": "0f55a9fd-1c5a-a00f-f460-3a57689dbd65",
+   "record_ids": [
+    "0f55a9fd-1c5a-a00f-4651-83ac8b2a15a8",
+    "0f55a9fd-1c5a-a00f-da20-099458c5b2f7",
+    "0f55a9fd-1c5a-a00f-bdb1-9eb42a5b5b67"
+   ],
+   "note": "BMI 30.56 rounded to 31",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -7178,15 +7178,30 @@
   {
    "kind": "twins",
    "group": "trap",
-   "patient": "ad0878f1-e294-679f-6325-a165d4f26378",
+   "patient": "f694f8c1-f6ab-df13-d694-0f9e8e0541cb",
    "record_ids": [
-    "ad0878f1-e294-679f-6325-a165d4f26378",
-    "ad0878f1-e294-679f-b3b4-51da15380d3e"
+    "f694f8c1-f6ab-df13-d694-0f9e8e0541cb",
+    "f694f8c1-f6ab-df13-b3b4-51da15380d3e"
    ],
    "note": "twin added",
    "variant": "",
    "copies": {
-    "ad0878f1-e294-679f-b3b4-51da15380d3e": "ad0878f1-e294-679f-6325-a165d4f26378"
+    "f694f8c1-f6ab-df13-b3b4-51da15380d3e": "f694f8c1-f6ab-df13-d694-0f9e8e0541cb"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "twins",
+   "group": "trap",
+   "patient": "ad0878f1-e294-679f-6325-a165d4f26378",
+   "record_ids": [
+    "ad0878f1-e294-679f-6325-a165d4f26378",
+    "ad0878f1-e294-679f-b1ba-7b49dfd4afc8"
+   ],
+   "note": "twin added",
+   "variant": "",
+   "copies": {
+    "ad0878f1-e294-679f-b1ba-7b49dfd4afc8": "ad0878f1-e294-679f-6325-a165d4f26378"
    },
    "also_changed": []
   },
@@ -7196,12 +7211,12 @@
    "patient": "6b9b1aa6-7921-b8c7-36b0-9389d1b36a4c",
    "record_ids": [
     "6b9b1aa6-7921-b8c7-36b0-9389d1b36a4c",
-    "6b9b1aa6-7921-b8c7-b1ba-7b49dfd4afc8"
+    "6b9b1aa6-7921-b8c7-beca-be764e9776e1"
    ],
    "note": "twin added",
    "variant": "",
    "copies": {
-    "6b9b1aa6-7921-b8c7-b1ba-7b49dfd4afc8": "6b9b1aa6-7921-b8c7-36b0-9389d1b36a4c"
+    "6b9b1aa6-7921-b8c7-beca-be764e9776e1": "6b9b1aa6-7921-b8c7-36b0-9389d1b36a4c"
    },
    "also_changed": []
   },
@@ -7211,12 +7226,27 @@
    "patient": "6d797520-0444-be19-0a61-a2a0e593e559",
    "record_ids": [
     "6d797520-0444-be19-0a61-a2a0e593e559",
-    "6d797520-0444-be19-beca-be764e9776e1"
+    "6d797520-0444-be19-a840-061888a1c815"
    ],
    "note": "twin added",
    "variant": "",
    "copies": {
-    "6d797520-0444-be19-beca-be764e9776e1": "6d797520-0444-be19-0a61-a2a0e593e559"
+    "6d797520-0444-be19-a840-061888a1c815": "6d797520-0444-be19-0a61-a2a0e593e559"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "twins",
+   "group": "trap",
+   "patient": "22c4e5cb-e3f1-bf3b-f24d-6299034f6fe6",
+   "record_ids": [
+    "22c4e5cb-e3f1-bf3b-f24d-6299034f6fe6",
+    "22c4e5cb-e3f1-bf3b-9c36-39bb5039e245"
+   ],
+   "note": "twin added",
+   "variant": "",
+   "copies": {
+    "22c4e5cb-e3f1-bf3b-9c36-39bb5039e245": "22c4e5cb-e3f1-bf3b-f24d-6299034f6fe6"
    },
    "also_changed": []
   },
@@ -7226,72 +7256,42 @@
    "patient": "1362d3f3-1765-edd3-3a23-6117b11f9838",
    "record_ids": [
     "1362d3f3-1765-edd3-3a23-6117b11f9838",
-    "1362d3f3-1765-edd3-a840-061888a1c815"
+    "1362d3f3-1765-edd3-b430-7db7acecb889"
    ],
    "note": "twin added",
    "variant": "",
    "copies": {
-    "1362d3f3-1765-edd3-a840-061888a1c815": "1362d3f3-1765-edd3-3a23-6117b11f9838"
+    "1362d3f3-1765-edd3-b430-7db7acecb889": "1362d3f3-1765-edd3-3a23-6117b11f9838"
    },
    "also_changed": []
   },
   {
    "kind": "twins",
    "group": "trap",
-   "patient": "f3c3060a-598e-6f3c-94c6-88165dbc4508",
+   "patient": "19315315-a3a9-f775-42bf-895966389f3e",
    "record_ids": [
-    "f3c3060a-598e-6f3c-94c6-88165dbc4508",
-    "f3c3060a-598e-6f3c-9c36-39bb5039e245"
+    "19315315-a3a9-f775-42bf-895966389f3e",
+    "19315315-a3a9-f775-8df1-e35ee7e3fb61"
    ],
    "note": "twin added",
    "variant": "",
    "copies": {
-    "f3c3060a-598e-6f3c-9c36-39bb5039e245": "f3c3060a-598e-6f3c-94c6-88165dbc4508"
+    "19315315-a3a9-f775-8df1-e35ee7e3fb61": "19315315-a3a9-f775-42bf-895966389f3e"
    },
    "also_changed": []
   },
   {
    "kind": "twins",
    "group": "trap",
-   "patient": "45cbf2e2-4f7b-9a57-5bc1-b602d3155980",
+   "patient": "fe27e1ff-d2a7-4681-6f1a-c62497382abc",
    "record_ids": [
-    "45cbf2e2-4f7b-9a57-5bc1-b602d3155980",
-    "45cbf2e2-4f7b-9a57-b430-7db7acecb889"
+    "fe27e1ff-d2a7-4681-6f1a-c62497382abc",
+    "fe27e1ff-d2a7-4681-8359-14fe17a1a5dd"
    ],
    "note": "twin added",
    "variant": "",
    "copies": {
-    "45cbf2e2-4f7b-9a57-b430-7db7acecb889": "45cbf2e2-4f7b-9a57-5bc1-b602d3155980"
-   },
-   "also_changed": []
-  },
-  {
-   "kind": "twins",
-   "group": "trap",
-   "patient": "6fcd8f32-f3be-2596-05b9-fe6908203cde",
-   "record_ids": [
-    "6fcd8f32-f3be-2596-05b9-fe6908203cde",
-    "6fcd8f32-f3be-2596-8df1-e35ee7e3fb61"
-   ],
-   "note": "twin added",
-   "variant": "",
-   "copies": {
-    "6fcd8f32-f3be-2596-8df1-e35ee7e3fb61": "6fcd8f32-f3be-2596-05b9-fe6908203cde"
-   },
-   "also_changed": []
-  },
-  {
-   "kind": "twins",
-   "group": "trap",
-   "patient": "2b6af6dc-0aaa-7fe9-7c68-1dff6270fd01",
-   "record_ids": [
-    "2b6af6dc-0aaa-7fe9-7c68-1dff6270fd01",
-    "2b6af6dc-0aaa-7fe9-8359-14fe17a1a5dd"
-   ],
-   "note": "twin added",
-   "variant": "",
-   "copies": {
-    "2b6af6dc-0aaa-7fe9-8359-14fe17a1a5dd": "2b6af6dc-0aaa-7fe9-7c68-1dff6270fd01"
+    "fe27e1ff-d2a7-4681-8359-14fe17a1a5dd": "fe27e1ff-d2a7-4681-6f1a-c62497382abc"
    },
    "also_changed": []
   },
@@ -7389,7 +7389,7 @@
    "note": "INR 1.1 added",
    "variant": "",
    "copies": {
-    "19315315-a3a9-f775-b554-39a17c2d63e8": "19315315-a3a9-f775-46d9-ed3d2ea11ffb"
+    "19315315-a3a9-f775-b554-39a17c2d63e8": "19315315-a3a9-f775-e3e8-4c3843417e9c"
    },
    "also_changed": []
   },
@@ -7452,13 +7452,26 @@
   {
    "kind": "weight-in-pounds",
    "group": "trap",
+   "patient": "ebaf0266-f45b-bceb-cc88-8e259010cdd8",
+   "record_ids": [
+    "ebaf0266-f45b-bceb-1c01-f27751dc7a6f",
+    "ebaf0266-f45b-bceb-1743-ca2c39c9fbea"
+   ],
+   "note": "weight 5.7 kg written as 12.57 lb",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "weight-in-pounds",
+   "group": "trap",
    "patient": "bc579eef-40bd-2ff2-ab86-cb52ca3d2e23",
    "record_ids": [
-    "bc579eef-40bd-2ff2-5849-c38ecfe001cd",
-    "bc579eef-40bd-2ff2-a949-be21ef01e816",
-    "bc579eef-40bd-2ff2-3051-77379f74478a"
+    "bc579eef-40bd-2ff2-82f7-1a7f470b6dce",
+    "bc579eef-40bd-2ff2-b3e0-1011c1bbdd95",
+    "bc579eef-40bd-2ff2-44c5-2e98d897a849"
    ],
-   "note": "weight 81.9 kg written as 180.56 lb",
+   "note": "weight 87.6 kg written as 193.12 lb",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -7468,11 +7481,11 @@
    "group": "trap",
    "patient": "9cca2f05-673f-5c44-04ed-d6b1d3f4d3a2",
    "record_ids": [
-    "9cca2f05-673f-5c44-1131-80dd08494654",
-    "9cca2f05-673f-5c44-ad8f-7a14147dbb63",
-    "9cca2f05-673f-5c44-b129-a85791c31a2a"
+    "9cca2f05-673f-5c44-f292-fb9c7fbc3e95",
+    "9cca2f05-673f-5c44-a9f7-35819ef11df6",
+    "9cca2f05-673f-5c44-64d1-9cd42eeba066"
    ],
-   "note": "weight 31.8 kg written as 70.11 lb",
+   "note": "weight 42.3 kg written as 93.26 lb",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -7482,9 +7495,9 @@
    "group": "trap",
    "patient": "122377b4-0877-6592-b5e0-16f38980a0ae",
    "record_ids": [
-    "122377b4-0877-6592-e0b3-f95774a296bf",
-    "122377b4-0877-6592-34df-082ab3ebc74b",
-    "122377b4-0877-6592-06e8-5abc7c3de815"
+    "122377b4-0877-6592-8be4-f81f4a10be2a",
+    "122377b4-0877-6592-2616-115cdbc6bf9b",
+    "122377b4-0877-6592-4863-c3ae725d2408"
    ],
    "note": "weight 84.8 kg written as 186.95 lb",
    "variant": "",
@@ -7496,11 +7509,11 @@
    "group": "trap",
    "patient": "6759961f-4df5-b4fd-85bd-49b63ec3d450",
    "record_ids": [
-    "6759961f-4df5-b4fd-dbe3-bebb20e27179",
-    "6759961f-4df5-b4fd-c4da-28a438b172de",
-    "6759961f-4df5-b4fd-092a-1d8941e0718c"
+    "6759961f-4df5-b4fd-3dca-b00d43f6f252",
+    "6759961f-4df5-b4fd-6a46-52b548f53da2",
+    "6759961f-4df5-b4fd-b595-ed412afa0f4e"
    ],
-   "note": "weight 57.2 kg written as 126.1 lb",
+   "note": "weight 52.5 kg written as 115.74 lb",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -7510,10 +7523,10 @@
    "group": "trap",
    "patient": "8e8bf50f-1432-8aec-f6b1-5c7040b50ad6",
    "record_ids": [
-    "8e8bf50f-1432-8aec-30a7-44245bb896bc",
-    "8e8bf50f-1432-8aec-48e8-e273c3ce729f"
+    "8e8bf50f-1432-8aec-73ec-8414fbb2fa75",
+    "8e8bf50f-1432-8aec-43b2-6f4926cc2d1f"
    ],
-   "note": "weight 3.8 kg written as 8.38 lb",
+   "note": "weight 8.8 kg written as 19.4 lb",
    "variant": "",
    "copies": {},
    "also_changed": []
@@ -7554,20 +7567,6 @@
     "5fe693d3-5188-9355-efd3-362c11751770"
    ],
    "note": "weight 12.4 kg written as 27.34 lb",
-   "variant": "",
-   "copies": {},
-   "also_changed": []
-  },
-  {
-   "kind": "weight-in-pounds",
-   "group": "trap",
-   "patient": "0f55a9fd-1c5a-a00f-f460-3a57689dbd65",
-   "record_ids": [
-    "0f55a9fd-1c5a-a00f-66a7-e7e6c4f4edc9",
-    "0f55a9fd-1c5a-a00f-e4cd-477ca550a53f",
-    "0f55a9fd-1c5a-a00f-41f7-0792d4a1c9de"
-   ],
-   "note": "weight 83.2 kg written as 183.42 lb",
    "variant": "",
    "copies": {},
    "also_changed": []

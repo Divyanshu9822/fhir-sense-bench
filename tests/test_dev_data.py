@@ -109,3 +109,23 @@ def test_twins_share_a_birthday_but_not_a_name(planted):
     for first, second in planted("twins"):
         assert first["birthDate"] == second["birthDate"]
         assert first["name"][0]["given"] != second["name"][0]["given"]
+
+
+def test_believable_records_are_not_dated_in_the_future(planted):
+    spec = load_spec(ROOT / "spec")
+    fields = ("effectiveDateTime", "issued", "recordedDate", "authoredOn")
+    for trap in spec.traps:
+        for records in planted(trap):
+            for record in records:
+                assert all(record.get(field, "")[:10] <= "2026-12-01" for field in fields), trap
+
+
+def test_dose_units_do_not_reveal_planted_doses(clean):
+    doses = [
+        dose["doseQuantity"]
+        for record in clean.values()
+        for dosage in record.get("dosageInstruction", [])
+        for dose in dosage.get("doseAndRate", [])
+        if "doseQuantity" in dose
+    ]
+    assert sum("code" in dose for dose in doses) > 100
