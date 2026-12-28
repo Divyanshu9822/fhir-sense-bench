@@ -1,0 +1,111 @@
+"""Checks the published data itself, without using the code that planted the changes."""
+
+import json
+from collections import Counter
+from pathlib import Path
+
+import pytest
+
+from fhir_sense_bench.dataset import read_key, read_records
+from fhir_sense_bench.fhir import code_of, moment, text_of, value_of
+from fhir_sense_bench.spec import load_spec
+
+ROOT = Path(__file__).parents[1]
+DEV = ROOT / "data" / "dev"
+
+
+@pytest.fixture(scope="module")
+def clean():
+    return {record["id"]: record for record in read_records(DEV / "clean")}
+
+
+@pytest.fixture(scope="module")
+def changed():
+    return {record["id"]: record for record in read_records(DEV / "changed")}
+
+
+@pytest.fixture(scope="module")
+def changes():
+    return json.loads((DEV / "answer-key.json").read_text())["changes"]
+
+
+@pytest.fixture
+def planted(changes, changed):
+    def find(kind):
+        return [[changed[i] for i in c["record_ids"]] for c in changes if c["kind"] == kind]
+
+    return find
+
+
+def test_every_type_is_planted_ten_times(changes):
+    spec = load_spec(ROOT / "spec")
+    expected = dict.fromkeys([*spec.error_types, *spec.traps], 10)
+    assert Counter(c["kind"] for c in changes) == expected
+
+
+def test_every_difference_is_in_the_key(clean, changed):
+    different = {i for i, record in changed.items() if clean.get(i) != record}
+    assert different <= read_key(DEV).changed_records
+    assert clean.keys() <= changed.keys()
+
+
+def test_every_listed_change_is_real(changes, clean, changed):
+    for change in changes:
+        assert any(clean.get(i) != changed[i] for i in change["record_ids"]), change["note"]
+
+
+def test_no_record_is_used_by_two_changes(changes):
+    used = Counter(i for c in changes for i in c["record_ids"])
+    shared = {i for i, count in used.items() if count > 1}
+    assert not shared
+
+
+def test_links_still_resolve(changed):
+    ids = set(changed)
+    for record in changed.values():
+        for field in ("subject", "patient", "encounter"):
+            if link := record.get(field, {}).get("reference"):
+                assert link.split("/")[1] in ids
+
+
+def test_duplicate_results_differ_only_by_id(planted):
+    for first, second in planted("duplicate-result"):
+        assert first["id"] != second["id"]
+        assert first | {"id": ""} == second | {"id": ""}
+
+
+def test_repeat_tests_happen_at_another_time(planted):
+    for first, second in planted("repeat-test-same-value"):
+        assert first["effectiveDateTime"] != second["effectiveDateTime"]
+
+
+def test_orders_after_death(planted, changed):
+    for (order,) in planted("order-after-death"):
+        patient = changed[order["subject"]["reference"].split("/")[1]]
+        assert moment(order["authoredOn"]) > moment(patient["deceasedDateTime"])
+
+
+def test_events_before_birth(planted, changed):
+    for (event,) in planted("event-before-birth"):
+        patient = changed[event["subject"]["reference"].split("/")[1]]
+        assert event["effectiveDateTime"][:10] < patient["birthDate"]
+
+
+def test_tenfold_results(planted, clean):
+    for kind, factor in (("lab-tenfold-high", 10), ("lab-tenfold-low", 0.1)):
+        for (result,) in planted(kind):
+            assert value_of(result) == pytest.approx(
+                value_of(clean[result["id"]]) * factor, abs=0.01
+            )
+
+
+def test_text_only_allergies_keep_their_text(planted):
+    for (allergy,) in planted("allergy-text-only"):
+        assert code_of(allergy) is None
+        assert text_of(allergy)
+
+
+def test_twins_share_a_birthday_but_not_a_name(planted):
+    for first, second in planted("twins"):
+        assert first["birthDate"] == second["birthDate"]
+        assert first["name"][0]["given"] != second["name"][0]["given"]
