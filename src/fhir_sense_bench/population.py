@@ -6,6 +6,7 @@ from random import Random
 
 from fhir_sense_bench.chart import Chart
 from fhir_sense_bench.fhir import Record, code_of
+from fhir_sense_bench.planting.vocabulary import PREGNANCY, STRENGTHS
 
 RESOURCE_TYPES = (
     "Patient",
@@ -16,7 +17,7 @@ RESOURCE_TYPES = (
     "AllergyIntolerance",
 )
 OUTSIDE_LINKS = ("Practitioner", "Organization", "Location", "PractitionerRole")
-NORMAL_PREGNANCY = "72892002"
+DATA_END = "2026-12-01"
 
 
 def load_population(folder: Path) -> list[Chart]:
@@ -55,7 +56,7 @@ def _is_deceased(chart: Chart) -> bool:
 
 
 def _was_pregnant(chart: Chart) -> bool:
-    return any(code_of(c) == NORMAL_PREGNANCY for c in chart.of("Condition"))
+    return any(code_of(c) == PREGNANCY[0] for c in chart.of("Condition"))
 
 
 def _is_growing_teen(chart: Chart) -> bool:
@@ -67,12 +68,31 @@ def _is_heavy_adult(chart: Chart) -> bool:
     return len(visits) >= 5 and visits[0].bmi["valueQuantity"]["value"] >= 28
 
 
+def _is_young_child_with_labs(chart: Chart) -> bool:
+    return chart.age_at(DATA_END) < 9 and _has_lab(chart, {"718-7", "2947-0", "2951-2"})
+
+
+def _has_liver_tests(chart: Chart) -> bool:
+    return _has_lab(chart, {"1742-6", "1920-8"})
+
+
+def _has_adjustable_drug(chart: Chart) -> bool:
+    return any(code_of(order) in STRENGTHS for order in chart.of("MedicationRequest"))
+
+
+def _has_lab(chart: Chart, codes: set[str]) -> bool:
+    return any(code_of(result) in codes for result in chart.of("Observation"))
+
+
 GROUPS: tuple[Callable[[Chart], bool], ...] = (
     _has_food_allergy,
     _is_deceased,
     _was_pregnant,
     _is_growing_teen,
     _is_heavy_adult,
+    _is_young_child_with_labs,
+    _has_liver_tests,
+    _has_adjustable_drug,
 )
 
 
