@@ -12,9 +12,9 @@ covers, not how good it is. The other two tools had no such advantage.
 
 | Severity | Cumulus data metrics | fhir-sense | HL7 validator |
 | --- | --- | --- | --- |
-| High | 10 of 140, 7% (4% to 13%) | 109 of 140, 78% (70% to 84%) | 13 of 140, 9% (6% to 15%) |
-| Medium | 30 of 80, 38% (28% to 48%) | 20 of 80, 25% (17% to 35%) | 20 of 80, 25% (17% to 35%) |
-| Low | 0 of 30, 0% (0% to 11%) | 0 of 30, 0% (0% to 11%) | 10 of 30, 33% (19% to 51%) |
+| High | 10 of 140, 7% (4% to 13%) | 128 of 140, 91% (86% to 95%) | 13 of 140, 9% (6% to 15%) |
+| Medium | 30 of 80, 38% (28% to 48%) | 60 of 80, 75% (65% to 83%) | 20 of 80, 25% (17% to 35%) |
+| Low | 0 of 30, 0% (0% to 11%) | 20 of 30, 67% (49% to 81%) | 10 of 30, 33% (19% to 51%) |
 
 The brackets hold the 95% range.
 
@@ -25,7 +25,7 @@ The brackets hold the 95% range.
 | Error | Cumulus data metrics | fhir-sense | HL7 validator |
 | --- | --- | --- | --- |
 | Drug code and drug text name different medicines | No check | 10 of 10 | No check |
-| Lab code and lab text name different tests | No check | No check | 3 of 10 |
+| Lab code and lab text name different tests | No check | 9 of 10 | 3 of 10 |
 | Allergy recorded as text without a code | 10 of 10 | No check | 10 of 10 |
 
 ### Units and scale
@@ -44,7 +44,7 @@ The brackets hold the 95% range.
 | Lab result ten times too high | No check | 10 of 10 | No check |
 | Lab result ten times too low | No check | 10 of 10 | No check |
 | Weight with a misplaced decimal point | No check | 10 of 10 | No check |
-| Adult height changes by more than 20 cm between visits | No check | No check, 6 noticed | No check |
+| Adult height changes by more than 20 cm between visits | No check | 10 of 10 | No check |
 
 ### Contradictions between facts
 
@@ -62,13 +62,13 @@ The brackets hold the 95% range.
 
 | Error | Cumulus data metrics | fhir-sense | HL7 validator |
 | --- | --- | --- | --- |
-| Same result stored twice under different ids | No check | No check | No check |
-| Same active problem on the problem list twice | No check | No check | No check |
+| Same result stored twice under different ids | No check | 10 of 10 | No check |
+| Same active problem on the problem list twice | No check | 10 of 10 | No check, 10 noticed |
 | One person registered as two patients | No check | 10 of 10 | No check |
-| Result issued before the sample was taken | No check | No check | No check |
-| Event dated before the patient was born | 10 of 10 | No check | No check |
-| Prescription written after the patient died | 10 of 10 | No check | No check |
-| Result dated far in the future | 10 of 10 | No check | No check |
+| Result issued before the sample was taken | No check | 10 of 10 | No check |
+| Event dated before the patient was born | 10 of 10 | 10 of 10 | No check |
+| Prescription written after the patient died | 10 of 10 | 10 of 10 | No check |
+| Result dated far in the future | 10 of 10 | 10 of 10 | No check |
 
 ## False alarms
 
@@ -78,7 +78,7 @@ Lower is better.
 | --- | --- | --- | --- |
 | Prenatal scan stored in the baby's record | 10 of 10 | 0 of 10 | 0 of 10 |
 | All traps | 10 of 250, 4% (2% to 7%) | 0 of 250, 0% (0% to 2%) | 0 of 250, 0% (0% to 2%) |
-| Untouched records | 0 of 46,461 | 0 of 46,461 | 10 of 46,461 |
+| Untouched records | 0 of 46,461 | 0 of 46,461 | 0 of 46,461 |
 
 No tool flagged the other 24 kinds.
 
@@ -93,7 +93,7 @@ cumulus-library build --db-type duckdb --load-ndjson-dir DIR --target data_metri
 **[fhir-sense](https://github.com/Divyanshu9822/fhir-sense)**, 0.1.0. Finds valid records that make no sense. Written by the author of this benchmark.
 
 ```
-fhir-sense check DIR --json OUT
+fhir-sense check DIR --as-of 2026-12-01 --json OUT
 ```
 
 **[HL7 validator](https://github.com/hapifhir/org.hl7.fhir.core)**, 7.0.11 with US Core 7.0.0. The official check that a record follows the FHIR rules.
