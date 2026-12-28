@@ -1,0 +1,11 @@
+name: Cumulus data metrics
+version: 10.0.1 (cumulus-library 6.3.12)
+url: https://github.com/smart-on-fhir/cumulus-library-data-metrics
+purpose: Measures the quality of a whole data set for research.
+command: cumulus-library build --db-type duckdb --load-ndjson-dir DIR --target data_metrics
+# Which of its checks count as naming the right problem.
+explains:
+  allergy-text-only: ["^system_use_allergyintolerance_code"]
+  event-before-birth: ["^date_in_lifetime_"]
+  far-future-date: ["^date_recent_"]
+  order-after-death: ["^date_in_lifetime_"]
