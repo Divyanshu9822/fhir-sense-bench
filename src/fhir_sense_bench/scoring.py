@@ -31,10 +31,12 @@ class AnswerKey:
     traps: tuple[PlantedTrap, ...]
     total_records: int
     copies: Mapping[str, str] = field(default_factory=dict)
+    also_changed: frozenset[str] = frozenset()
 
     @property
     def changed_records(self) -> frozenset[str]:
-        return frozenset().union(*(item.record_ids for item in (*self.errors, *self.traps)))
+        planted = (item.record_ids for item in (*self.errors, *self.traps))
+        return self.also_changed.union(*planted)
 
 
 @dataclass(frozen=True)

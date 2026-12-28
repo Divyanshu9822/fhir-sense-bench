@@ -1,13 +1,36 @@
 import argparse
 import sys
 from pathlib import Path
+from random import Random
 
+from fhir_sense_bench.build import plant_all
+from fhir_sense_bench.dataset import write_key, write_records
 from fhir_sense_bench.docs import render_error_types, render_traps
+from fhir_sense_bench.population import choose_patients, load_population
 from fhir_sense_bench.spec import SpecError, load_spec
 
 
 def main() -> int:
     args = _parser().parse_args()
+    if args.command == "build":
+        return _build(args)
+    return _check_spec(args)
+
+
+def _build(args: argparse.Namespace) -> int:
+    rng = Random(args.seed)
+    charts = choose_patients(
+        load_population(args.synthea), args.patients, args.per_group, args.max_results, rng
+    )
+    write_records(charts, args.out / "clean")
+    changes = plant_all(charts, args.per_type, rng)
+    total = write_records(charts, args.out / "changed")
+    write_key(changes, total, args.out)
+    print(f"{len(charts)} patients, {total} records, {len(changes)} planted changes.")
+    return 0
+
+
+def _check_spec(args: argparse.Namespace) -> int:
     try:
         spec = load_spec(args.spec)
     except SpecError as error:
@@ -38,6 +61,14 @@ def _parser() -> argparse.ArgumentParser:
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("check", help="validate the spec and the generated pages")
     commands.add_parser("docs", help="write the generated pages")
+    build = commands.add_parser("build", help="plant changes in Synthea patients")
+    build.add_argument("synthea", type=Path, help="folder with Synthea bulk NDJSON files")
+    build.add_argument("out", type=Path)
+    build.add_argument("--seed", type=int, required=True)
+    build.add_argument("--per-type", type=int, default=10)
+    build.add_argument("--patients", type=int, default=150)
+    build.add_argument("--per-group", type=int, default=32)
+    build.add_argument("--max-results", type=int, default=300)
     return parser
 
 
