@@ -8,6 +8,10 @@
 The author could see this data while writing fhir-sense, so its scores here show what it
 covers, not how good it is. The other two tools had no such advantage.
 
+The tools do different jobs, and only fhir-sense was written to find these mistakes. A low
+number for another tool is not a fault in it. The author of fhir-sense ran all of them, and
+the makers of the others have not reviewed the results.
+
 ## By severity
 
 | Severity | Cumulus data metrics | fhir-sense | HL7 validator |
@@ -96,7 +100,7 @@ cumulus-library build --db-type duckdb --load-ndjson-dir DIR --target data_metri
 fhir-sense check DIR --as-of 2026-12-01 --json OUT
 ```
 
-**[HL7 validator](https://github.com/hapifhir/org.hl7.fhir.core)**, 7.0.11 with US Core 7.0.0. The official check that a record follows the FHIR rules.
+**[HL7 validator](https://github.com/hapifhir/org.hl7.fhir.core)**, 7.0.11 with US Core 7.0.0. Checks that a record follows the HL7 FHIR standard and US Core.
 
 ```
 java -jar validator_cli.jar FILES -version 4.0.1 -ig hl7.fhir.us.core#7.0.0 -output OUT

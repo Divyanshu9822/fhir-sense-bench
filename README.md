@@ -39,9 +39,15 @@ Three sets of data, all in [`data/`](data):
 - [Test](docs/results-test.md): new patients, same 25 kinds of mistakes. Generated after the rules were finished.
 - [Sealed](docs/results-sealed.md): eight more kinds of mistakes, kept unread until the rules were finished.
 
-RESULTS_TABLE
+Mistakes found and correctly named:
 
-fhir-sense finds the kinds of mistakes it was written for, on patients it has never seen. It found none of the sealed kinds. A checker made of rules only knows what someone thought to write down, and this is the proof.
+| Data | Cumulus data metrics | fhir-sense | HL7 validator |
+|---|---|---|---|
+| Dev | 40 of 250 | 208 of 250 | 43 of 250 |
+| Test | 40 of 250 | 208 of 250 | 41 of 250 |
+| Sealed | 0 of 80 | 0 of 80 | 0 of 80 |
+
+fhir-sense finds the kinds of mistakes it was written for, on patients it has never seen. It found none of the sealed kinds, because it has no rules for them. A checker made of rules only finds what someone thought to write down.
 
 ### Read this before comparing the tools
 

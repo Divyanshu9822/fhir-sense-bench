@@ -72,6 +72,7 @@ def render_results(split: str, spec: Spec, results: list[Result]) -> str:
             (
                 [severity.capitalize(), *(_severity_cell(spec, r, severity) for r in results)]
                 for severity in SEVERITIES
+                if any(error.severity == severity for error in spec.error_types.values())
             ),
         ),
         "",
