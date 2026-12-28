@@ -15,7 +15,7 @@ These look wrong but are fine. Flagging one is a false alarm.
 | Extreme result that happens in serious illness<br>`severe-but-real-lab` | Platelets 18, glucose 560 mg/dL, potassium 6.8 mmol/L. | `lab-tenfold-high`, `lab-tenfold-low` |
 | Real tenfold rise in a test that can do this<br>`acute-tenfold-rise` | ALT from 25 to 2,400 U/L in acute liver injury. | `lab-tenfold-high` |
 | Large weight loss across several visits<br>`large-real-weight-loss` | 160 kg down to 85 kg over two years. | `weight-digit-error`, `pounds-as-kilograms` |
-| Normal growth from birth<br>`child-growth` | 3.4 kg at birth, 34 kg at age 11. | `adult-height-jump`, `weight-digit-error` |
+| Teenage growth spurt<br>`growth-spurt` | A 13-year-old grows 12 cm in a year. | `adult-height-jump`, `bmi-mismatch` |
 | BMI rounded or taken from rounded height<br>`rounded-bmi` | BMI 28 where the exact figure is 28.3. | `bmi-mismatch` |
 | Dose field in mg, dose text in tablets<br>`dose-in-milligrams` | 10 mg in the field, "2 tablets of 5 mg" in the text. | `dose-text-mismatch` |
 | Old strength stopped, new strength active<br>`strength-change` | Amlodipine 5 mg stopped the day 10 mg starts. | `drug-active-and-stopped` |

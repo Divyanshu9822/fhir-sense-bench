@@ -47,10 +47,10 @@ traps:
     title: Large weight loss across several visits
     example: 160 kg down to 85 kg over two years.
 
-  - id: child-growth
-    looks_like: [adult-height-jump, weight-digit-error]
-    title: Normal growth from birth
-    example: 3.4 kg at birth, 34 kg at age 11.
+  - id: growth-spurt
+    looks_like: [adult-height-jump, bmi-mismatch]
+    title: Teenage growth spurt
+    example: A 13-year-old grows 12 cm in a year.
 
   - id: rounded-bmi
     looks_like: [bmi-mismatch]
