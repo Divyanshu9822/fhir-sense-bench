@@ -1,6 +1,6 @@
 # How the benchmark works
 
-Every patient exists twice: once clean, once with known changes. A tool checks both copies, and only what it says about the changes counts.
+Every patient exists twice as HL7® FHIR® records: once clean, once with known changes. A tool checks both copies, and only what it says about the changes counts.
 
 ```mermaid
 flowchart LR

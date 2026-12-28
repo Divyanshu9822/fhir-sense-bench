@@ -15,6 +15,8 @@ Mistakes like these have reached real systems. In March 2024 the inspector gener
 Until a checker is tested on known mistakes, nobody can say what it misses. This benchmark provides that test.
 
 > A personal project with fictional patients only. Not for patient care. See the [disclaimer](#disclaimer).
+>
+> HL7 and FHIR are registered trademarks of Health Level Seven International. Their use here does not constitute endorsement by HL7. This is an independent personal project and is not affiliated with HL7.
 
 ## How it works
 

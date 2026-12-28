@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "Benchmark for tools that check whether FHIR records make sense"
 readme = "README.md"
 license = "Apache-2.0"
+classifiers = ["Private :: Do Not Upload"]
 requires-python = ">=3.11"
 dependencies = ["pyyaml>=6"]
 
