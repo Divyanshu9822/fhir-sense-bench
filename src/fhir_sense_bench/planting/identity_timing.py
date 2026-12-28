@@ -74,7 +74,7 @@ def duplicate_result(chart: Chart, rng: Random) -> Change | None:
 
 @trap("repeat-test-same-value")
 def repeat_test(chart: Chart, rng: Random) -> Change | None:
-    result = _pick(chart, rng)
+    result = _pick(chart, rng, days_before_end=2)
     if not result:
         return None
     repeat = chart.add_copy(result, rng)
@@ -84,7 +84,7 @@ def repeat_test(chart: Chart, rng: Random) -> Change | None:
 
 @trap("corrected-result")
 def corrected_result(chart: Chart, rng: Random) -> Change | None:
-    result = _pick(chart, rng)
+    result = _pick(chart, rng, days_before_end=2)
     if not result:
         return None
     corrected = chart.add_copy(result, rng)
@@ -96,7 +96,7 @@ def corrected_result(chart: Chart, rng: Random) -> Change | None:
 
 @error("issued-before-collected")
 def issued_before_collected(chart: Chart, rng: Random) -> Change | None:
-    result = _pick(chart, rng)
+    result = _pick(chart, rng, min_age=2)
     if not result:
         return None
     shift(result, ("issued",), timedelta(days=-rng.randrange(200, 500)))
@@ -105,7 +105,7 @@ def issued_before_collected(chart: Chart, rng: Random) -> Change | None:
 
 @trap("late-final-report")
 def late_final_report(chart: Chart, rng: Random) -> Change | None:
-    result = _pick(chart, rng)
+    result = _pick(chart, rng, days_before_end=43)
     if not result:
         return None
     shift(result, ("issued",), timedelta(days=43))
@@ -177,9 +177,15 @@ def _add_result(
     )
 
 
-def _pick(chart: Chart, rng: Random) -> Record | None:
+def _pick(chart: Chart, rng: Random, min_age: float = 0, days_before_end: int = 0) -> Record | None:
+    latest = datetime.fromisoformat(DATA_END).date() - timedelta(days=days_before_end)
     results = [
-        lab for _, series in chart.series() for lab in series if category_of(lab) == "laboratory"
+        lab
+        for _, series in chart.series()
+        for lab in series
+        if category_of(lab) == "laboratory"
+        and chart.age_at(lab["effectiveDateTime"]) >= min_age
+        and moment(lab["issued"]).date() <= latest
     ]
     if not results:
         return None

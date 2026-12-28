@@ -80,11 +80,17 @@ class Chart:
     def age_at(self, timestamp: str) -> float:
         return (moment(timestamp).date() - birth_date(self.patient)).days / 365.25
 
+    def _is_in_lifetime(self, result: Record) -> bool:
+        """Synthea dates a few results outside the patient's life. Those are left alone."""
+        taken = result["effectiveDateTime"]
+        death = self.patient.get("deceasedDateTime")
+        return self.age_at(taken) >= 0 and (death is None or moment(taken) <= moment(death))
+
     def body_visits(self) -> list[BodyVisit]:
         if self.is_claimed("body"):
             return []
         by_time: dict[str, dict[str, Record]] = {}
-        for record in self.of("Observation"):
+        for record in filter(self._is_in_lifetime, self.of("Observation")):
             if name := BODY_CODES.get(code_of(record)):
                 by_time.setdefault(record["effectiveDateTime"], {})[name] = record
         return [
@@ -96,7 +102,11 @@ class Chart:
     def series(self) -> Iterator[tuple[str, list[Record]]]:
         by_code: dict[str, list[Record]] = {}
         for record in self.available("Observation"):
-            if value_of(record) is not None and code_of(record) not in BODY_CODES:
+            if (
+                value_of(record) is not None
+                and code_of(record) not in BODY_CODES
+                and self._is_in_lifetime(record)
+            ):
                 by_code.setdefault(code_of(record), []).append(record)
         yield from sorted(by_code.items())
 
