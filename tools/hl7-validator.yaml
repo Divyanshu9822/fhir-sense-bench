@@ -1,0 +1,13 @@
+name: HL7 validator
+version: 7.0.11 with US Core 7.0.0
+url: https://github.com/hapifhir/org.hl7.fhir.core
+purpose: The official check that a record follows the FHIR rules.
+command: java -jar validator_cli.jar FILES -version 4.0.1 -ig hl7.fhir.us.core#7.0.0 -output OUT
+# Which of its rules count as naming the right problem.
+explains:
+  active-but-resolved: ["con-#"]
+  allergy-text-only: ["No code provided, and a code should be provided"]
+  # The message says "either the code or the unit is wrong", which covers both types.
+  lab-code-text-mismatch: ["either the code or the unit is wrong"]
+  unit-missing: ["requires units"]
+  unit-wrong-kind: ["either the code or the unit is wrong"]
