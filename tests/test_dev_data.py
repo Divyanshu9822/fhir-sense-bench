@@ -129,3 +129,12 @@ def test_dose_units_do_not_reveal_planted_doses(clean):
         if "doseQuantity" in dose
     ]
     assert sum("code" in dose for dose in doses) > 100
+
+
+def test_times_use_the_patients_own_time_zone(changed):
+    offsets = {
+        record["effectiveDateTime"][-6:]
+        for record in changed.values()
+        if "effectiveDateTime" in record
+    }
+    assert offsets <= {"-05:00", "-04:00"}
