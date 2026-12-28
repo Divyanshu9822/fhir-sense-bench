@@ -101,3 +101,23 @@ traps:
     looks_like: [order-after-death]
     title: Result recorded after death for a proper reason
     example: Cause of death certified three days later.
+
+  - id: hemoglobin-per-litre
+    looks_like: [unit-wrong-scale, lab-tenfold-high]
+    title: Hemoglobin in g/L
+    example: 132 g/L in a patient usually reported in g/dL.
+
+  - id: recurring-illness
+    looks_like: [duplicate-problem]
+    title: Same short illness in different years
+    example: Ear infection in 2021 and again in 2023, both resolved.
+
+  - id: prenatal-record
+    looks_like: [event-before-birth]
+    title: Prenatal scan stored in the baby's record
+    example: Fetal ultrasound dated four months before birth.
+
+  - id: planned-order
+    looks_like: [far-future-date]
+    title: Order with a start date a few months ahead
+    example: A yearly injection due next spring.
