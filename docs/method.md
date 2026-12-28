@@ -38,13 +38,13 @@ The same author wrote this benchmark and one of the tools it tests. These rules 
 
 ```mermaid
 flowchart LR
-    A[Spec and scoring<br>published first] --> B[Dev split<br>open while writing rules]
+    A[Spec and scoring<br>written first] --> B[Dev split<br>open while writing rules]
     B --> F[Rules frozen]
     F --> C[Test split<br>new patients]
     C --> D[Sealed split<br>unseen error types]
 ```
 
-- The spec and scoring were written before any checker rule.
+- The spec and scoring were fixed before the checker was built. A rough trial of a few rules came earlier, to see whether the idea was workable, so the open error types are not a blind test.
 - The sealed error types were written separately, and the rule author has not read them. Their fingerprint is in `spec/sealed.sha256`, so any later change would show.
 - Every tool's misses and false alarms are published, including ours.
 
