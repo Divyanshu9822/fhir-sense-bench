@@ -42,6 +42,7 @@ class Chart:
         self.records = list(records)
         self.change_count = 0
         self._claimed: set[str] = set()
+        self._changed_ids: set[str] = set()
 
     @property
     def patient(self) -> Record:
@@ -51,7 +52,15 @@ class Chart:
         return [r for r in self.records if r["resourceType"] == resource_type]
 
     def available(self, resource_type: str) -> list[Record]:
-        return [r for r in self.of(resource_type) if topic(r) not in self._claimed]
+        return [
+            r
+            for r in self.of(resource_type)
+            if topic(r) not in self._claimed and r["id"] not in self._changed_ids
+        ]
+
+    def record_change(self, record_ids: Iterable[str]) -> None:
+        self.change_count += 1
+        self._changed_ids.update(record_ids)
 
     def claim(self, *topics: str) -> None:
         self._claimed.update(topics)
