@@ -28,6 +28,7 @@ flowchart LR
 
 - **[25 error types](docs/error-types.md)** in five families, each with a published source.
 - **[24 traps](docs/traps.md)**: records that look wrong but are fine.
+- **[Data](docs/data.md)**: 198 fictional patients, 48,495 records, 490 planted changes.
 - **[Method](docs/method.md)**: scoring, fairness rules and limits.
 
 ## Status
@@ -35,18 +36,29 @@ flowchart LR
 | Part | State |
 |---|---|
 | Error types, traps and scoring | Ready |
-| Patient data and answer key | Next |
-| Results for existing tools | Planned |
+| Dev data and answer key | Ready |
+| [Results on the dev data](docs/results-dev.md) | HL7 validator and Cumulus |
+| Test data and sealed error types | Planned |
+
+## Test a tool
+
+```
+uv run fhir-sense-bench run hl7-validator data/dev --program validator_cli.jar
+uv run fhir-sense-bench run cumulus data/dev --program cumulus-library
+uv run fhir-sense-bench docs
+```
+
+To add another tool, write a runner in `src/fhir_sense_bench/runners/` that returns findings, and a file in `tools/` that says which of its rules explain which errors.
 
 ## Work on it
 
 ```
-uv sync
+uv sync --extra cumulus
 uv run fhir-sense-bench check
 uv run pytest
 ```
 
-The pages for error types and traps are generated. Edit `spec/`, then run `uv run fhir-sense-bench docs`.
+The pages for error types, traps and results are generated. Edit `spec/` or `tools/`, then run `uv run fhir-sense-bench docs`.
 
 ## License
 
