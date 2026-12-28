@@ -8,6 +8,7 @@ from fhir_sense_bench.dataset import write_key, write_records
 from fhir_sense_bench.docs import render_error_types, render_traps
 from fhir_sense_bench.findings import write_findings
 from fhir_sense_bench.population import choose_patients, load_population
+from fhir_sense_bench.report import load_results, render_results
 from fhir_sense_bench.runners import cumulus, hl7_validator
 from fhir_sense_bench.spec import SpecError, load_spec
 
@@ -30,7 +31,9 @@ def _run(args: argparse.Namespace) -> int:
             found = hl7_validator.run(data, work, args.program, args.workers, args.heap)
         else:
             found = cumulus.run(data, work, args.program)
-        count = write_findings(found, args.work / args.tool / f"{copy}.jsonl.gz")
+        count = write_findings(
+            found, args.results / args.data.name / args.tool / f"{copy}.jsonl.gz"
+        )
         print(f"{args.tool}, {copy} copy: {count} findings.", flush=True)
     return 0
 
@@ -59,6 +62,9 @@ def _check_spec(args: argparse.Namespace) -> int:
         args.docs / "error-types.md": render_error_types(spec),
         args.docs / "traps.md": render_traps(spec),
     }
+    for split in sorted(path.name for path in args.results.iterdir()):
+        results = load_results(split, args.tools, args.results, args.data_sets)
+        pages[args.docs / f"results-{split}.md"] = render_results(split, spec, results)
     if args.command == "docs":
         for path, content in pages.items():
             path.write_text(content, encoding="utf-8")
@@ -76,6 +82,9 @@ def _parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="fhir-sense-bench")
     parser.add_argument("--spec", type=Path, default=Path("spec"))
     parser.add_argument("--docs", type=Path, default=Path("docs"))
+    parser.add_argument("--tools", type=Path, default=Path("tools"))
+    parser.add_argument("--results", type=Path, default=Path("results"))
+    parser.add_argument("--data-sets", type=Path, default=Path("data"))
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("check", help="validate the spec and the generated pages")
     commands.add_parser("docs", help="write the generated pages")
