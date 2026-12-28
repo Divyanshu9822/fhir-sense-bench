@@ -1,0 +1,27 @@
+version: 1
+
+splits:
+  dev: Open while writing rules.
+  test: New patients, scored only after the rules are frozen.
+  sealed: Error types the rule author has not seen, opened for the final run.
+
+credit:
+  # A finding counts only if the tool does not report the same thing on the clean copy.
+  flagged: The tool reports a new problem on an affected record.
+  explained: The reported problem also matches the error type.
+
+planned_counts:
+  dev: {errors_per_type: 10, traps_per_type: 10}
+  test: {errors_per_type: 20, traps_per_type: 20}
+
+report:
+  - errors flagged and explained, per type and per severity
+  - traps flagged, per trap
+  - new findings on records that were not changed, per 1,000 records
+  - a 95% range beside every percentage
+
+rules:
+  - No single overall score.
+  - A tool that does not claim to cover a type is marked "not claimed" beside its result.
+  - The tool version, settings and commands are published with each result.
+  - Changes to this file after the test split is opened are listed in the changelog.
