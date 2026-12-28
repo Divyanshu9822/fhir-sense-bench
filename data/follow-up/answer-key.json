@@ -1,0 +1,3358 @@
+{
+ "total_records": 61768,
+ "changes": [
+  {
+   "kind": "blood-group-changed",
+   "group": "error",
+   "patient": "0c9146bd-629b-a82d-ed28-6d13b983aa4c",
+   "record_ids": [
+    "0c9146bd-629b-a82d-9fee-4c66b303be68",
+    "0c9146bd-629b-a82d-84de-e6ac7ac0ab87"
+   ],
+   "note": "A positive on 2020-02-23, O positive on 2022-07-19",
+   "variant": "",
+   "copies": {
+    "0c9146bd-629b-a82d-9fee-4c66b303be68": "0c9146bd-629b-a82d-4432-4987daab42c0",
+    "0c9146bd-629b-a82d-84de-e6ac7ac0ab87": "0c9146bd-629b-a82d-4432-4987daab42c0"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "error",
+   "patient": "628f4872-a778-1373-3bac-688c40f3051e",
+   "record_ids": [
+    "628f4872-a778-1373-ac4e-4b3afbd3efec",
+    "628f4872-a778-1373-aae2-1f98f8d7f935"
+   ],
+   "note": "A positive on 2005-12-17, O positive on 2014-12-27",
+   "variant": "",
+   "copies": {
+    "628f4872-a778-1373-ac4e-4b3afbd3efec": "628f4872-a778-1373-92f9-e7e86edf5179",
+    "628f4872-a778-1373-aae2-1f98f8d7f935": "628f4872-a778-1373-92f9-e7e86edf5179"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "error",
+   "patient": "90af7c69-7d09-ede3-92dc-96fdc7ee992d",
+   "record_ids": [
+    "90af7c69-7d09-ede3-be54-ff83caab82c0",
+    "90af7c69-7d09-ede3-878d-e8fdd5723cc9"
+   ],
+   "note": "A positive on 2016-03-27, O positive on 2026-02-26",
+   "variant": "",
+   "copies": {
+    "90af7c69-7d09-ede3-be54-ff83caab82c0": "90af7c69-7d09-ede3-7c68-2be58c4a915c",
+    "90af7c69-7d09-ede3-878d-e8fdd5723cc9": "90af7c69-7d09-ede3-7c68-2be58c4a915c"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "error",
+   "patient": "0691b83b-45a1-909b-7946-8a7d65da0a2e",
+   "record_ids": [
+    "0691b83b-45a1-909b-babc-4a628c3f3f80",
+    "0691b83b-45a1-909b-b9de-f31f28dc72aa"
+   ],
+   "note": "A positive on 2024-12-13, O positive on 2026-11-20",
+   "variant": "",
+   "copies": {
+    "0691b83b-45a1-909b-babc-4a628c3f3f80": "0691b83b-45a1-909b-5e78-8dda87ec6a89",
+    "0691b83b-45a1-909b-b9de-f31f28dc72aa": "0691b83b-45a1-909b-5e78-8dda87ec6a89"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "error",
+   "patient": "a913351a-2ed0-39d4-7398-2a29371b63c7",
+   "record_ids": [
+    "a913351a-2ed0-39d4-abf7-3c45887354f8",
+    "a913351a-2ed0-39d4-8181-9eef68defc41"
+   ],
+   "note": "A positive on 2020-02-16, O positive on 2023-09-04",
+   "variant": "",
+   "copies": {
+    "a913351a-2ed0-39d4-abf7-3c45887354f8": "a913351a-2ed0-39d4-0634-cf70fd40a35c",
+    "a913351a-2ed0-39d4-8181-9eef68defc41": "a913351a-2ed0-39d4-0634-cf70fd40a35c"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "error",
+   "patient": "15714adc-f6fa-def8-c440-322e41fb3cb4",
+   "record_ids": [
+    "15714adc-f6fa-def8-82ef-77feb3cbfa5b",
+    "15714adc-f6fa-def8-83b6-9d3a33185202"
+   ],
+   "note": "A positive on 1997-12-04, O positive on 2025-10-30",
+   "variant": "",
+   "copies": {
+    "15714adc-f6fa-def8-82ef-77feb3cbfa5b": "15714adc-f6fa-def8-940b-a1ef724bb29e",
+    "15714adc-f6fa-def8-83b6-9d3a33185202": "15714adc-f6fa-def8-940b-a1ef724bb29e"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "error",
+   "patient": "f0d39290-2547-130b-3f14-9026eb746b7f",
+   "record_ids": [
+    "f0d39290-2547-130b-99f9-69442f688000",
+    "f0d39290-2547-130b-8aa8-0b2899376556"
+   ],
+   "note": "A positive on 2024-11-04, O positive on 2025-02-07",
+   "variant": "",
+   "copies": {
+    "f0d39290-2547-130b-99f9-69442f688000": "f0d39290-2547-130b-d6db-7748e9b0e9f3",
+    "f0d39290-2547-130b-8aa8-0b2899376556": "f0d39290-2547-130b-d6db-7748e9b0e9f3"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "error",
+   "patient": "c2e7fb73-6050-93d7-79ec-20434bd59c4c",
+   "record_ids": [
+    "c2e7fb73-6050-93d7-a2e9-d758bf0263dc",
+    "c2e7fb73-6050-93d7-b7d7-86a2b68a1594"
+   ],
+   "note": "A positive on 2016-03-14, O positive on 2019-11-27",
+   "variant": "",
+   "copies": {
+    "c2e7fb73-6050-93d7-a2e9-d758bf0263dc": "c2e7fb73-6050-93d7-bc89-7db2462bcd4c",
+    "c2e7fb73-6050-93d7-b7d7-86a2b68a1594": "c2e7fb73-6050-93d7-bc89-7db2462bcd4c"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "error",
+   "patient": "d27c8c9d-ce18-2a49-31e3-c1fd77d6367b",
+   "record_ids": [
+    "d27c8c9d-ce18-2a49-99f8-a03f2b1f2da3",
+    "d27c8c9d-ce18-2a49-acc9-4b439a1e3660"
+   ],
+   "note": "A positive on 2025-09-09, O positive on 2026-11-10",
+   "variant": "",
+   "copies": {
+    "d27c8c9d-ce18-2a49-99f8-a03f2b1f2da3": "d27c8c9d-ce18-2a49-5213-544c981d82d2",
+    "d27c8c9d-ce18-2a49-acc9-4b439a1e3660": "d27c8c9d-ce18-2a49-5213-544c981d82d2"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "error",
+   "patient": "395baf2b-15ec-79b9-2b98-a42505fe3d3d",
+   "record_ids": [
+    "395baf2b-15ec-79b9-93b4-4a5fcb7116f2",
+    "395baf2b-15ec-79b9-a53e-103d3d1a0e89"
+   ],
+   "note": "A positive on 2017-06-29, O positive on 2023-08-24",
+   "variant": "",
+   "copies": {
+    "395baf2b-15ec-79b9-93b4-4a5fcb7116f2": "395baf2b-15ec-79b9-a52c-b365a3dfc41a",
+    "395baf2b-15ec-79b9-a53e-103d3d1a0e89": "395baf2b-15ec-79b9-a52c-b365a3dfc41a"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "error",
+   "patient": "f60e7ecf-e068-401e-e830-5761c6d2d9ac",
+   "record_ids": [
+    "f60e7ecf-e068-401e-1c51-a7b29c0fd6a9",
+    "f60e7ecf-e068-401e-ee7d-4b634e2fcd12",
+    "f60e7ecf-e068-401e-604e-89f2b2ca335e",
+    "f60e7ecf-e068-401e-0f92-3cb67383dc2f"
+   ],
+   "note": "10.2 kg copied to the next three visits",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "error",
+   "patient": "b3eddf7e-854a-14de-a1fc-18bec793f930",
+   "record_ids": [
+    "b3eddf7e-854a-14de-eef9-fc2cc26c277e",
+    "b3eddf7e-854a-14de-99a0-f043c9ceb32f",
+    "b3eddf7e-854a-14de-1c61-94a3ff8ad4c6",
+    "b3eddf7e-854a-14de-f69a-fd5b9b33f6b4"
+   ],
+   "note": "11.6 kg copied to the next three visits",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "b3eddf7e-854a-14de-460f-1b1250f13896",
+    "b3eddf7e-854a-14de-927f-00466554b053"
+   ]
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "error",
+   "patient": "70df52ae-639e-a8a4-d919-e44d4754e0bf",
+   "record_ids": [
+    "70df52ae-639e-a8a4-a0b8-bdea89ad1e6f",
+    "70df52ae-639e-a8a4-97fa-3fb91c6f9b08",
+    "70df52ae-639e-a8a4-7be0-71d13c96951e",
+    "70df52ae-639e-a8a4-8c68-80e9ef0ecbcb"
+   ],
+   "note": "12.4 kg copied to the next three visits",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "error",
+   "patient": "a077cebf-e6a4-b6cd-b148-864f9723b43c",
+   "record_ids": [
+    "a077cebf-e6a4-b6cd-ad4a-f090bc46789e",
+    "a077cebf-e6a4-b6cd-bf11-722314b57135",
+    "a077cebf-e6a4-b6cd-8c98-7a6ae0bc7b81",
+    "a077cebf-e6a4-b6cd-ef2f-467ac793eeed"
+   ],
+   "note": "9.4 kg copied to the next three visits",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "error",
+   "patient": "4c46cf3f-34b0-6ee0-8bca-579fda8a4b63",
+   "record_ids": [
+    "4c46cf3f-34b0-6ee0-d6a2-6a21fe4a7901",
+    "4c46cf3f-34b0-6ee0-3eb1-a3195ebfaf41",
+    "4c46cf3f-34b0-6ee0-824a-5805f25030cf",
+    "4c46cf3f-34b0-6ee0-c17e-2877150619e4"
+   ],
+   "note": "11.2 kg copied to the next three visits",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "4c46cf3f-34b0-6ee0-090a-2484efbdbecd",
+    "4c46cf3f-34b0-6ee0-137e-29920ef5648d"
+   ]
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "error",
+   "patient": "c84628c8-fd76-ec2d-4e4e-a9054bf0c0b2",
+   "record_ids": [
+    "c84628c8-fd76-ec2d-af5c-34890ae0f66c",
+    "c84628c8-fd76-ec2d-691c-018a6197325c",
+    "c84628c8-fd76-ec2d-513c-62c7353be00a",
+    "c84628c8-fd76-ec2d-b8ca-1eb243679b78"
+   ],
+   "note": "13.6 kg copied to the next three visits",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "c84628c8-fd76-ec2d-9430-bc160812c55d",
+    "c84628c8-fd76-ec2d-1280-5d1c5c9e7573"
+   ]
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "error",
+   "patient": "0820793f-a825-5b8b-263e-161dd5580b1b",
+   "record_ids": [
+    "0820793f-a825-5b8b-ad4c-aeb34e35e123",
+    "0820793f-a825-5b8b-aa28-bf61a1fa467d",
+    "0820793f-a825-5b8b-b195-4dac415eea06",
+    "0820793f-a825-5b8b-228f-cfc06a83fd71"
+   ],
+   "note": "10.2 kg copied to the next three visits",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "0820793f-a825-5b8b-a421-17cb165c957c",
+    "0820793f-a825-5b8b-23c8-a858f61394a0"
+   ]
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "error",
+   "patient": "4b958b8d-81ff-15a0-e263-cb7a16c81fa3",
+   "record_ids": [
+    "4b958b8d-81ff-15a0-6b41-8c6d96b7286c",
+    "4b958b8d-81ff-15a0-2209-d6036a6ac0cd",
+    "4b958b8d-81ff-15a0-50b3-ac2c2f662c55",
+    "4b958b8d-81ff-15a0-3864-720131ce445c"
+   ],
+   "note": "10.1 kg copied to the next three visits",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "error",
+   "patient": "20ff6357-faf5-f31d-6082-705af74a049a",
+   "record_ids": [
+    "20ff6357-faf5-f31d-f411-1db937258ac3",
+    "20ff6357-faf5-f31d-1c09-f38f5a01555b",
+    "20ff6357-faf5-f31d-fa84-671b59f67732",
+    "20ff6357-faf5-f31d-fe0c-9e6215d44401"
+   ],
+   "note": "10.1 kg copied to the next three visits",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "error",
+   "patient": "deea7470-10df-fbfa-089f-1a54e7910abe",
+   "record_ids": [
+    "deea7470-10df-fbfa-6d37-02dfb77a2f3f",
+    "deea7470-10df-fbfa-b498-12fb32a9f6b2",
+    "deea7470-10df-fbfa-958e-93685cea818d",
+    "deea7470-10df-fbfa-f040-4463d1713286"
+   ],
+   "note": "11.6 kg copied to the next three visits",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "deea7470-10df-fbfa-e014-d487105218fb"
+   ]
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "error",
+   "patient": "23ca111d-d8cc-9173-6442-696a94d3b571",
+   "record_ids": [
+    "23ca111d-d8cc-9173-c461-ac47b12a4d60"
+   ],
+   "note": "systolic 82, diastolic 120",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "error",
+   "patient": "2c5499ec-0138-0308-6aa6-93a67fbca21c",
+   "record_ids": [
+    "2c5499ec-0138-0308-761c-bbdb39691d9d"
+   ],
+   "note": "systolic 98, diastolic 139",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "error",
+   "patient": "64455fd5-3727-1c50-4617-e00f1f4a1a97",
+   "record_ids": [
+    "64455fd5-3727-1c50-dc3b-09eb5d612376"
+   ],
+   "note": "systolic 80, diastolic 115",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "error",
+   "patient": "0f2b66a0-ff0f-0b52-b6e6-7d65a519e50e",
+   "record_ids": [
+    "0f2b66a0-ff0f-0b52-b8d1-7c1ec286cd61"
+   ],
+   "note": "systolic 54, diastolic 97",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "error",
+   "patient": "cc311e82-bcf1-f0b8-ac76-445b36988a99",
+   "record_ids": [
+    "cc311e82-bcf1-f0b8-b816-82842cbc0901"
+   ],
+   "note": "systolic 79, diastolic 114",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "error",
+   "patient": "fda21f0f-62bb-11b2-ec96-8925c34010e6",
+   "record_ids": [
+    "fda21f0f-62bb-11b2-31f1-af7b2d8644dc"
+   ],
+   "note": "systolic 78, diastolic 111",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "error",
+   "patient": "0651e01c-3d5b-5720-42fa-2e6951ad00f2",
+   "record_ids": [
+    "0651e01c-3d5b-5720-f4da-08ce8b4d1547"
+   ],
+   "note": "systolic 73, diastolic 100",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "error",
+   "patient": "c0cd45cf-bcd5-9a04-d08c-d2b8c1213af0",
+   "record_ids": [
+    "c0cd45cf-bcd5-9a04-e03c-f5696178277f"
+   ],
+   "note": "systolic 73, diastolic 93",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "error",
+   "patient": "83bbea76-d373-fee6-8101-38a87fc62faf",
+   "record_ids": [
+    "83bbea76-d373-fee6-3f6b-8b1007423d67"
+   ],
+   "note": "systolic 52, diastolic 89",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "error",
+   "patient": "67d66170-6fb6-c085-3b38-80b7fe0afe80",
+   "record_ids": [
+    "67d66170-6fb6-c085-e8ba-0357e4c77f32"
+   ],
+   "note": "systolic 75, diastolic 136",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "error",
+   "patient": "1bb2939d-e026-68bb-2d70-dc7cc3ee3186",
+   "record_ids": [
+    "1bb2939d-e026-68bb-2326-4b79cac63ad0"
+   ],
+   "note": "status final, value Awaiting result",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "error",
+   "patient": "a48e6c5f-1c5e-96e4-6bd2-beb2e4825f71",
+   "record_ids": [
+    "a48e6c5f-1c5e-96e4-27ed-ef09a179fb2f"
+   ],
+   "note": "status final, value Result to follow",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "error",
+   "patient": "3181df9c-9d26-6cea-00bb-205de419e9bd",
+   "record_ids": [
+    "3181df9c-9d26-6cea-592a-fe20216b247c"
+   ],
+   "note": "status final, value Pending",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "error",
+   "patient": "21fb663e-39ae-d0cb-6d41-a581a7c4de46",
+   "record_ids": [
+    "21fb663e-39ae-d0cb-9a17-8bf9e537ed1b"
+   ],
+   "note": "status final, value Pending",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "error",
+   "patient": "29a8b8bd-7d2f-c8b1-f0cb-1d1ec437d871",
+   "record_ids": [
+    "29a8b8bd-7d2f-c8b1-b309-7f6f38441b54"
+   ],
+   "note": "status final, value Awaiting result",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "error",
+   "patient": "d7e79209-22b6-5ea5-8e00-d1bb8479b922",
+   "record_ids": [
+    "d7e79209-22b6-5ea5-b915-b08d3b77cd7b"
+   ],
+   "note": "status final, value Pending",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "error",
+   "patient": "36256c10-f165-9f3b-b5f2-813f8a82b098",
+   "record_ids": [
+    "36256c10-f165-9f3b-5c91-69c4380b0a2f"
+   ],
+   "note": "status final, value Result to follow",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "error",
+   "patient": "869c1215-7948-13d2-da76-cf10fb7131e9",
+   "record_ids": [
+    "869c1215-7948-13d2-f4ad-900aa64a4eec"
+   ],
+   "note": "status final, value Awaiting result",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "error",
+   "patient": "2a0045c3-6b2e-f083-de39-492f12071aba",
+   "record_ids": [
+    "2a0045c3-6b2e-f083-0183-28b30d44d68a"
+   ],
+   "note": "status final, value Result to follow",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "error",
+   "patient": "d3a126d1-9f50-381e-9cf1-245d33e764ee",
+   "record_ids": [
+    "d3a126d1-9f50-381e-c790-a16a89f9168e"
+   ],
+   "note": "status final, value Result to follow",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "error",
+   "patient": "2a03c756-18b8-e9cd-f5ec-0df0f84b37ab",
+   "record_ids": [
+    "2a03c756-18b8-e9cd-1abf-6bbf94c60dcd"
+   ],
+   "note": "Carbon dioxide, total [Moles/volume] in Serum or Plasma: mmol/L relabelled mg/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "error",
+   "patient": "cdc9c00e-1b81-5578-5029-a4f7847139fb",
+   "record_ids": [
+    "cdc9c00e-1b81-5578-f245-7500e5189646"
+   ],
+   "note": "Potassium [Moles/volume] in Blood: mmol/L relabelled g/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "error",
+   "patient": "98d84567-8a06-ea5f-b6f6-ae0717f58f87",
+   "record_ids": [
+    "98d84567-8a06-ea5f-fd50-4ff4d2ff9f6a"
+   ],
+   "note": "Chloride [Moles/volume] in Blood: mmol/L relabelled mg/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "error",
+   "patient": "4c200df6-6bc4-f6c7-1267-1852a9a69948",
+   "record_ids": [
+    "4c200df6-6bc4-f6c7-0265-427d972c0d5e"
+   ],
+   "note": "Potassium [Moles/volume] in Blood: mmol/L relabelled mg/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "error",
+   "patient": "384a749b-5cfc-6ad2-4115-13946ea07330",
+   "record_ids": [
+    "384a749b-5cfc-6ad2-7f20-d49cc9296b38"
+   ],
+   "note": "Sodium [Moles/volume] in Blood: mmol/L relabelled mg/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "error",
+   "patient": "da4fe1d7-da41-6b85-0c35-b512d0313d27",
+   "record_ids": [
+    "da4fe1d7-da41-6b85-7ac9-1890cb214f40"
+   ],
+   "note": "Carbon dioxide, total [Moles/volume] in Serum or Plasma: mmol/L relabelled g/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "error",
+   "patient": "5c833e70-baf6-a7e9-5105-53359f203d04",
+   "record_ids": [
+    "5c833e70-baf6-a7e9-0487-dede0f3baae4"
+   ],
+   "note": "Sodium [Moles/volume] in Blood: mmol/L relabelled mg/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "error",
+   "patient": "56e7df47-710c-c260-4b0a-fa987d500bec",
+   "record_ids": [
+    "56e7df47-710c-c260-bfc8-2e531f2a05ff"
+   ],
+   "note": "Lactate [Moles/volume] in Blood: mmol/L relabelled g/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "error",
+   "patient": "c118b224-3877-c09c-14f2-9acc1efbf9f1",
+   "record_ids": [
+    "c118b224-3877-c09c-d521-301a793e5c72"
+   ],
+   "note": "Carbon dioxide, total [Moles/volume] in Blood: mmol/L relabelled mg/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "error",
+   "patient": "d884ac96-22da-f82e-0c4e-637a18580f7d",
+   "record_ids": [
+    "d884ac96-22da-f82e-9454-967bca65bfa6"
+   ],
+   "note": "Sodium [Moles/volume] in Serum or Plasma: mmol/L relabelled mg/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "error",
+   "patient": "730039ec-cff4-a27b-0a55-d078f7eb3ba9",
+   "record_ids": [
+    "730039ec-cff4-a27b-95b3-807ba63fe35a"
+   ],
+   "note": "stroke on 1995-02-02, coded again at an office visit on 2004-04-13",
+   "variant": "",
+   "copies": {
+    "730039ec-cff4-a27b-9a62-19569b62d3a2": "730039ec-cff4-a27b-a1ee-7e4c69d0ea27",
+    "730039ec-cff4-a27b-95b3-807ba63fe35a": "730039ec-cff4-a27b-a1ee-7e4c69d0ea27"
+   },
+   "also_changed": [
+    "730039ec-cff4-a27b-9a62-19569b62d3a2"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "error",
+   "patient": "49b1df7b-4b14-88dc-fc24-cc43594f0717",
+   "record_ids": [
+    "49b1df7b-4b14-88dc-beee-ca4c2409dd3b"
+   ],
+   "note": "stroke on 2023-10-12, coded again at an office visit on 2025-04-03",
+   "variant": "",
+   "copies": {
+    "49b1df7b-4b14-88dc-a955-328a09943fab": "49b1df7b-4b14-88dc-b799-c4134a1aa698",
+    "49b1df7b-4b14-88dc-beee-ca4c2409dd3b": "49b1df7b-4b14-88dc-b799-c4134a1aa698"
+   },
+   "also_changed": [
+    "49b1df7b-4b14-88dc-a955-328a09943fab"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "error",
+   "patient": "a491b153-63aa-c92f-ad71-3b3d401b9127",
+   "record_ids": [
+    "a491b153-63aa-c92f-8440-8e915deba303"
+   ],
+   "note": "stroke on 2023-08-15, coded again at an office visit on 2025-04-03",
+   "variant": "",
+   "copies": {
+    "a491b153-63aa-c92f-bd1e-b9951476b0d8": "a491b153-63aa-c92f-229c-a35ba1b13c05",
+    "a491b153-63aa-c92f-8440-8e915deba303": "a491b153-63aa-c92f-229c-a35ba1b13c05"
+   },
+   "also_changed": [
+    "a491b153-63aa-c92f-bd1e-b9951476b0d8"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "error",
+   "patient": "a01377d9-646a-d5b1-5310-19bd5c5fbfd5",
+   "record_ids": [
+    "a01377d9-646a-d5b1-bb7e-63e3057c34d7"
+   ],
+   "note": "stroke on 2014-05-22, coded again at an office visit on 2018-03-29",
+   "variant": "",
+   "copies": {
+    "a01377d9-646a-d5b1-b408-1e8a75974751": "a01377d9-646a-d5b1-90e8-bfcc89d05d16",
+    "a01377d9-646a-d5b1-bb7e-63e3057c34d7": "a01377d9-646a-d5b1-90e8-bfcc89d05d16"
+   },
+   "also_changed": [
+    "a01377d9-646a-d5b1-b408-1e8a75974751"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "error",
+   "patient": "2b70480f-09f8-0ec2-9c26-51a1eec0e039",
+   "record_ids": [
+    "2b70480f-09f8-0ec2-a79f-cb7acc2dcf33"
+   ],
+   "note": "stroke on 2002-02-26, coded again at an office visit on 2018-08-08",
+   "variant": "",
+   "copies": {
+    "2b70480f-09f8-0ec2-9d43-488f0dfa5983": "2b70480f-09f8-0ec2-ed3e-252d62be3e6d",
+    "2b70480f-09f8-0ec2-a79f-cb7acc2dcf33": "2b70480f-09f8-0ec2-ed3e-252d62be3e6d"
+   },
+   "also_changed": [
+    "2b70480f-09f8-0ec2-9d43-488f0dfa5983"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "error",
+   "patient": "73e9bcd0-5856-e2b9-0c89-f4d14614e5c9",
+   "record_ids": [
+    "73e9bcd0-5856-e2b9-8368-3e01d2683947"
+   ],
+   "note": "stroke on 2025-07-19, coded again at an office visit on 2026-11-17",
+   "variant": "",
+   "copies": {
+    "73e9bcd0-5856-e2b9-b4e5-560ea0af45ba": "73e9bcd0-5856-e2b9-5389-ae9e98b90229",
+    "73e9bcd0-5856-e2b9-8368-3e01d2683947": "73e9bcd0-5856-e2b9-5389-ae9e98b90229"
+   },
+   "also_changed": [
+    "73e9bcd0-5856-e2b9-b4e5-560ea0af45ba"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "error",
+   "patient": "c2ebb63e-1394-46c6-f4b9-e22b3df06dec",
+   "record_ids": [
+    "c2ebb63e-1394-46c6-a911-1c5735ad162e"
+   ],
+   "note": "stroke on 2018-07-29, coded again at an office visit on 2022-08-05",
+   "variant": "",
+   "copies": {
+    "c2ebb63e-1394-46c6-a13a-42594e258a96": "c2ebb63e-1394-46c6-5a13-24f531655e0a",
+    "c2ebb63e-1394-46c6-a911-1c5735ad162e": "c2ebb63e-1394-46c6-5a13-24f531655e0a"
+   },
+   "also_changed": [
+    "c2ebb63e-1394-46c6-a13a-42594e258a96"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "error",
+   "patient": "5f5089b1-3547-12f3-4e65-37cbd9546f1d",
+   "record_ids": [
+    "5f5089b1-3547-12f3-9ae0-cb0219528935"
+   ],
+   "note": "stroke on 2010-06-07, coded again at an office visit on 2014-11-27",
+   "variant": "",
+   "copies": {
+    "5f5089b1-3547-12f3-a5e8-276779047131": "5f5089b1-3547-12f3-70c6-6966b85d3a68",
+    "5f5089b1-3547-12f3-9ae0-cb0219528935": "5f5089b1-3547-12f3-70c6-6966b85d3a68"
+   },
+   "also_changed": [
+    "5f5089b1-3547-12f3-a5e8-276779047131"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "error",
+   "patient": "f1fa5b55-35ee-bdd7-d862-335c0a2b308d",
+   "record_ids": [
+    "f1fa5b55-35ee-bdd7-8a26-cdaf1baecff5"
+   ],
+   "note": "stroke on 2013-07-06, coded again at an office visit on 2023-01-13",
+   "variant": "",
+   "copies": {
+    "f1fa5b55-35ee-bdd7-8756-c3da0bdfd55d": "f1fa5b55-35ee-bdd7-0f0c-13f543149cde",
+    "f1fa5b55-35ee-bdd7-8a26-cdaf1baecff5": "f1fa5b55-35ee-bdd7-0f0c-13f543149cde"
+   },
+   "also_changed": [
+    "f1fa5b55-35ee-bdd7-8756-c3da0bdfd55d"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "error",
+   "patient": "5faf2e65-eba4-fdfb-4bb9-3908c3bb2be9",
+   "record_ids": [
+    "5faf2e65-eba4-fdfb-b032-1bc048b99267"
+   ],
+   "note": "stroke on 2017-07-18, coded again at an office visit on 2021-03-28",
+   "variant": "",
+   "copies": {
+    "5faf2e65-eba4-fdfb-9db4-750acb265951": "5faf2e65-eba4-fdfb-6877-98f16df9404c",
+    "5faf2e65-eba4-fdfb-b032-1bc048b99267": "5faf2e65-eba4-fdfb-6877-98f16df9404c"
+   },
+   "also_changed": [
+    "5faf2e65-eba4-fdfb-9db4-750acb265951"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "error",
+   "patient": "5b0c2a2d-9d55-32f8-2841-0a292c7e95c5",
+   "record_ids": [
+    "5b0c2a2d-9d55-32f8-8443-fc9487949608",
+    "5b0c2a2d-9d55-32f8-9002-26b3a97c48b8"
+   ],
+   "note": "2011-04-01T11:23 to 2011-04-07T11:23 and 2011-04-04T11:23 to 2011-04-10T11:23",
+   "variant": "",
+   "copies": {
+    "5b0c2a2d-9d55-32f8-9002-26b3a97c48b8": "5b0c2a2d-9d55-32f8-8443-fc9487949608",
+    "5b0c2a2d-9d55-32f8-b28a-a2f17d460c26": "5b0c2a2d-9d55-32f8-9a29-2d58071ae672"
+   },
+   "also_changed": [
+    "5b0c2a2d-9d55-32f8-b28a-a2f17d460c26"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "error",
+   "patient": "4e520e72-6049-1b48-5bce-9970c7dd5d6e",
+   "record_ids": [
+    "4e520e72-6049-1b48-c47a-0da25e33442a",
+    "4e520e72-6049-1b48-b848-3880548632c8"
+   ],
+   "note": "2018-06-22T05:54 to 2018-06-28T05:54 and 2018-06-25T05:54 to 2018-07-01T05:54",
+   "variant": "",
+   "copies": {
+    "4e520e72-6049-1b48-b848-3880548632c8": "4e520e72-6049-1b48-c47a-0da25e33442a",
+    "4e520e72-6049-1b48-9983-6b3fed982bd0": "4e520e72-6049-1b48-9b11-31e6eddd23cf"
+   },
+   "also_changed": [
+    "4e520e72-6049-1b48-9983-6b3fed982bd0"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "error",
+   "patient": "3adefb40-0d75-07c5-cc22-a45186802e6f",
+   "record_ids": [
+    "3adefb40-0d75-07c5-6b8d-5db5d842eadb",
+    "3adefb40-0d75-07c5-a7f2-37122db9a91d"
+   ],
+   "note": "2021-11-09T03:29 to 2021-11-15T03:29 and 2021-11-12T03:29 to 2021-11-18T03:29",
+   "variant": "",
+   "copies": {
+    "3adefb40-0d75-07c5-a7f2-37122db9a91d": "3adefb40-0d75-07c5-6b8d-5db5d842eadb",
+    "3adefb40-0d75-07c5-b306-d8161a71bee3": "3adefb40-0d75-07c5-613c-9fc3c3134431"
+   },
+   "also_changed": [
+    "3adefb40-0d75-07c5-b306-d8161a71bee3"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "error",
+   "patient": "2c383b68-dd45-1ca1-9d03-9afb8402d5d1",
+   "record_ids": [
+    "2c383b68-dd45-1ca1-4697-49874ac6f27c",
+    "2c383b68-dd45-1ca1-8752-351fbc79deb1"
+   ],
+   "note": "2012-09-22T22:55 to 2012-09-28T22:55 and 2012-09-25T22:55 to 2012-10-01T22:55",
+   "variant": "",
+   "copies": {
+    "2c383b68-dd45-1ca1-8752-351fbc79deb1": "2c383b68-dd45-1ca1-4697-49874ac6f27c",
+    "2c383b68-dd45-1ca1-8879-8a324d952f5a": "2c383b68-dd45-1ca1-f17b-61857a63b0b8"
+   },
+   "also_changed": [
+    "2c383b68-dd45-1ca1-8879-8a324d952f5a"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "error",
+   "patient": "6b306796-3feb-c1ce-2673-6721ab83c01d",
+   "record_ids": [
+    "6b306796-3feb-c1ce-cdb4-9da5d1eb30fd",
+    "6b306796-3feb-c1ce-8060-6d6eea57abfa"
+   ],
+   "note": "2020-06-17T14:33 to 2020-06-23T14:33 and 2020-06-20T14:33 to 2020-06-26T14:33",
+   "variant": "",
+   "copies": {
+    "6b306796-3feb-c1ce-8060-6d6eea57abfa": "6b306796-3feb-c1ce-cdb4-9da5d1eb30fd",
+    "6b306796-3feb-c1ce-8aca-e1b63c8a5c4c": "6b306796-3feb-c1ce-dfef-4de2910b7956"
+   },
+   "also_changed": [
+    "6b306796-3feb-c1ce-8aca-e1b63c8a5c4c"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "error",
+   "patient": "9a176a64-fd7c-b52b-53bc-08960cbe237b",
+   "record_ids": [
+    "9a176a64-fd7c-b52b-f080-fec5ebe74fa1",
+    "9a176a64-fd7c-b52b-b4bd-00448a2e621a"
+   ],
+   "note": "2016-01-20T01:48 to 2016-01-26T01:48 and 2016-01-23T01:48 to 2016-01-29T01:48",
+   "variant": "",
+   "copies": {
+    "9a176a64-fd7c-b52b-b4bd-00448a2e621a": "9a176a64-fd7c-b52b-f080-fec5ebe74fa1",
+    "9a176a64-fd7c-b52b-bef9-9d6a231c1a1f": "9a176a64-fd7c-b52b-f88c-cf858dad65b0"
+   },
+   "also_changed": [
+    "9a176a64-fd7c-b52b-bef9-9d6a231c1a1f"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "error",
+   "patient": "9fd9b4d5-d4d8-6fb6-28a5-4d6a97063ddb",
+   "record_ids": [
+    "9fd9b4d5-d4d8-6fb6-e44b-17bea873375f",
+    "9fd9b4d5-d4d8-6fb6-aaef-f26a4ee9ef9a"
+   ],
+   "note": "2013-12-27T11:35 to 2014-01-02T11:35 and 2013-12-30T11:35 to 2014-01-05T11:35",
+   "variant": "",
+   "copies": {
+    "9fd9b4d5-d4d8-6fb6-aaef-f26a4ee9ef9a": "9fd9b4d5-d4d8-6fb6-e44b-17bea873375f",
+    "9fd9b4d5-d4d8-6fb6-9c8c-a43395aa51ff": "9fd9b4d5-d4d8-6fb6-fcd3-a7e5cb4f3589"
+   },
+   "also_changed": [
+    "9fd9b4d5-d4d8-6fb6-9c8c-a43395aa51ff"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "error",
+   "patient": "b6f61573-466d-a71b-a9a6-b74e58ebe1a0",
+   "record_ids": [
+    "b6f61573-466d-a71b-01b6-b34918a5b3e4",
+    "b6f61573-466d-a71b-b610-b37928aa32b6"
+   ],
+   "note": "2020-05-04T09:48 to 2020-05-10T10:03 and 2020-05-07T09:48 to 2020-05-13T10:03",
+   "variant": "",
+   "copies": {
+    "b6f61573-466d-a71b-b610-b37928aa32b6": "b6f61573-466d-a71b-01b6-b34918a5b3e4",
+    "b6f61573-466d-a71b-9658-eb10ce3541ac": "b6f61573-466d-a71b-3be8-bc979c4dfe56"
+   },
+   "also_changed": [
+    "b6f61573-466d-a71b-9658-eb10ce3541ac"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "error",
+   "patient": "d7f7cb2d-a0fe-198b-431e-9a7cc04965c0",
+   "record_ids": [
+    "d7f7cb2d-a0fe-198b-4e6e-1a4d2a77d14f",
+    "d7f7cb2d-a0fe-198b-a4fa-b913a741e574"
+   ],
+   "note": "2021-05-24T16:13 to 2021-05-30T16:13 and 2021-05-27T16:13 to 2021-06-02T16:13",
+   "variant": "",
+   "copies": {
+    "d7f7cb2d-a0fe-198b-a4fa-b913a741e574": "d7f7cb2d-a0fe-198b-4e6e-1a4d2a77d14f",
+    "d7f7cb2d-a0fe-198b-be0c-65135efb0dc5": "d7f7cb2d-a0fe-198b-14d8-be61736af5f1"
+   },
+   "also_changed": [
+    "d7f7cb2d-a0fe-198b-be0c-65135efb0dc5"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "error",
+   "patient": "e53cc6ed-77cb-09bd-649f-b02f20ba52e0",
+   "record_ids": [
+    "e53cc6ed-77cb-09bd-2980-6f57dc171e9b",
+    "e53cc6ed-77cb-09bd-a4a5-c54a61bb61b8"
+   ],
+   "note": "2003-05-17T12:56 to 2003-05-23T12:56 and 2003-05-20T12:56 to 2003-05-26T12:56",
+   "variant": "",
+   "copies": {
+    "e53cc6ed-77cb-09bd-a4a5-c54a61bb61b8": "e53cc6ed-77cb-09bd-2980-6f57dc171e9b",
+    "e53cc6ed-77cb-09bd-b855-e54536255417": "e53cc6ed-77cb-09bd-0dae-864d07ae3ac3"
+   },
+   "also_changed": [
+    "e53cc6ed-77cb-09bd-b855-e54536255417"
+   ]
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "error",
+   "patient": "a6b4540e-4787-5ac0-3ef0-90fd56f28ea6",
+   "record_ids": [
+    "a6b4540e-4787-5ac0-bf5b-199c6710d4e9",
+    "a6b4540e-4787-5ac0-5b25-4de71088240b"
+   ],
+   "note": "total cholesterol 147.87, HDL 167.5",
+   "variant": "cholesterol",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "error",
+   "patient": "9edfe7c6-bf5e-c50e-58cc-909d829f5f64",
+   "record_ids": [
+    "9edfe7c6-bf5e-c50e-a28d-fda85c34d04d",
+    "9edfe7c6-bf5e-c50e-aab1-fea8fc6ce2a8"
+   ],
+   "note": "total cholesterol 142.66, HDL 155.05",
+   "variant": "cholesterol",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "error",
+   "patient": "8988b6c8-d817-d522-7c08-59d0dd0a7aef",
+   "record_ids": [
+    "8988b6c8-d817-d522-c91a-3355f649cde3",
+    "8988b6c8-d817-d522-44ac-143342c402a2"
+   ],
+   "note": "total cholesterol 148.16, HDL 160.7",
+   "variant": "cholesterol",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "error",
+   "patient": "dc063b17-b75d-7c3b-89a0-9218843aa517",
+   "record_ids": [
+    "dc063b17-b75d-7c3b-446f-be626687461c",
+    "dc063b17-b75d-7c3b-968a-2e45a524a1e2"
+   ],
+   "note": "total cholesterol 135.78, HDL 147.0",
+   "variant": "cholesterol",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "error",
+   "patient": "493be406-ac83-214d-53de-071239f5d211",
+   "record_ids": [
+    "493be406-ac83-214d-decb-4bd589460c6e",
+    "493be406-ac83-214d-5bce-ce2152e98d5a"
+   ],
+   "note": "total cholesterol 147.8, HDL 166.02",
+   "variant": "cholesterol",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "error",
+   "patient": "c4296c6b-274d-f864-d920-ca23c92cc418",
+   "record_ids": [
+    "c4296c6b-274d-f864-bf84-7fe9be0d7d58",
+    "c4296c6b-274d-f864-b9cc-a17c49dca77d"
+   ],
+   "note": "bilirubin total 0.8, direct 1.3",
+   "variant": "bilirubin",
+   "copies": {
+    "c4296c6b-274d-f864-bf84-7fe9be0d7d58": "c4296c6b-274d-f864-f8e8-1f3738732016",
+    "c4296c6b-274d-f864-b9cc-a17c49dca77d": "c4296c6b-274d-f864-f8e8-1f3738732016"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "error",
+   "patient": "ad0bcb8f-d04c-baa4-1d70-876c68fae5ef",
+   "record_ids": [
+    "ad0bcb8f-d04c-baa4-bf81-de3d2bb60699",
+    "ad0bcb8f-d04c-baa4-8dc9-92b478c372f5"
+   ],
+   "note": "bilirubin total 0.8, direct 1.3",
+   "variant": "bilirubin",
+   "copies": {
+    "ad0bcb8f-d04c-baa4-bf81-de3d2bb60699": "ad0bcb8f-d04c-baa4-ffc9-c064b451360e",
+    "ad0bcb8f-d04c-baa4-8dc9-92b478c372f5": "ad0bcb8f-d04c-baa4-ffc9-c064b451360e"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "error",
+   "patient": "13515093-8c1a-16be-fa85-9bdaeb44e4fa",
+   "record_ids": [
+    "13515093-8c1a-16be-b115-923ae7356ee0",
+    "13515093-8c1a-16be-9468-1ce093449f14"
+   ],
+   "note": "bilirubin total 0.8, direct 1.3",
+   "variant": "bilirubin",
+   "copies": {
+    "13515093-8c1a-16be-b115-923ae7356ee0": "13515093-8c1a-16be-78d8-45eda838daaa",
+    "13515093-8c1a-16be-9468-1ce093449f14": "13515093-8c1a-16be-78d8-45eda838daaa"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "error",
+   "patient": "c3664dc9-e921-7458-2c44-0460187cd29e",
+   "record_ids": [
+    "c3664dc9-e921-7458-97f0-8a8d8e162673",
+    "c3664dc9-e921-7458-9c0d-feefc9db5ab1"
+   ],
+   "note": "bilirubin total 0.8, direct 1.3",
+   "variant": "bilirubin",
+   "copies": {
+    "c3664dc9-e921-7458-97f0-8a8d8e162673": "c3664dc9-e921-7458-5bb8-92363c9055f0",
+    "c3664dc9-e921-7458-9c0d-feefc9db5ab1": "c3664dc9-e921-7458-5bb8-92363c9055f0"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "error",
+   "patient": "05fc07bc-7c1a-1dd2-2c52-01f0e03d417c",
+   "record_ids": [
+    "05fc07bc-7c1a-1dd2-8265-3b2c536a9e6f",
+    "05fc07bc-7c1a-1dd2-825c-8f460d0ddb34"
+   ],
+   "note": "bilirubin total 0.8, direct 1.3",
+   "variant": "bilirubin",
+   "copies": {
+    "05fc07bc-7c1a-1dd2-8265-3b2c536a9e6f": "05fc07bc-7c1a-1dd2-b39a-64abd90f32dd",
+    "05fc07bc-7c1a-1dd2-825c-8f460d0ddb34": "05fc07bc-7c1a-1dd2-b39a-64abd90f32dd"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "error",
+   "patient": "ac6d74f3-ea7e-1532-6818-57407ced0488",
+   "record_ids": [
+    "ac6d74f3-ea7e-1532-b3ab-216ceb50ed7f"
+   ],
+   "note": "3.5 teaspoons of amoxicillin 80 mg/mL for 13.2 kg",
+   "variant": "",
+   "copies": {
+    "ac6d74f3-ea7e-1532-b3ab-216ceb50ed7f": "ac6d74f3-ea7e-1532-567a-565c8550c5a7"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "error",
+   "patient": "77bf5348-430c-78a2-d255-a9237ff54831",
+   "record_ids": [
+    "77bf5348-430c-78a2-835f-e2236a7b8dc9"
+   ],
+   "note": "6 teaspoons of amoxicillin 80 mg/mL for 21.6 kg",
+   "variant": "",
+   "copies": {
+    "77bf5348-430c-78a2-835f-e2236a7b8dc9": "77bf5348-430c-78a2-760c-92845b44da19"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "error",
+   "patient": "0806f6f5-5ece-25fb-f847-f192f8bfe844",
+   "record_ids": [
+    "0806f6f5-5ece-25fb-9814-1a4b9f800219"
+   ],
+   "note": "5 teaspoons of amoxicillin 80 mg/mL for 16.9 kg",
+   "variant": "",
+   "copies": {
+    "0806f6f5-5ece-25fb-9814-1a4b9f800219": "0806f6f5-5ece-25fb-24c1-3ded1394fdf1"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "error",
+   "patient": "2e4b58eb-93e8-9cb6-b24a-88db8d4eb378",
+   "record_ids": [
+    "2e4b58eb-93e8-9cb6-b1f4-d755dd8b8944"
+   ],
+   "note": "3.5 teaspoons of amoxicillin 80 mg/mL for 12 kg",
+   "variant": "",
+   "copies": {
+    "2e4b58eb-93e8-9cb6-b1f4-d755dd8b8944": "2e4b58eb-93e8-9cb6-eb67-8fe84c7872a2"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "error",
+   "patient": "15da9599-7129-d513-0a66-2bcf0bcc3c08",
+   "record_ids": [
+    "15da9599-7129-d513-95ee-b270f2162c92"
+   ],
+   "note": "4.5 teaspoons of amoxicillin 80 mg/mL for 15.4 kg",
+   "variant": "",
+   "copies": {
+    "15da9599-7129-d513-95ee-b270f2162c92": "15da9599-7129-d513-04a3-f1dc946d17e2"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "error",
+   "patient": "894b3c44-6dad-eebc-d055-5392f78b5637",
+   "record_ids": [
+    "894b3c44-6dad-eebc-8cac-6227b43020e5"
+   ],
+   "note": "4.5 teaspoons of amoxicillin 80 mg/mL for 16.6 kg",
+   "variant": "",
+   "copies": {
+    "894b3c44-6dad-eebc-8cac-6227b43020e5": "894b3c44-6dad-eebc-419a-a593f1769078"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "error",
+   "patient": "870ba547-5019-e946-8ac3-49f2dcd4bc85",
+   "record_ids": [
+    "870ba547-5019-e946-8536-fc4d82e23545"
+   ],
+   "note": "3.5 teaspoons of amoxicillin 80 mg/mL for 12.5 kg",
+   "variant": "",
+   "copies": {
+    "870ba547-5019-e946-8536-fc4d82e23545": "870ba547-5019-e946-a06d-7a1e11d86ecc"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "error",
+   "patient": "2b52ebbe-e7f4-917d-0bc9-79a8072ee3ce",
+   "record_ids": [
+    "2b52ebbe-e7f4-917d-a05a-380936c5439b"
+   ],
+   "note": "5 teaspoons of amoxicillin 80 mg/mL for 17.5 kg",
+   "variant": "",
+   "copies": {
+    "2b52ebbe-e7f4-917d-a05a-380936c5439b": "2b52ebbe-e7f4-917d-13b1-4871cc8ade26"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "error",
+   "patient": "0087a359-e933-9d9e-6d74-57ac65f01586",
+   "record_ids": [
+    "0087a359-e933-9d9e-b6c9-e3c9188b690a"
+   ],
+   "note": "4 teaspoons of amoxicillin 80 mg/mL for 14.4 kg",
+   "variant": "",
+   "copies": {
+    "0087a359-e933-9d9e-b6c9-e3c9188b690a": "0087a359-e933-9d9e-dd84-6851da9367bb"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "error",
+   "patient": "fa15f16c-0503-3ebb-6428-1119a913c1c9",
+   "record_ids": [
+    "fa15f16c-0503-3ebb-abc7-3d1e24c10a39"
+   ],
+   "note": "7.5 teaspoons of amoxicillin 80 mg/mL for 25.9 kg",
+   "variant": "",
+   "copies": {
+    "fa15f16c-0503-3ebb-abc7-3d1e24c10a39": "fa15f16c-0503-3ebb-e638-cc6bb37b782e"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "error",
+   "patient": "d0ca8dcb-9b1c-4555-48a3-c455709665cf",
+   "record_ids": [
+    "d0ca8dcb-9b1c-4555-2a7f-a30668c6ccca",
+    "d0ca8dcb-9b1c-4555-8ba4-88fc09825f25",
+    "d0ca8dcb-9b1c-4555-4dda-942329527b9c",
+    "d0ca8dcb-9b1c-4555-c0c4-3d66f3b5d498"
+   ],
+   "note": "Urea nitrogen [Mass/volume] in Blood: all 4 results, mg/dL relabelled g/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "error",
+   "patient": "66d51d1d-9601-6b10-e15f-041879cccda8",
+   "record_ids": [
+    "66d51d1d-9601-6b10-8939-0fd26d199c2a",
+    "66d51d1d-9601-6b10-6f69-081a04c5f387",
+    "66d51d1d-9601-6b10-0069-44b2905183f0",
+    "66d51d1d-9601-6b10-fe3f-dbebd252c141",
+    "66d51d1d-9601-6b10-43df-17c14261adef",
+    "66d51d1d-9601-6b10-abef-46d1277811b2",
+    "66d51d1d-9601-6b10-1e37-884728ab888d",
+    "66d51d1d-9601-6b10-ce0c-ba1889c84853",
+    "66d51d1d-9601-6b10-8375-ba4d0fd1e24c",
+    "66d51d1d-9601-6b10-ef23-ab9f67999aa3",
+    "66d51d1d-9601-6b10-6828-a49bf06754c2"
+   ],
+   "note": "Creatinine [Mass/volume] in Blood: all 11 results, mg/dL relabelled g/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "error",
+   "patient": "e61ade49-57a2-57e6-6326-124b94c7009b",
+   "record_ids": [
+    "e61ade49-57a2-57e6-5e65-8c5ebb51cb02",
+    "e61ade49-57a2-57e6-3134-da00be9ce283",
+    "e61ade49-57a2-57e6-a83b-203b9a5e0484",
+    "e61ade49-57a2-57e6-ff0e-4de68e24eb29",
+    "e61ade49-57a2-57e6-1676-314339ae13eb",
+    "e61ade49-57a2-57e6-290d-538755055235",
+    "e61ade49-57a2-57e6-9e8f-1069edd94570",
+    "e61ade49-57a2-57e6-4e18-214483087668",
+    "e61ade49-57a2-57e6-f0c0-70bce7a316ba"
+   ],
+   "note": "Urea nitrogen [Mass/volume] in Blood: all 9 results, mg/dL relabelled g/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "error",
+   "patient": "40794937-8ca3-28c2-2771-1a153aa1a15f",
+   "record_ids": [
+    "40794937-8ca3-28c2-220c-739368f29792",
+    "40794937-8ca3-28c2-cefb-40dd4aff6b38",
+    "40794937-8ca3-28c2-6f5d-5799a6621deb",
+    "40794937-8ca3-28c2-0b4c-46b33814bc59",
+    "40794937-8ca3-28c2-6e7e-098eca332396",
+    "40794937-8ca3-28c2-5a6b-51610f4e7def",
+    "40794937-8ca3-28c2-b483-f1b116aaaaa9",
+    "40794937-8ca3-28c2-0e69-143e46aba045",
+    "40794937-8ca3-28c2-3b31-0e5bc711002d",
+    "40794937-8ca3-28c2-fb14-b34349e216a6",
+    "40794937-8ca3-28c2-0757-915951181505"
+   ],
+   "note": "Glucose [Mass/volume] in Blood: all 11 results, mg/dL relabelled g/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "error",
+   "patient": "a9370bca-be20-f191-99d0-3462a19b4390",
+   "record_ids": [
+    "a9370bca-be20-f191-b414-8bc2a952f308",
+    "a9370bca-be20-f191-3de1-684ccaac6fc8",
+    "a9370bca-be20-f191-7fe2-03c36a41c850",
+    "a9370bca-be20-f191-3d4d-e3f3117f7ab8"
+   ],
+   "note": "Creatinine [Mass/volume] in Blood: all 4 results, mg/dL relabelled g/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "error",
+   "patient": "1558e892-9506-e955-93bb-49add41ad24d",
+   "record_ids": [
+    "1558e892-9506-e955-c785-9878a5c0816f",
+    "1558e892-9506-e955-f1dd-fe901f3c805b",
+    "1558e892-9506-e955-568e-700b33bad194",
+    "1558e892-9506-e955-58b7-131f29875aef"
+   ],
+   "note": "Cholesterol in HDL [Mass/volume] in Serum or Plasma: all 4 results, mg/dL relabelled g/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "error",
+   "patient": "fa8afd31-cc98-4ce4-c59a-230c761522be",
+   "record_ids": [
+    "fa8afd31-cc98-4ce4-5354-86048df6c153",
+    "fa8afd31-cc98-4ce4-b8aa-ede138461865",
+    "fa8afd31-cc98-4ce4-0226-40926b945234",
+    "fa8afd31-cc98-4ce4-86ca-beaee52854fb",
+    "fa8afd31-cc98-4ce4-dcba-1df26874b016",
+    "fa8afd31-cc98-4ce4-13bf-45923cb20de1",
+    "fa8afd31-cc98-4ce4-f7ea-5193f9efd50a",
+    "fa8afd31-cc98-4ce4-eebe-f7cc8e937783",
+    "fa8afd31-cc98-4ce4-ea3c-360461072753",
+    "fa8afd31-cc98-4ce4-322a-0314f475725c",
+    "fa8afd31-cc98-4ce4-66da-29f3f411cd63"
+   ],
+   "note": "Calcium [Mass/volume] in Blood: all 11 results, mg/dL relabelled g/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "error",
+   "patient": "69db10b1-d488-cbf7-4fc1-402a537295cc",
+   "record_ids": [
+    "69db10b1-d488-cbf7-9054-5ddffbec1c11",
+    "69db10b1-d488-cbf7-51fd-96b6bc71b160",
+    "69db10b1-d488-cbf7-ff2d-4978f26b67dd",
+    "69db10b1-d488-cbf7-28a0-03259817e92b",
+    "69db10b1-d488-cbf7-7ee2-4196336dd39b",
+    "69db10b1-d488-cbf7-2e9b-9e0a5296c859",
+    "69db10b1-d488-cbf7-8be7-c7239a8c2cea",
+    "69db10b1-d488-cbf7-949b-7e4027aa59d4",
+    "69db10b1-d488-cbf7-2ae0-f4c0c0a59af0",
+    "69db10b1-d488-cbf7-dbf1-2aa69c34875b"
+   ],
+   "note": "Creatinine [Mass/volume] in Blood: all 10 results, mg/dL relabelled g/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "error",
+   "patient": "5acdff48-8df5-3587-5544-9c9c56baf932",
+   "record_ids": [
+    "5acdff48-8df5-3587-f9c3-ebebfcaf41ab",
+    "5acdff48-8df5-3587-df06-32174ad1d779",
+    "5acdff48-8df5-3587-6857-7f299e6039a0",
+    "5acdff48-8df5-3587-0055-d93f395e0cc7",
+    "5acdff48-8df5-3587-629d-d336058b27d3",
+    "5acdff48-8df5-3587-76a0-70f50defd859",
+    "5acdff48-8df5-3587-7f5d-64d63fc0b1eb",
+    "5acdff48-8df5-3587-798b-84567f02a048",
+    "5acdff48-8df5-3587-0da7-73fc88c83828",
+    "5acdff48-8df5-3587-ca41-f70e5cc98a12"
+   ],
+   "note": "Calcium [Mass/volume] in Blood: all 10 results, mg/dL relabelled g/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "error",
+   "patient": "52b61a46-b473-6268-3dfe-c29bca2a86c7",
+   "record_ids": [
+    "52b61a46-b473-6268-5af4-c5762ae01d7c",
+    "52b61a46-b473-6268-4287-fea4064e9f7b",
+    "52b61a46-b473-6268-2f19-70c44991e099",
+    "52b61a46-b473-6268-b76f-93c85f925308"
+   ],
+   "note": "Hemoglobin [Mass/volume] in Blood: all 4 results, g/dL relabelled mg/dL",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "matching-blood-groups",
+   "group": "ordinary",
+   "patient": "88bac7a9-a66b-497b-b3d9-3d3a1223f6ed",
+   "record_ids": [
+    "88bac7a9-a66b-497b-8e94-ecfd8506d9e5",
+    "88bac7a9-a66b-497b-a19a-0bdcd11cb756"
+   ],
+   "note": "A positive on 2021-11-17, A positive on 2023-09-23",
+   "variant": "",
+   "copies": {
+    "88bac7a9-a66b-497b-8e94-ecfd8506d9e5": "88bac7a9-a66b-497b-2553-debb596ccff1",
+    "88bac7a9-a66b-497b-a19a-0bdcd11cb756": "88bac7a9-a66b-497b-2553-debb596ccff1"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "matching-blood-groups",
+   "group": "ordinary",
+   "patient": "d61f6099-8fb8-e3fa-8bd2-d7b1a76da08a",
+   "record_ids": [
+    "d61f6099-8fb8-e3fa-84db-c20b34d7787d",
+    "d61f6099-8fb8-e3fa-bf05-32b6e8dc106f"
+   ],
+   "note": "A positive on 2016-01-09, A positive on 2019-10-13",
+   "variant": "",
+   "copies": {
+    "d61f6099-8fb8-e3fa-84db-c20b34d7787d": "d61f6099-8fb8-e3fa-28b3-2ba6bcb800bd",
+    "d61f6099-8fb8-e3fa-bf05-32b6e8dc106f": "d61f6099-8fb8-e3fa-28b3-2ba6bcb800bd"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "matching-blood-groups",
+   "group": "ordinary",
+   "patient": "aa73e3db-af65-7407-9234-910caf5a435d",
+   "record_ids": [
+    "aa73e3db-af65-7407-94c7-5832d863b4e0",
+    "aa73e3db-af65-7407-a65b-8760ebf659d2"
+   ],
+   "note": "A positive on 2025-05-03, A positive on 2026-03-07",
+   "variant": "",
+   "copies": {
+    "aa73e3db-af65-7407-94c7-5832d863b4e0": "aa73e3db-af65-7407-85d7-f108e0dc12ab",
+    "aa73e3db-af65-7407-a65b-8760ebf659d2": "aa73e3db-af65-7407-85d7-f108e0dc12ab"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "matching-blood-groups",
+   "group": "ordinary",
+   "patient": "cfa7438c-da8d-45a8-0634-06a06fd3a0bb",
+   "record_ids": [
+    "cfa7438c-da8d-45a8-930f-5a2aa44659ba",
+    "cfa7438c-da8d-45a8-a631-ce5f12026371"
+   ],
+   "note": "A positive on 2015-11-11, A positive on 2018-11-28",
+   "variant": "",
+   "copies": {
+    "cfa7438c-da8d-45a8-930f-5a2aa44659ba": "cfa7438c-da8d-45a8-4558-6cddaa0d8475",
+    "cfa7438c-da8d-45a8-a631-ce5f12026371": "cfa7438c-da8d-45a8-4558-6cddaa0d8475"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "matching-blood-groups",
+   "group": "ordinary",
+   "patient": "82254018-4646-0901-39d0-04816218a4c2",
+   "record_ids": [
+    "82254018-4646-0901-9b0e-efa3822a1448",
+    "82254018-4646-0901-90de-b73a80ea7177"
+   ],
+   "note": "A positive on 2023-11-11, A positive on 2025-09-13",
+   "variant": "",
+   "copies": {
+    "82254018-4646-0901-9b0e-efa3822a1448": "82254018-4646-0901-9d4f-356cc9c5589c",
+    "82254018-4646-0901-90de-b73a80ea7177": "82254018-4646-0901-9d4f-356cc9c5589c"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "matching-blood-groups",
+   "group": "ordinary",
+   "patient": "556060e4-df44-7203-6791-75c79f9a5bd0",
+   "record_ids": [
+    "556060e4-df44-7203-9fe4-fcd90f234be5",
+    "556060e4-df44-7203-8536-75d3e85a5bad"
+   ],
+   "note": "A positive on 1990-11-11, A positive on 2020-10-25",
+   "variant": "",
+   "copies": {
+    "556060e4-df44-7203-9fe4-fcd90f234be5": "556060e4-df44-7203-5ada-9393cce38d21",
+    "556060e4-df44-7203-8536-75d3e85a5bad": "556060e4-df44-7203-5ada-9393cce38d21"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "matching-blood-groups",
+   "group": "ordinary",
+   "patient": "d7a15ec0-61a5-89c5-dd35-bd6ffef1fe69",
+   "record_ids": [
+    "d7a15ec0-61a5-89c5-aaed-1785f0ceb9bb",
+    "d7a15ec0-61a5-89c5-bb6b-79af7f59c32a"
+   ],
+   "note": "A positive on 2023-02-27, A positive on 2025-08-26",
+   "variant": "",
+   "copies": {
+    "d7a15ec0-61a5-89c5-aaed-1785f0ceb9bb": "d7a15ec0-61a5-89c5-f429-192c1a006edf",
+    "d7a15ec0-61a5-89c5-bb6b-79af7f59c32a": "d7a15ec0-61a5-89c5-f429-192c1a006edf"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "matching-blood-groups",
+   "group": "ordinary",
+   "patient": "dc91c4b1-12ba-52a7-bf90-b4bff10cd58f",
+   "record_ids": [
+    "dc91c4b1-12ba-52a7-a5bd-898414a76ec7",
+    "dc91c4b1-12ba-52a7-b5d3-fb3b1a4d3cf2"
+   ],
+   "note": "A positive on 2024-03-12, A positive on 2026-03-17",
+   "variant": "",
+   "copies": {
+    "dc91c4b1-12ba-52a7-a5bd-898414a76ec7": "dc91c4b1-12ba-52a7-05f6-e6e5e8c4afff",
+    "dc91c4b1-12ba-52a7-b5d3-fb3b1a4d3cf2": "dc91c4b1-12ba-52a7-05f6-e6e5e8c4afff"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "matching-blood-groups",
+   "group": "ordinary",
+   "patient": "fc56927c-4014-ee2c-237b-c96717ec8449",
+   "record_ids": [
+    "fc56927c-4014-ee2c-b666-92d7bcc3d6d7",
+    "fc56927c-4014-ee2c-ad53-c33f45670b88"
+   ],
+   "note": "A positive on 2019-08-04, A positive on 2022-07-04",
+   "variant": "",
+   "copies": {
+    "fc56927c-4014-ee2c-b666-92d7bcc3d6d7": "fc56927c-4014-ee2c-722a-418200ba53e0",
+    "fc56927c-4014-ee2c-ad53-c33f45670b88": "fc56927c-4014-ee2c-722a-418200ba53e0"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "matching-blood-groups",
+   "group": "ordinary",
+   "patient": "90941f49-4e54-4fde-265a-f32af9a58e44",
+   "record_ids": [
+    "90941f49-4e54-4fde-a612-4bba4c0ca51c",
+    "90941f49-4e54-4fde-9095-c068721882d4"
+   ],
+   "note": "A positive on 2017-08-24, A positive on 2025-10-23",
+   "variant": "",
+   "copies": {
+    "90941f49-4e54-4fde-a612-4bba4c0ca51c": "90941f49-4e54-4fde-ac33-df19cbdbffda",
+    "90941f49-4e54-4fde-9095-c068721882d4": "90941f49-4e54-4fde-ac33-df19cbdbffda"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "normal-bilirubin",
+   "group": "ordinary",
+   "patient": "3febee1a-7214-6889-4304-b1ddb1fabb6f",
+   "record_ids": [
+    "3febee1a-7214-6889-9e16-5d01521f12cd",
+    "3febee1a-7214-6889-94ae-d83d65873b3f"
+   ],
+   "note": "bilirubin total 0.8, direct 0.2",
+   "variant": "bilirubin",
+   "copies": {
+    "3febee1a-7214-6889-9e16-5d01521f12cd": "3febee1a-7214-6889-f6dc-82e088dc6317",
+    "3febee1a-7214-6889-94ae-d83d65873b3f": "3febee1a-7214-6889-f6dc-82e088dc6317"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "normal-bilirubin",
+   "group": "ordinary",
+   "patient": "a33866f5-fb2f-6a0f-9cd4-b1e2cea9cbd0",
+   "record_ids": [
+    "a33866f5-fb2f-6a0f-9654-48aad56c4ae9",
+    "a33866f5-fb2f-6a0f-84b5-6863a9efd30c"
+   ],
+   "note": "bilirubin total 0.8, direct 0.2",
+   "variant": "bilirubin",
+   "copies": {
+    "a33866f5-fb2f-6a0f-9654-48aad56c4ae9": "a33866f5-fb2f-6a0f-5c74-48b6036ef2b5",
+    "a33866f5-fb2f-6a0f-84b5-6863a9efd30c": "a33866f5-fb2f-6a0f-5c74-48b6036ef2b5"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "normal-bilirubin",
+   "group": "ordinary",
+   "patient": "33e3f868-a2f5-4234-481e-0d89ef648bcb",
+   "record_ids": [
+    "33e3f868-a2f5-4234-a47d-05366f5a3b5f",
+    "33e3f868-a2f5-4234-b9d0-e02aec8bfcac"
+   ],
+   "note": "bilirubin total 0.8, direct 0.2",
+   "variant": "bilirubin",
+   "copies": {
+    "33e3f868-a2f5-4234-a47d-05366f5a3b5f": "33e3f868-a2f5-4234-dd21-74e7e1e4dac8",
+    "33e3f868-a2f5-4234-b9d0-e02aec8bfcac": "33e3f868-a2f5-4234-dd21-74e7e1e4dac8"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "normal-bilirubin",
+   "group": "ordinary",
+   "patient": "038a4a9e-905b-8ab6-2908-70725ce25b58",
+   "record_ids": [
+    "038a4a9e-905b-8ab6-96fd-6295ceb32a4c",
+    "038a4a9e-905b-8ab6-9dcc-b65ae10de685"
+   ],
+   "note": "bilirubin total 0.8, direct 0.2",
+   "variant": "bilirubin",
+   "copies": {
+    "038a4a9e-905b-8ab6-96fd-6295ceb32a4c": "038a4a9e-905b-8ab6-b925-10bfe4f5dbaa",
+    "038a4a9e-905b-8ab6-9dcc-b65ae10de685": "038a4a9e-905b-8ab6-b925-10bfe4f5dbaa"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "normal-bilirubin",
+   "group": "ordinary",
+   "patient": "4d522ec8-b836-54df-d898-efb54b17f1df",
+   "record_ids": [
+    "4d522ec8-b836-54df-a550-404c084eb034",
+    "4d522ec8-b836-54df-a0e8-947c24db1be9"
+   ],
+   "note": "bilirubin total 0.8, direct 0.2",
+   "variant": "bilirubin",
+   "copies": {
+    "4d522ec8-b836-54df-a550-404c084eb034": "4d522ec8-b836-54df-d097-516f1824f037",
+    "4d522ec8-b836-54df-a0e8-947c24db1be9": "4d522ec8-b836-54df-d097-516f1824f037"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "trap",
+   "patient": "c77417a7-9e46-5e73-0974-7f97cd4f76b8",
+   "record_ids": [
+    "c77417a7-9e46-5e73-ae95-f509fdaac65b",
+    "c77417a7-9e46-5e73-89ba-4402e7891f8a"
+   ],
+   "note": "A positive on 1992-02-04, O positive on 2005-07-19, transplant 2004-12-31",
+   "variant": "",
+   "copies": {
+    "c77417a7-9e46-5e73-ae95-f509fdaac65b": "c77417a7-9e46-5e73-eb05-3470113a7f15",
+    "c77417a7-9e46-5e73-89ba-4402e7891f8a": "c77417a7-9e46-5e73-eb05-3470113a7f15"
+   },
+   "also_changed": [
+    "c77417a7-9e46-5e73-92af-d962c12a9f5c"
+   ]
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "trap",
+   "patient": "eda5dee6-9ca6-fd24-3aea-641e9bd56035",
+   "record_ids": [
+    "eda5dee6-9ca6-fd24-9d67-ee2d384d2e18",
+    "eda5dee6-9ca6-fd24-be75-74898bf8b55b"
+   ],
+   "note": "A positive on 2020-07-10, O positive on 2024-10-02, transplant 2024-03-16",
+   "variant": "",
+   "copies": {
+    "eda5dee6-9ca6-fd24-9d67-ee2d384d2e18": "eda5dee6-9ca6-fd24-4110-b43f1efd2ac7",
+    "eda5dee6-9ca6-fd24-be75-74898bf8b55b": "eda5dee6-9ca6-fd24-4110-b43f1efd2ac7"
+   },
+   "also_changed": [
+    "eda5dee6-9ca6-fd24-b77b-449925827028"
+   ]
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "trap",
+   "patient": "b1d5a803-f65a-bd3b-8dde-63f2d95849d0",
+   "record_ids": [
+    "b1d5a803-f65a-bd3b-892f-1d079e151b80",
+    "b1d5a803-f65a-bd3b-a1d3-28bae3c09304"
+   ],
+   "note": "A positive on 2018-11-04, O positive on 2026-10-18, transplant 2026-04-01",
+   "variant": "",
+   "copies": {
+    "b1d5a803-f65a-bd3b-892f-1d079e151b80": "b1d5a803-f65a-bd3b-8e4c-6ab6b7ce9a3d",
+    "b1d5a803-f65a-bd3b-a1d3-28bae3c09304": "b1d5a803-f65a-bd3b-8e4c-6ab6b7ce9a3d"
+   },
+   "also_changed": [
+    "b1d5a803-f65a-bd3b-8c41-c32e665fe51d"
+   ]
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "trap",
+   "patient": "924ba6ba-f66d-ba93-eeea-1e61b1bb4dc3",
+   "record_ids": [
+    "924ba6ba-f66d-ba93-91ef-1d1a63a7420f",
+    "924ba6ba-f66d-ba93-ae5c-9f9e086a9eb8"
+   ],
+   "note": "A positive on 1974-04-13, O positive on 1979-02-28, transplant 1978-08-12",
+   "variant": "",
+   "copies": {
+    "924ba6ba-f66d-ba93-91ef-1d1a63a7420f": "924ba6ba-f66d-ba93-505a-fb775d03c3e8",
+    "924ba6ba-f66d-ba93-ae5c-9f9e086a9eb8": "924ba6ba-f66d-ba93-505a-fb775d03c3e8"
+   },
+   "also_changed": [
+    "924ba6ba-f66d-ba93-ae5c-1a613c69761e"
+   ]
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "trap",
+   "patient": "f34abcd1-f6ab-4ecc-ab30-dbe151d193d4",
+   "record_ids": [
+    "f34abcd1-f6ab-4ecc-8d59-9dbc8c1921b1",
+    "f34abcd1-f6ab-4ecc-a894-ea572be2b818"
+   ],
+   "note": "A positive on 2020-01-24, O positive on 2022-01-28, transplant 2021-07-12",
+   "variant": "",
+   "copies": {
+    "f34abcd1-f6ab-4ecc-8d59-9dbc8c1921b1": "f34abcd1-f6ab-4ecc-ddb3-1b76f91c0809",
+    "f34abcd1-f6ab-4ecc-a894-ea572be2b818": "f34abcd1-f6ab-4ecc-ddb3-1b76f91c0809"
+   },
+   "also_changed": [
+    "f34abcd1-f6ab-4ecc-b660-5fd42a0506a1"
+   ]
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "trap",
+   "patient": "ad290303-31a5-4e81-9fc0-5ead7c6fc3db",
+   "record_ids": [
+    "ad290303-31a5-4e81-81df-a256dffb6258",
+    "ad290303-31a5-4e81-bd10-49643dac91c3"
+   ],
+   "note": "A positive on 2020-08-28, O positive on 2024-08-16, transplant 2024-01-29",
+   "variant": "",
+   "copies": {
+    "ad290303-31a5-4e81-81df-a256dffb6258": "ad290303-31a5-4e81-3eb9-5806f45dede1",
+    "ad290303-31a5-4e81-bd10-49643dac91c3": "ad290303-31a5-4e81-3eb9-5806f45dede1"
+   },
+   "also_changed": [
+    "ad290303-31a5-4e81-8814-3826fd75066d"
+   ]
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "trap",
+   "patient": "9c7f6c6e-a74b-f455-161d-d1c1a2e1cdea",
+   "record_ids": [
+    "9c7f6c6e-a74b-f455-bb24-ae896459bbab",
+    "9c7f6c6e-a74b-f455-b2a8-6b98662d16b0"
+   ],
+   "note": "A positive on 2015-12-31, O positive on 2025-02-20, transplant 2024-08-04",
+   "variant": "",
+   "copies": {
+    "9c7f6c6e-a74b-f455-bb24-ae896459bbab": "9c7f6c6e-a74b-f455-6654-0e7b9a60d249",
+    "9c7f6c6e-a74b-f455-b2a8-6b98662d16b0": "9c7f6c6e-a74b-f455-6654-0e7b9a60d249"
+   },
+   "also_changed": [
+    "9c7f6c6e-a74b-f455-afea-0f77cb551107"
+   ]
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "trap",
+   "patient": "0a178afc-6046-bcfe-7935-6437df2f6a3d",
+   "record_ids": [
+    "0a178afc-6046-bcfe-bf6f-d09e7f19f258",
+    "0a178afc-6046-bcfe-94ae-48c8fe016dfb"
+   ],
+   "note": "A positive on 2018-08-20, O positive on 2022-05-04, transplant 2021-10-16",
+   "variant": "",
+   "copies": {
+    "0a178afc-6046-bcfe-bf6f-d09e7f19f258": "0a178afc-6046-bcfe-91b9-0267032a8465",
+    "0a178afc-6046-bcfe-94ae-48c8fe016dfb": "0a178afc-6046-bcfe-91b9-0267032a8465"
+   },
+   "also_changed": [
+    "0a178afc-6046-bcfe-9715-5cd33ace28c1"
+   ]
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "trap",
+   "patient": "0e8ac62b-b338-2ad7-8e55-9ea1fb9ceea5",
+   "record_ids": [
+    "0e8ac62b-b338-2ad7-a23e-cdd8ab15e682",
+    "0e8ac62b-b338-2ad7-9157-90761d6eda6f"
+   ],
+   "note": "A positive on 2017-03-05, O positive on 2022-11-23, transplant 2022-05-07",
+   "variant": "",
+   "copies": {
+    "0e8ac62b-b338-2ad7-a23e-cdd8ab15e682": "0e8ac62b-b338-2ad7-a201-cfac5422bc75",
+    "0e8ac62b-b338-2ad7-9157-90761d6eda6f": "0e8ac62b-b338-2ad7-a201-cfac5422bc75"
+   },
+   "also_changed": [
+    "0e8ac62b-b338-2ad7-ba96-a98ddc781544"
+   ]
+  },
+  {
+   "kind": "blood-group-changed",
+   "group": "trap",
+   "patient": "e7b51a5a-9428-54bd-aca3-c00df6b14852",
+   "record_ids": [
+    "e7b51a5a-9428-54bd-95e0-a48055175e02",
+    "e7b51a5a-9428-54bd-bd76-43e54647587f"
+   ],
+   "note": "A positive on 2021-04-27, O positive on 2026-02-18, transplant 2025-08-02",
+   "variant": "",
+   "copies": {
+    "e7b51a5a-9428-54bd-95e0-a48055175e02": "e7b51a5a-9428-54bd-acfc-4d6ccbec2502",
+    "e7b51a5a-9428-54bd-bd76-43e54647587f": "e7b51a5a-9428-54bd-acfc-4d6ccbec2502"
+   },
+   "also_changed": [
+    "e7b51a5a-9428-54bd-bc78-a415f7670719"
+   ]
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "trap",
+   "patient": "df984440-e853-155c-7869-3afd1496e4f0",
+   "record_ids": [
+    "df984440-e853-155c-8cdb-185b70fdaf3e",
+    "df984440-e853-155c-b7cf-e329f46efb26",
+    "df984440-e853-155c-d811-0ab846eb6a33",
+    "df984440-e853-155c-a7cc-327addde2a83"
+   ],
+   "note": "74 kg at four yearly visits",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "df984440-e853-155c-fb7a-d21512174094",
+    "df984440-e853-155c-41ad-08e93c9c0db1",
+    "df984440-e853-155c-ad84-1c59cb35147f",
+    "df984440-e853-155c-4680-33802eac5ed6"
+   ]
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "trap",
+   "patient": "c4ec7659-2c73-ae1d-0b4e-765b00abbdba",
+   "record_ids": [
+    "c4ec7659-2c73-ae1d-f9fe-2aa74f5a273d",
+    "c4ec7659-2c73-ae1d-3c54-23d96cd764c3",
+    "c4ec7659-2c73-ae1d-786b-8d5cf01fa65f",
+    "c4ec7659-2c73-ae1d-860d-1aa7be083bf7"
+   ],
+   "note": "77 kg at four yearly visits",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "c4ec7659-2c73-ae1d-53cb-c8d5a7790c35",
+    "c4ec7659-2c73-ae1d-c36f-fe95790c8ce6",
+    "c4ec7659-2c73-ae1d-a5bf-9d11ab2ede52",
+    "c4ec7659-2c73-ae1d-1043-b6ffba6fe6ac"
+   ]
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "trap",
+   "patient": "dd9e7cb2-ce06-347f-631d-0c5347e27573",
+   "record_ids": [
+    "dd9e7cb2-ce06-347f-a913-6171ed36e1aa",
+    "dd9e7cb2-ce06-347f-e634-9172ca6fb468",
+    "dd9e7cb2-ce06-347f-c78b-475b3fe00aa5",
+    "dd9e7cb2-ce06-347f-d324-1409422679e7"
+   ],
+   "note": "83 kg at four yearly visits",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "dd9e7cb2-ce06-347f-0f35-718faa8bcbbf",
+    "dd9e7cb2-ce06-347f-e25b-3b65752e5047",
+    "dd9e7cb2-ce06-347f-1492-dda29af543fd",
+    "dd9e7cb2-ce06-347f-078a-134d857d7b39"
+   ]
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "trap",
+   "patient": "a6e137be-42a3-e6ed-581d-7190361cc169",
+   "record_ids": [
+    "a6e137be-42a3-e6ed-b749-9b07ffae79c4",
+    "a6e137be-42a3-e6ed-f703-0bbef2aef2c2",
+    "a6e137be-42a3-e6ed-7b25-0dc8f651417b",
+    "a6e137be-42a3-e6ed-c73a-5c293dec4129"
+   ],
+   "note": "83 kg at four yearly visits",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "a6e137be-42a3-e6ed-cf24-165f894e92c9",
+    "a6e137be-42a3-e6ed-8dca-e0907d9cf0ed",
+    "a6e137be-42a3-e6ed-7ac8-1c0b06cd551b",
+    "a6e137be-42a3-e6ed-1b0c-ed44413dfc21"
+   ]
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "trap",
+   "patient": "02e438bc-2588-3a62-14f5-c36a6b020645",
+   "record_ids": [
+    "02e438bc-2588-3a62-f5a7-e84fd57d3406",
+    "02e438bc-2588-3a62-f379-45a2600824b2",
+    "02e438bc-2588-3a62-894d-f16749247a53",
+    "02e438bc-2588-3a62-5f7c-4a9b6c54fbc0"
+   ],
+   "note": "78 kg at four yearly visits",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "02e438bc-2588-3a62-dcba-c2eeb57b09b7",
+    "02e438bc-2588-3a62-bc26-b6679e698a28",
+    "02e438bc-2588-3a62-7da5-68e58e6a7169",
+    "02e438bc-2588-3a62-5385-b702989f60e6"
+   ]
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "trap",
+   "patient": "a36f3281-2848-6acb-b5b1-9fad669385f8",
+   "record_ids": [
+    "a36f3281-2848-6acb-885c-3ec64c440610",
+    "a36f3281-2848-6acb-8cd6-cdf2933efbbb"
+   ],
+   "note": "12.7 kg again three days later",
+   "variant": "",
+   "copies": {
+    "a36f3281-2848-6acb-8cd6-cdf2933efbbb": "a36f3281-2848-6acb-885c-3ec64c440610",
+    "a36f3281-2848-6acb-ae96-81117e0f7d81": "a36f3281-2848-6acb-5acc-b6d9ec9a4a59"
+   },
+   "also_changed": [
+    "a36f3281-2848-6acb-ae96-81117e0f7d81"
+   ]
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "trap",
+   "patient": "d3599634-c658-20fd-75f5-420b7b031551",
+   "record_ids": [
+    "d3599634-c658-20fd-7dd5-8d8354b72376",
+    "d3599634-c658-20fd-97bb-31f7b7310cfc"
+   ],
+   "note": "12.5 kg again three days later",
+   "variant": "",
+   "copies": {
+    "d3599634-c658-20fd-97bb-31f7b7310cfc": "d3599634-c658-20fd-7dd5-8d8354b72376",
+    "d3599634-c658-20fd-bf22-62344a281f29": "d3599634-c658-20fd-3ce1-33bb13299074"
+   },
+   "also_changed": [
+    "d3599634-c658-20fd-bf22-62344a281f29"
+   ]
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "trap",
+   "patient": "96c273aa-2d6b-4ca0-15a6-1d6ffc519679",
+   "record_ids": [
+    "96c273aa-2d6b-4ca0-2a0d-d71cbb90669b",
+    "96c273aa-2d6b-4ca0-be83-45af50c6f215"
+   ],
+   "note": "9.1 kg again three days later",
+   "variant": "",
+   "copies": {
+    "96c273aa-2d6b-4ca0-be83-45af50c6f215": "96c273aa-2d6b-4ca0-2a0d-d71cbb90669b",
+    "96c273aa-2d6b-4ca0-b525-343bb2e4636a": "96c273aa-2d6b-4ca0-2bff-f29cc4c486d7"
+   },
+   "also_changed": [
+    "96c273aa-2d6b-4ca0-b525-343bb2e4636a"
+   ]
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "trap",
+   "patient": "15fe6754-255b-1057-7e99-c1273b78bcd8",
+   "record_ids": [
+    "15fe6754-255b-1057-7186-77486fd0a0f5",
+    "15fe6754-255b-1057-8279-02b55a79c368"
+   ],
+   "note": "13 kg again three days later",
+   "variant": "",
+   "copies": {
+    "15fe6754-255b-1057-8279-02b55a79c368": "15fe6754-255b-1057-7186-77486fd0a0f5",
+    "15fe6754-255b-1057-a4ee-525d58dcc71a": "15fe6754-255b-1057-8c70-cf8452995b34"
+   },
+   "also_changed": [
+    "15fe6754-255b-1057-a4ee-525d58dcc71a"
+   ]
+  },
+  {
+   "kind": "child-weight-carried-forward",
+   "group": "trap",
+   "patient": "7ae28c7a-2b38-bab7-08d3-e6f4caa622a9",
+   "record_ids": [
+    "7ae28c7a-2b38-bab7-4162-535be53465ac",
+    "7ae28c7a-2b38-bab7-ba89-ea7c23ee6237"
+   ],
+   "note": "4.3 kg again three days later",
+   "variant": "",
+   "copies": {
+    "7ae28c7a-2b38-bab7-ba89-ea7c23ee6237": "7ae28c7a-2b38-bab7-4162-535be53465ac",
+    "7ae28c7a-2b38-bab7-8ad6-fa7d73827430": "7ae28c7a-2b38-bab7-09b2-8caf0d82c129"
+   },
+   "also_changed": [
+    "7ae28c7a-2b38-bab7-8ad6-fa7d73827430"
+   ]
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "trap",
+   "patient": "409e2c6f-e9c6-c9ef-e248-fa2192cd33ff",
+   "record_ids": [
+    "409e2c6f-e9c6-c9ef-13f9-a24e67aaff8f"
+   ],
+   "note": "diastolic listed first",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "trap",
+   "patient": "80c41cf8-ade4-36c5-38cf-2900f4bc1cdb",
+   "record_ids": [
+    "80c41cf8-ade4-36c5-4b22-666ba0c6412b"
+   ],
+   "note": "diastolic listed first",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "trap",
+   "patient": "c261bc71-87a4-ab8f-ad98-0ea05031d971",
+   "record_ids": [
+    "c261bc71-87a4-ab8f-eb96-da9c3a441cc6"
+   ],
+   "note": "diastolic listed first",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "trap",
+   "patient": "2b27e375-09f5-1910-3d8c-8905aeed10ca",
+   "record_ids": [
+    "2b27e375-09f5-1910-eaf8-ec8e624b1f44"
+   ],
+   "note": "diastolic listed first",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "trap",
+   "patient": "5f028733-c9ce-c215-161e-29bd2187ef4d",
+   "record_ids": [
+    "5f028733-c9ce-c215-5c41-d66b91b54eb2"
+   ],
+   "note": "diastolic listed first",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "trap",
+   "patient": "a8b163ff-ba25-8661-ab00-a8b836001517",
+   "record_ids": [
+    "a8b163ff-ba25-8661-55bb-db6b812e358f"
+   ],
+   "note": "diastolic listed first",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "trap",
+   "patient": "023f4f5c-2034-51b9-a503-3d7504e7fd1a",
+   "record_ids": [
+    "023f4f5c-2034-51b9-f7ad-a2178bcfa23d"
+   ],
+   "note": "diastolic listed first",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "trap",
+   "patient": "77af2eae-aa0d-7d52-5b87-5034bf4bf4fc",
+   "record_ids": [
+    "77af2eae-aa0d-7d52-9c5b-7a71951fe388"
+   ],
+   "note": "diastolic listed first",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "trap",
+   "patient": "0d254a48-24bc-9641-5a88-3c096a0ff80c",
+   "record_ids": [
+    "0d254a48-24bc-9641-0117-710616d2641b"
+   ],
+   "note": "diastolic listed first",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "diastolic-above-systolic",
+   "group": "trap",
+   "patient": "b721fedd-576c-6c92-e604-a86958e47c34",
+   "record_ids": [
+    "b721fedd-576c-6c92-6d9b-a85563e3e814"
+   ],
+   "note": "diastolic listed first",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "trap",
+   "patient": "62e4869d-f8cd-4d2a-3098-74a13a033106",
+   "record_ids": [
+    "62e4869d-f8cd-4d2a-e5a4-f33d49627476"
+   ],
+   "note": "status registered, value Awaiting result",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "trap",
+   "patient": "62c6e282-c5f2-f36c-53d5-d9e65f7cfbed",
+   "record_ids": [
+    "62c6e282-c5f2-f36c-78e7-38262f4eb478"
+   ],
+   "note": "status registered, value Result to follow",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "trap",
+   "patient": "8d5519f0-2007-d48d-8dfd-d362c3188f3d",
+   "record_ids": [
+    "8d5519f0-2007-d48d-f06c-cb101db0fcec"
+   ],
+   "note": "status registered, value Awaiting result",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "trap",
+   "patient": "d42e14fb-e8d0-0e99-f338-4eb85e81be31",
+   "record_ids": [
+    "d42e14fb-e8d0-0e99-32b1-39e2fc4b7128"
+   ],
+   "note": "status registered, value Result to follow",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "trap",
+   "patient": "91cd5057-216f-ec98-78de-b905cda8e876",
+   "record_ids": [
+    "91cd5057-216f-ec98-7d8d-028132ca7f6b"
+   ],
+   "note": "status registered, value Result to follow",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "trap",
+   "patient": "bc26b775-f705-541c-9252-77c523593151",
+   "record_ids": [
+    "bc26b775-f705-541c-1677-d382205b3e9c"
+   ],
+   "note": "status registered, value Awaiting result",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "trap",
+   "patient": "1d2b57a9-230a-3363-ecf3-2f6f66d95b3c",
+   "record_ids": [
+    "1d2b57a9-230a-3363-2e06-38827a88e64f"
+   ],
+   "note": "status registered, value Pending",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "trap",
+   "patient": "7b1a4427-941a-6b9b-bf06-2d6a992d143b",
+   "record_ids": [
+    "7b1a4427-941a-6b9b-718c-4456fa79cbe9"
+   ],
+   "note": "status registered, value Pending",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "trap",
+   "patient": "b4d6331a-ae5e-6758-ab1b-c13dc60100a0",
+   "record_ids": [
+    "b4d6331a-ae5e-6758-1172-bba5a1f4eb96"
+   ],
+   "note": "status registered, value Pending",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "final-without-result",
+   "group": "trap",
+   "patient": "f6e7fde8-556f-33ba-4113-92a41a442ae5",
+   "record_ids": [
+    "f6e7fde8-556f-33ba-1e12-0b444b45b0c1"
+   ],
+   "note": "status registered, value Result to follow",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "trap",
+   "patient": "20f6d8e6-6cd1-731a-61ad-338582e56b25",
+   "record_ids": [
+    "20f6d8e6-6cd1-731a-5275-0b1c1c875e7d"
+   ],
+   "note": "Sodium [Moles/volume] in Blood: mmol/L written as meq/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "trap",
+   "patient": "09f39d2a-7104-90d7-ff63-f4a48207be88",
+   "record_ids": [
+    "09f39d2a-7104-90d7-2748-fc6053c621cb"
+   ],
+   "note": "Potassium [Moles/volume] in Blood: mmol/L written as meq/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "trap",
+   "patient": "36a7ce70-a598-2dba-2cf5-6be991c2afe4",
+   "record_ids": [
+    "36a7ce70-a598-2dba-79a7-e5db13be7091"
+   ],
+   "note": "Chloride [Moles/volume] in Blood: mmol/L written as meq/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "trap",
+   "patient": "87e755f1-2478-3d2e-6ae2-f71bdca7112f",
+   "record_ids": [
+    "87e755f1-2478-3d2e-763f-0fccbe89ed10"
+   ],
+   "note": "Sodium [Moles/volume] in Blood: mmol/L written as meq/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "trap",
+   "patient": "aeda61a1-d368-3500-b6ea-1eea4eec23ef",
+   "record_ids": [
+    "aeda61a1-d368-3500-4ca3-5272b6f1f5d8"
+   ],
+   "note": "Sodium [Moles/volume] in Blood: mmol/L written as meq/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "trap",
+   "patient": "9623f1c3-07a3-e890-deef-f2a1582dfd8a",
+   "record_ids": [
+    "9623f1c3-07a3-e890-9828-04ea74c0e12e"
+   ],
+   "note": "Chloride [Moles/volume] in Blood: mmol/L written as meq/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "trap",
+   "patient": "3d6c45dc-0318-2b9b-5f28-a155da5ccae6",
+   "record_ids": [
+    "3d6c45dc-0318-2b9b-a7a4-d11a9faa9ecb"
+   ],
+   "note": "Chloride [Moles/volume] in Blood: mmol/L written as meq/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "trap",
+   "patient": "5c833e70-baf6-a7e9-5105-53359f203d04",
+   "record_ids": [
+    "5c833e70-baf6-a7e9-16a8-3cdb0e405bc6"
+   ],
+   "note": "Potassium [Moles/volume] in Blood: mmol/L written as meq/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "trap",
+   "patient": "23ca111d-d8cc-9173-6442-696a94d3b571",
+   "record_ids": [
+    "23ca111d-d8cc-9173-08ec-8e5c72511738"
+   ],
+   "note": "Chloride [Moles/volume] in Blood: mmol/L written as meq/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "mass-unit-on-moles-test",
+   "group": "trap",
+   "patient": "a01377d9-646a-d5b1-5310-19bd5c5fbfd5",
+   "record_ids": [
+    "a01377d9-646a-d5b1-b5e5-2e3e49f4aa84"
+   ],
+   "note": "Potassium [Moles/volume] in Blood: mmol/L written as meq/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "trap",
+   "patient": "868fe354-7294-c4cf-33c5-d60ea2262c75",
+   "record_ids": [
+    "868fe354-7294-c4cf-8c9e-adfa480cbfda"
+   ],
+   "note": "stroke on 2017-07-28, a second hospital stay on 2026-02-26",
+   "variant": "",
+   "copies": {
+    "868fe354-7294-c4cf-a2e9-7fbb5ed1465b": "868fe354-7294-c4cf-48e7-62928851d351",
+    "868fe354-7294-c4cf-8c9e-adfa480cbfda": "868fe354-7294-c4cf-48e7-62928851d351"
+   },
+   "also_changed": [
+    "868fe354-7294-c4cf-a2e9-7fbb5ed1465b"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "trap",
+   "patient": "1bec2454-3c24-e060-c60e-aa61a2bea1ee",
+   "record_ids": [
+    "1bec2454-3c24-e060-8c76-bfa0e76ca281"
+   ],
+   "note": "stroke on 2010-04-21, a second hospital stay on 2022-03-20",
+   "variant": "",
+   "copies": {
+    "1bec2454-3c24-e060-9e26-d725266a9d5d": "1bec2454-3c24-e060-b08c-fd0e562c9d53",
+    "1bec2454-3c24-e060-8c76-bfa0e76ca281": "1bec2454-3c24-e060-b08c-fd0e562c9d53"
+   },
+   "also_changed": [
+    "1bec2454-3c24-e060-9e26-d725266a9d5d"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "trap",
+   "patient": "76186ff6-b589-872d-8333-4cd3381cbd4e",
+   "record_ids": [
+    "76186ff6-b589-872d-a800-d71a416be858"
+   ],
+   "note": "stroke on 1989-01-27, a second hospital stay on 2024-09-21",
+   "variant": "",
+   "copies": {
+    "76186ff6-b589-872d-ba67-9dbc7996fdeb": "76186ff6-b589-872d-3854-c1d0eb500a0e",
+    "76186ff6-b589-872d-a800-d71a416be858": "76186ff6-b589-872d-3854-c1d0eb500a0e"
+   },
+   "also_changed": [
+    "76186ff6-b589-872d-ba67-9dbc7996fdeb"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "trap",
+   "patient": "bfff6c53-b564-f687-6675-d4643ac78fdc",
+   "record_ids": [
+    "bfff6c53-b564-f687-b999-412d48ea60b4"
+   ],
+   "note": "stroke on 2017-03-15, a second hospital stay on 2024-08-13",
+   "variant": "",
+   "copies": {
+    "bfff6c53-b564-f687-a727-e6bdaa682dcb": "bfff6c53-b564-f687-b0ac-dedab5770280",
+    "bfff6c53-b564-f687-b999-412d48ea60b4": "bfff6c53-b564-f687-b0ac-dedab5770280"
+   },
+   "also_changed": [
+    "bfff6c53-b564-f687-a727-e6bdaa682dcb"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "trap",
+   "patient": "b96d2c4a-ef0b-6fa6-006b-724e0402c391",
+   "record_ids": [
+    "b96d2c4a-ef0b-6fa6-9ab6-d84f54aa14ac"
+   ],
+   "note": "stroke on 2022-10-21, a second hospital stay on 2024-11-16",
+   "variant": "",
+   "copies": {
+    "b96d2c4a-ef0b-6fa6-aba7-b28a7f80c0a8": "b96d2c4a-ef0b-6fa6-3b6d-642b5098176a",
+    "b96d2c4a-ef0b-6fa6-9ab6-d84f54aa14ac": "b96d2c4a-ef0b-6fa6-3b6d-642b5098176a"
+   },
+   "also_changed": [
+    "b96d2c4a-ef0b-6fa6-aba7-b28a7f80c0a8"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "trap",
+   "patient": "87e755f1-2478-3d2e-6ae2-f71bdca7112f",
+   "record_ids": [
+    "87e755f1-2478-3d2e-a9ca-b062c58b7b88"
+   ],
+   "note": "stroke on 2018-04-05, a second hospital stay on 2024-02-15",
+   "variant": "",
+   "copies": {
+    "87e755f1-2478-3d2e-8bfd-9d8166382133": "87e755f1-2478-3d2e-d4b6-522607f31bc9",
+    "87e755f1-2478-3d2e-a9ca-b062c58b7b88": "87e755f1-2478-3d2e-d4b6-522607f31bc9"
+   },
+   "also_changed": [
+    "87e755f1-2478-3d2e-8bfd-9d8166382133"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "trap",
+   "patient": "6d5dd395-afca-be4f-de38-d546d9c71145",
+   "record_ids": [
+    "6d5dd395-afca-be4f-9dac-346f49c005fa"
+   ],
+   "note": "stroke on 2025-06-13, a second hospital stay on 2026-11-25",
+   "variant": "",
+   "copies": {
+    "6d5dd395-afca-be4f-bf32-438171fe2f2d": "6d5dd395-afca-be4f-ad2c-bc94e8d00422",
+    "6d5dd395-afca-be4f-9dac-346f49c005fa": "6d5dd395-afca-be4f-ad2c-bc94e8d00422"
+   },
+   "also_changed": [
+    "6d5dd395-afca-be4f-bf32-438171fe2f2d"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "trap",
+   "patient": "9ab93aba-5721-d1b2-6f8d-70938f70a857",
+   "record_ids": [
+    "9ab93aba-5721-d1b2-b5d7-b5a86b7e5735"
+   ],
+   "note": "stroke on 1994-10-10, a second hospital stay on 2020-09-08",
+   "variant": "",
+   "copies": {
+    "9ab93aba-5721-d1b2-86a1-7f5d653c4993": "9ab93aba-5721-d1b2-3c3d-ae608bc9864d",
+    "9ab93aba-5721-d1b2-b5d7-b5a86b7e5735": "9ab93aba-5721-d1b2-3c3d-ae608bc9864d"
+   },
+   "also_changed": [
+    "9ab93aba-5721-d1b2-86a1-7f5d653c4993"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "trap",
+   "patient": "d5f3244d-1a7f-52ed-2fee-5397b440a8d0",
+   "record_ids": [
+    "d5f3244d-1a7f-52ed-8564-bf365f6922be"
+   ],
+   "note": "stroke on 2014-12-13, a second hospital stay on 2016-11-26",
+   "variant": "",
+   "copies": {
+    "d5f3244d-1a7f-52ed-b8d6-b0cd41479f25": "d5f3244d-1a7f-52ed-80dc-e7fec78d0242",
+    "d5f3244d-1a7f-52ed-8564-bf365f6922be": "d5f3244d-1a7f-52ed-80dc-e7fec78d0242"
+   },
+   "also_changed": [
+    "d5f3244d-1a7f-52ed-b8d6-b0cd41479f25"
+   ]
+  },
+  {
+   "kind": "old-stroke-coded-as-new",
+   "group": "trap",
+   "patient": "e6602dff-496d-0189-a621-c44e5ef4b009",
+   "record_ids": [
+    "e6602dff-496d-0189-9a3f-2277b289fe26"
+   ],
+   "note": "stroke on 2017-12-10, a second hospital stay on 2021-03-01",
+   "variant": "",
+   "copies": {
+    "e6602dff-496d-0189-922c-d84617e7950c": "e6602dff-496d-0189-6470-5dd6ce45cd56",
+    "e6602dff-496d-0189-9a3f-2277b289fe26": "e6602dff-496d-0189-6470-5dd6ce45cd56"
+   },
+   "also_changed": [
+    "e6602dff-496d-0189-922c-d84617e7950c"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "trap",
+   "patient": "b1c85371-ec7b-fc82-cad4-44bb16be2af9",
+   "record_ids": [
+    "b1c85371-ec7b-fc82-2b9d-c1624c9fb02b",
+    "b1c85371-ec7b-fc82-bf5b-845ad64f1e51"
+   ],
+   "note": "1958-01-22T16:56 to 1958-01-28T14:56 and 1958-01-28T16:26 to 1958-02-01T16:26",
+   "variant": "",
+   "copies": {
+    "b1c85371-ec7b-fc82-bf5b-845ad64f1e51": "b1c85371-ec7b-fc82-2b9d-c1624c9fb02b",
+    "b1c85371-ec7b-fc82-ad9f-e55700ca5f9d": "b1c85371-ec7b-fc82-b68e-3a8d34fb563c"
+   },
+   "also_changed": [
+    "b1c85371-ec7b-fc82-ad9f-e55700ca5f9d"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "trap",
+   "patient": "e7bae1c4-fd1a-e359-1858-7707e6a3d394",
+   "record_ids": [
+    "e7bae1c4-fd1a-e359-f7e8-93d3c431dc32",
+    "e7bae1c4-fd1a-e359-b098-fd3c06258ecc"
+   ],
+   "note": "1995-10-28T14:11 to 1995-11-03T14:11 and 1995-11-03T15:41 to 1995-11-07T15:41",
+   "variant": "",
+   "copies": {
+    "e7bae1c4-fd1a-e359-b098-fd3c06258ecc": "e7bae1c4-fd1a-e359-f7e8-93d3c431dc32",
+    "e7bae1c4-fd1a-e359-812e-f3426474f8ce": "e7bae1c4-fd1a-e359-46de-ef90dac21215"
+   },
+   "also_changed": [
+    "e7bae1c4-fd1a-e359-812e-f3426474f8ce"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "trap",
+   "patient": "747135a8-0b75-b837-e415-2687e7aa5c96",
+   "record_ids": [
+    "747135a8-0b75-b837-1d47-479027058bdb",
+    "747135a8-0b75-b837-bf9d-9c972a74afd8"
+   ],
+   "note": "2025-12-13T16:03 to 2025-12-19T14:03 and 2025-12-19T15:33 to 2025-12-23T15:33",
+   "variant": "",
+   "copies": {
+    "747135a8-0b75-b837-bf9d-9c972a74afd8": "747135a8-0b75-b837-1d47-479027058bdb",
+    "747135a8-0b75-b837-afcf-5999f7f64e26": "747135a8-0b75-b837-1121-59f1d0d299d4"
+   },
+   "also_changed": [
+    "747135a8-0b75-b837-afcf-5999f7f64e26"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "trap",
+   "patient": "0a2addc1-cdfb-532a-c751-9e0e59f5a43e",
+   "record_ids": [
+    "0a2addc1-cdfb-532a-a035-c3dee44038e9",
+    "0a2addc1-cdfb-532a-b9c3-9de2270323ef"
+   ],
+   "note": "2026-03-09T21:21 to 2026-04-07T14:36 and 2026-04-07T16:06 to 2026-04-11T16:06",
+   "variant": "",
+   "copies": {
+    "0a2addc1-cdfb-532a-b9c3-9de2270323ef": "0a2addc1-cdfb-532a-a035-c3dee44038e9",
+    "0a2addc1-cdfb-532a-aeed-a8aad893cf51": "0a2addc1-cdfb-532a-3c5c-a59d32a824a4"
+   },
+   "also_changed": [
+    "0a2addc1-cdfb-532a-aeed-a8aad893cf51"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "trap",
+   "patient": "7a142930-aaa6-3947-e86a-66980f51a2b9",
+   "record_ids": [
+    "7a142930-aaa6-3947-ec99-ddc0f043fc1d",
+    "7a142930-aaa6-3947-8f06-76d3f1c7b743"
+   ],
+   "note": "1991-07-01T08:53 to 1991-07-07T14:53 and 1991-07-07T16:23 to 1991-07-11T16:23",
+   "variant": "",
+   "copies": {
+    "7a142930-aaa6-3947-8f06-76d3f1c7b743": "7a142930-aaa6-3947-ec99-ddc0f043fc1d",
+    "7a142930-aaa6-3947-96d8-a94aa515bc92": "7a142930-aaa6-3947-abb9-a80a372cec1a"
+   },
+   "also_changed": [
+    "7a142930-aaa6-3947-96d8-a94aa515bc92"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "trap",
+   "patient": "10f7fa40-733f-f998-91c6-a1daf4d9eeda",
+   "record_ids": [
+    "10f7fa40-733f-f998-57af-c2eb6cdc7c42",
+    "10f7fa40-733f-f998-94e2-e91dc07488a3"
+   ],
+   "note": "2023-02-22T19:51 to 2023-02-28T14:51 and 2023-02-28T16:21 to 2023-03-04T16:21",
+   "variant": "",
+   "copies": {
+    "10f7fa40-733f-f998-94e2-e91dc07488a3": "10f7fa40-733f-f998-57af-c2eb6cdc7c42",
+    "10f7fa40-733f-f998-941e-729d925ffa09": "10f7fa40-733f-f998-4d8b-57500f8a252e"
+   },
+   "also_changed": [
+    "10f7fa40-733f-f998-941e-729d925ffa09"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "trap",
+   "patient": "e3f7a1e5-febf-0d63-71cf-ccabf34863fe",
+   "record_ids": [
+    "e3f7a1e5-febf-0d63-dcf9-ca6cbf023a40",
+    "e3f7a1e5-febf-0d63-aad7-673506fa4151"
+   ],
+   "note": "2000-04-28T10:04 to 2000-05-23T14:19 and 2000-05-23T15:49 to 2000-05-27T15:49",
+   "variant": "",
+   "copies": {
+    "e3f7a1e5-febf-0d63-aad7-673506fa4151": "e3f7a1e5-febf-0d63-dcf9-ca6cbf023a40",
+    "e3f7a1e5-febf-0d63-b7f7-b86927389847": "e3f7a1e5-febf-0d63-badf-1c171fe3bc39"
+   },
+   "also_changed": [
+    "e3f7a1e5-febf-0d63-b7f7-b86927389847"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "trap",
+   "patient": "7442fd31-f222-f649-53c7-ebb8eabef251",
+   "record_ids": [
+    "7442fd31-f222-f649-272a-32a8019bc2cf",
+    "7442fd31-f222-f649-a49a-4fe035eda54e"
+   ],
+   "note": "2024-04-18T21:26 to 2024-04-24T14:26 and 2024-04-24T15:56 to 2024-04-28T15:56",
+   "variant": "",
+   "copies": {
+    "7442fd31-f222-f649-a49a-4fe035eda54e": "7442fd31-f222-f649-272a-32a8019bc2cf",
+    "7442fd31-f222-f649-8a26-4da153146832": "7442fd31-f222-f649-eeaf-a006e229f819"
+   },
+   "also_changed": [
+    "7442fd31-f222-f649-8a26-4da153146832"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "trap",
+   "patient": "1b623434-796c-3058-1b8b-a17db2bfbb2e",
+   "record_ids": [
+    "1b623434-796c-3058-614c-920c8cef00cd",
+    "1b623434-796c-3058-ba72-601c4d8afb42"
+   ],
+   "note": "2002-12-22T04:27 to 2002-12-28T14:27 and 2002-12-28T15:57 to 2003-01-01T15:57",
+   "variant": "",
+   "copies": {
+    "1b623434-796c-3058-ba72-601c4d8afb42": "1b623434-796c-3058-614c-920c8cef00cd",
+    "1b623434-796c-3058-aac1-680e704800c7": "1b623434-796c-3058-31f9-61e73c3617d4"
+   },
+   "also_changed": [
+    "1b623434-796c-3058-aac1-680e704800c7"
+   ]
+  },
+  {
+   "kind": "overlapping-hospital-stays",
+   "group": "trap",
+   "patient": "f1d07ab2-4d0d-812f-dfac-ca158037025d",
+   "record_ids": [
+    "f1d07ab2-4d0d-812f-4991-fc3404aee55a",
+    "f1d07ab2-4d0d-812f-a49f-c8bb8c1a3d76"
+   ],
+   "note": "2021-09-04T02:21 to 2021-09-10T14:21 and 2021-09-10T15:51 to 2021-09-14T15:51",
+   "variant": "",
+   "copies": {
+    "f1d07ab2-4d0d-812f-a49f-c8bb8c1a3d76": "f1d07ab2-4d0d-812f-4991-fc3404aee55a",
+    "f1d07ab2-4d0d-812f-a50d-a6949015dd9b": "f1d07ab2-4d0d-812f-60e2-ededcdf7943c"
+   },
+   "also_changed": [
+    "f1d07ab2-4d0d-812f-a50d-a6949015dd9b"
+   ]
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "trap",
+   "patient": "c71e723e-0281-2c57-470a-5f7f76f6dbe5",
+   "record_ids": [
+    "c71e723e-0281-2c57-9142-eab171aa9e7d",
+    "c71e723e-0281-2c57-9158-2faf65dd6c17",
+    "c71e723e-0281-2c57-8c71-841122318d0f",
+    "c71e723e-0281-2c57-aa73-9f1c369aa665"
+   ],
+   "note": "bilirubin total 3.6, direct 2.4; total 0.9, direct 0.2",
+   "variant": "bilirubin",
+   "copies": {
+    "c71e723e-0281-2c57-9142-eab171aa9e7d": "c71e723e-0281-2c57-7361-389fed36fd61",
+    "c71e723e-0281-2c57-9158-2faf65dd6c17": "c71e723e-0281-2c57-7361-389fed36fd61",
+    "c71e723e-0281-2c57-8c71-841122318d0f": "c71e723e-0281-2c57-6e7a-ecd77f9d68f4",
+    "c71e723e-0281-2c57-aa73-9f1c369aa665": "c71e723e-0281-2c57-6e7a-ecd77f9d68f4"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "trap",
+   "patient": "c32961ec-70e2-600f-2692-a02426407d4a",
+   "record_ids": [
+    "c32961ec-70e2-600f-90b0-861bbe3d3f73",
+    "c32961ec-70e2-600f-bcd9-5a337305e412",
+    "c32961ec-70e2-600f-b8e3-e986fcdaad84",
+    "c32961ec-70e2-600f-8748-eacf7f1b1bd2"
+   ],
+   "note": "bilirubin total 3.6, direct 2.4; total 0.9, direct 0.2",
+   "variant": "bilirubin",
+   "copies": {
+    "c32961ec-70e2-600f-90b0-861bbe3d3f73": "c32961ec-70e2-600f-d34c-890461ec836a",
+    "c32961ec-70e2-600f-bcd9-5a337305e412": "c32961ec-70e2-600f-d34c-890461ec836a",
+    "c32961ec-70e2-600f-b8e3-e986fcdaad84": "c32961ec-70e2-600f-193e-bd11fb2f6419",
+    "c32961ec-70e2-600f-8748-eacf7f1b1bd2": "c32961ec-70e2-600f-193e-bd11fb2f6419"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "trap",
+   "patient": "3b8f8bdc-999c-ff2c-d62e-ce6a06190914",
+   "record_ids": [
+    "3b8f8bdc-999c-ff2c-95bd-62bd3ec8aefe",
+    "3b8f8bdc-999c-ff2c-9a9b-6d80e69e49f0",
+    "3b8f8bdc-999c-ff2c-bba5-f2f7f68408ff",
+    "3b8f8bdc-999c-ff2c-97fb-b3da340d5e47"
+   ],
+   "note": "bilirubin total 3.6, direct 2.4; total 0.9, direct 0.2",
+   "variant": "bilirubin",
+   "copies": {
+    "3b8f8bdc-999c-ff2c-95bd-62bd3ec8aefe": "3b8f8bdc-999c-ff2c-2867-4d40c811b03f",
+    "3b8f8bdc-999c-ff2c-9a9b-6d80e69e49f0": "3b8f8bdc-999c-ff2c-2867-4d40c811b03f",
+    "3b8f8bdc-999c-ff2c-bba5-f2f7f68408ff": "3b8f8bdc-999c-ff2c-c5f0-1f08d9742ea1",
+    "3b8f8bdc-999c-ff2c-97fb-b3da340d5e47": "3b8f8bdc-999c-ff2c-c5f0-1f08d9742ea1"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "trap",
+   "patient": "ea3c2fd5-5635-5f6b-0aa0-d0a750ac6b34",
+   "record_ids": [
+    "ea3c2fd5-5635-5f6b-89ac-2666791754e4",
+    "ea3c2fd5-5635-5f6b-a15e-ab6443df7f80",
+    "ea3c2fd5-5635-5f6b-8d68-223517c2af6a",
+    "ea3c2fd5-5635-5f6b-91f7-66b0047c1295"
+   ],
+   "note": "bilirubin total 3.6, direct 2.4; total 0.9, direct 0.2",
+   "variant": "bilirubin",
+   "copies": {
+    "ea3c2fd5-5635-5f6b-89ac-2666791754e4": "ea3c2fd5-5635-5f6b-4d4d-c3ec778dd73a",
+    "ea3c2fd5-5635-5f6b-a15e-ab6443df7f80": "ea3c2fd5-5635-5f6b-4d4d-c3ec778dd73a",
+    "ea3c2fd5-5635-5f6b-8d68-223517c2af6a": "ea3c2fd5-5635-5f6b-8747-d6c5058569cd",
+    "ea3c2fd5-5635-5f6b-91f7-66b0047c1295": "ea3c2fd5-5635-5f6b-8747-d6c5058569cd"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "trap",
+   "patient": "8aad79e3-f991-857a-7814-a5bedc11ae6d",
+   "record_ids": [
+    "8aad79e3-f991-857a-b0ba-9f7dad0389f1",
+    "8aad79e3-f991-857a-82ff-1350543e7528",
+    "8aad79e3-f991-857a-825f-0833bf684a9f",
+    "8aad79e3-f991-857a-ac49-bbcfd7797bbe"
+   ],
+   "note": "bilirubin total 3.6, direct 2.4; total 0.9, direct 0.2",
+   "variant": "bilirubin",
+   "copies": {
+    "8aad79e3-f991-857a-b0ba-9f7dad0389f1": "8aad79e3-f991-857a-cce8-e6799d1ccba6",
+    "8aad79e3-f991-857a-82ff-1350543e7528": "8aad79e3-f991-857a-cce8-e6799d1ccba6",
+    "8aad79e3-f991-857a-825f-0833bf684a9f": "8aad79e3-f991-857a-bdc9-bc4cf09755c1",
+    "8aad79e3-f991-857a-ac49-bbcfd7797bbe": "8aad79e3-f991-857a-bdc9-bc4cf09755c1"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "trap",
+   "patient": "194c0fb6-eab5-ea4a-984a-c2f0958c1955",
+   "record_ids": [
+    "194c0fb6-eab5-ea4a-b787-a50778005257",
+    "194c0fb6-eab5-ea4a-a3f2-77890611e056",
+    "194c0fb6-eab5-ea4a-8deb-ae8b3d1a3200",
+    "194c0fb6-eab5-ea4a-90b9-8102f447b7d9"
+   ],
+   "note": "bilirubin total 3.6, direct 2.4; total 0.9, direct 0.2",
+   "variant": "bilirubin",
+   "copies": {
+    "194c0fb6-eab5-ea4a-b787-a50778005257": "194c0fb6-eab5-ea4a-2ee4-1a31bc501c1d",
+    "194c0fb6-eab5-ea4a-a3f2-77890611e056": "194c0fb6-eab5-ea4a-2ee4-1a31bc501c1d",
+    "194c0fb6-eab5-ea4a-8deb-ae8b3d1a3200": "194c0fb6-eab5-ea4a-8e0f-207b2c7faa87",
+    "194c0fb6-eab5-ea4a-90b9-8102f447b7d9": "194c0fb6-eab5-ea4a-8e0f-207b2c7faa87"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "trap",
+   "patient": "9623f1c3-07a3-e890-deef-f2a1582dfd8a",
+   "record_ids": [
+    "9623f1c3-07a3-e890-af89-fa7a8df82cf9",
+    "9623f1c3-07a3-e890-a0b7-4a1737920288",
+    "9623f1c3-07a3-e890-b0b6-5f856f95d46a",
+    "9623f1c3-07a3-e890-bb4e-4cd347618d97"
+   ],
+   "note": "bilirubin total 3.6, direct 2.4; total 0.9, direct 0.2",
+   "variant": "bilirubin",
+   "copies": {
+    "9623f1c3-07a3-e890-af89-fa7a8df82cf9": "9623f1c3-07a3-e890-17a5-067c919c3617",
+    "9623f1c3-07a3-e890-a0b7-4a1737920288": "9623f1c3-07a3-e890-17a5-067c919c3617",
+    "9623f1c3-07a3-e890-b0b6-5f856f95d46a": "9623f1c3-07a3-e890-0e08-64bcfde4c647",
+    "9623f1c3-07a3-e890-bb4e-4cd347618d97": "9623f1c3-07a3-e890-0e08-64bcfde4c647"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "trap",
+   "patient": "9e408c9a-61b5-7731-68d5-e23b8e4fdc42",
+   "record_ids": [
+    "9e408c9a-61b5-7731-a8d6-ddcb9ef179fb",
+    "9e408c9a-61b5-7731-b035-c564461d0894",
+    "9e408c9a-61b5-7731-bc00-0811e19c2df7",
+    "9e408c9a-61b5-7731-90bf-7ccddfb56680"
+   ],
+   "note": "bilirubin total 3.6, direct 2.4; total 0.9, direct 0.2",
+   "variant": "bilirubin",
+   "copies": {
+    "9e408c9a-61b5-7731-a8d6-ddcb9ef179fb": "9e408c9a-61b5-7731-120b-0713e5be6401",
+    "9e408c9a-61b5-7731-b035-c564461d0894": "9e408c9a-61b5-7731-120b-0713e5be6401",
+    "9e408c9a-61b5-7731-bc00-0811e19c2df7": "9e408c9a-61b5-7731-54e5-9752f83a94c5",
+    "9e408c9a-61b5-7731-90bf-7ccddfb56680": "9e408c9a-61b5-7731-54e5-9752f83a94c5"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "trap",
+   "patient": "aeda61a1-d368-3500-b6ea-1eea4eec23ef",
+   "record_ids": [
+    "aeda61a1-d368-3500-ad84-d8a13110cbac",
+    "aeda61a1-d368-3500-8908-23f7228e964e",
+    "aeda61a1-d368-3500-b732-396786f5bcf4",
+    "aeda61a1-d368-3500-aec4-16714004bfc2"
+   ],
+   "note": "bilirubin total 3.6, direct 2.4; total 0.9, direct 0.2",
+   "variant": "bilirubin",
+   "copies": {
+    "aeda61a1-d368-3500-ad84-d8a13110cbac": "aeda61a1-d368-3500-c4ea-68964fdcce92",
+    "aeda61a1-d368-3500-8908-23f7228e964e": "aeda61a1-d368-3500-c4ea-68964fdcce92",
+    "aeda61a1-d368-3500-b732-396786f5bcf4": "aeda61a1-d368-3500-3b7f-11380038649e",
+    "aeda61a1-d368-3500-aec4-16714004bfc2": "aeda61a1-d368-3500-3b7f-11380038649e"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "part-larger-than-total",
+   "group": "trap",
+   "patient": "6aa47bc2-cef4-6346-b99a-67fd7eb0142f",
+   "record_ids": [
+    "6aa47bc2-cef4-6346-ae48-e27f3f985f02",
+    "6aa47bc2-cef4-6346-bf1f-996b8946c585",
+    "6aa47bc2-cef4-6346-af86-6974b7e2ffb7",
+    "6aa47bc2-cef4-6346-a219-653d71a52ba2"
+   ],
+   "note": "bilirubin total 3.6, direct 2.4; total 0.9, direct 0.2",
+   "variant": "bilirubin",
+   "copies": {
+    "6aa47bc2-cef4-6346-ae48-e27f3f985f02": "6aa47bc2-cef4-6346-f034-e81f3dce147c",
+    "6aa47bc2-cef4-6346-bf1f-996b8946c585": "6aa47bc2-cef4-6346-f034-e81f3dce147c",
+    "6aa47bc2-cef4-6346-af86-6974b7e2ffb7": "6aa47bc2-cef4-6346-47d1-54ad9b99d3e0",
+    "6aa47bc2-cef4-6346-a219-653d71a52ba2": "6aa47bc2-cef4-6346-47d1-54ad9b99d3e0"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "trap",
+   "patient": "77df500a-0c33-b504-6eef-06141341915f",
+   "record_ids": [
+    "77df500a-0c33-b504-9d44-b3efa856652a"
+   ],
+   "note": "1 teaspoons of amoxicillin 80 mg/mL for 17 kg",
+   "variant": "",
+   "copies": {
+    "77df500a-0c33-b504-9d44-b3efa856652a": "77df500a-0c33-b504-041c-f8010eaf564e"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "trap",
+   "patient": "1ca71216-9fc3-f1df-9573-4bd851696616",
+   "record_ids": [
+    "1ca71216-9fc3-f1df-8968-6c2bc39e571f"
+   ],
+   "note": "1 teaspoons of amoxicillin 80 mg/mL for 17.5 kg",
+   "variant": "",
+   "copies": {
+    "1ca71216-9fc3-f1df-8968-6c2bc39e571f": "1ca71216-9fc3-f1df-abb4-319e3355dbaf"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "trap",
+   "patient": "44565b4b-e5ae-7e3c-dc4b-5515212e071b",
+   "record_ids": [
+    "44565b4b-e5ae-7e3c-8297-605716839c68"
+   ],
+   "note": "1 teaspoons of amoxicillin 80 mg/mL for 19.1 kg",
+   "variant": "",
+   "copies": {
+    "44565b4b-e5ae-7e3c-8297-605716839c68": "44565b4b-e5ae-7e3c-55b6-7644a99c9743"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "trap",
+   "patient": "1e014255-562e-597a-5a80-b6ef2ac2c774",
+   "record_ids": [
+    "1e014255-562e-597a-8a9e-eb93c3cd50e1"
+   ],
+   "note": "1 teaspoons of amoxicillin 80 mg/mL for 19.8 kg",
+   "variant": "",
+   "copies": {
+    "1e014255-562e-597a-8a9e-eb93c3cd50e1": "1e014255-562e-597a-fd14-83eec804d187"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "trap",
+   "patient": "76b890b3-a848-794c-c92f-7365f01007e8",
+   "record_ids": [
+    "76b890b3-a848-794c-80ab-7930ecb38499"
+   ],
+   "note": "1 teaspoons of amoxicillin 80 mg/mL for 16.3 kg",
+   "variant": "",
+   "copies": {
+    "76b890b3-a848-794c-80ab-7930ecb38499": "76b890b3-a848-794c-5337-fcce0250f40c"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "trap",
+   "patient": "da669a4a-831b-e689-d97f-32853f8348c3",
+   "record_ids": [
+    "da669a4a-831b-e689-a3fc-a3c539dff275"
+   ],
+   "note": "1 teaspoons of amoxicillin 80 mg/mL for 16.6 kg",
+   "variant": "",
+   "copies": {
+    "da669a4a-831b-e689-a3fc-a3c539dff275": "da669a4a-831b-e689-c58d-8ad8fccefa8d"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "trap",
+   "patient": "a505a279-9bcb-f97d-4d56-907513e2db1c",
+   "record_ids": [
+    "a505a279-9bcb-f97d-9f5a-85a0fdc9030e"
+   ],
+   "note": "1 teaspoons of amoxicillin 80 mg/mL for 17.3 kg",
+   "variant": "",
+   "copies": {
+    "a505a279-9bcb-f97d-9f5a-85a0fdc9030e": "a505a279-9bcb-f97d-774c-0cfcec0fe5d9"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "trap",
+   "patient": "16406b59-983c-c6c8-6b52-6ae461396e57",
+   "record_ids": [
+    "16406b59-983c-c6c8-a431-20dc573f90fa"
+   ],
+   "note": "1 teaspoons of amoxicillin 80 mg/mL for 19 kg",
+   "variant": "",
+   "copies": {
+    "16406b59-983c-c6c8-a431-20dc573f90fa": "16406b59-983c-c6c8-85f7-57ceedb735e5"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "trap",
+   "patient": "cf266cda-f9b8-e79f-f00f-6147c7bfaf7b",
+   "record_ids": [
+    "cf266cda-f9b8-e79f-afa3-dc7b087e484b"
+   ],
+   "note": "1 teaspoons of amoxicillin 80 mg/mL for 17 kg",
+   "variant": "",
+   "copies": {
+    "cf266cda-f9b8-e79f-afa3-dc7b087e484b": "cf266cda-f9b8-e79f-9bc0-bd351598408e"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "teaspoons-for-millilitres",
+   "group": "trap",
+   "patient": "f028de54-7eb5-de4a-d240-61085348891e",
+   "record_ids": [
+    "f028de54-7eb5-de4a-ae0d-26adf704b352"
+   ],
+   "note": "1 teaspoons of amoxicillin 80 mg/mL for 17.4 kg",
+   "variant": "",
+   "copies": {
+    "f028de54-7eb5-de4a-ae0d-26adf704b352": "f028de54-7eb5-de4a-b52d-752b5291e5b7"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "trap",
+   "patient": "6558b5aa-3900-230d-0742-3437b5637b92",
+   "record_ids": [
+    "6558b5aa-3900-230d-dfb0-f53c701a76fc",
+    "6558b5aa-3900-230d-ed23-c4eaaeafe131",
+    "6558b5aa-3900-230d-7b1c-2083f1e58cfc",
+    "6558b5aa-3900-230d-9924-db440defc99c",
+    "6558b5aa-3900-230d-5b18-5f1006945ed5",
+    "6558b5aa-3900-230d-2195-6bae50020455",
+    "6558b5aa-3900-230d-bc74-395e29ea9bf3",
+    "6558b5aa-3900-230d-ba30-b7adf434d063",
+    "6558b5aa-3900-230d-0af7-c5ca1c6f00ec",
+    "6558b5aa-3900-230d-a130-e818600f62a9",
+    "6558b5aa-3900-230d-ecd4-4acf1e5537a7"
+   ],
+   "note": "Glucose [Mass/volume] in Blood: all 11 results, mg/dL converted to mg/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "trap",
+   "patient": "6848a07f-082c-f1ce-6aac-8729ac538b83",
+   "record_ids": [
+    "6848a07f-082c-f1ce-9257-77ed93642e1d",
+    "6848a07f-082c-f1ce-1397-d05b973db425",
+    "6848a07f-082c-f1ce-83ec-da7cf5171504",
+    "6848a07f-082c-f1ce-0521-d1243f919560",
+    "6848a07f-082c-f1ce-2236-769b6c8d68ad",
+    "6848a07f-082c-f1ce-166f-d28cf650600d",
+    "6848a07f-082c-f1ce-95cd-a300f3b99d86",
+    "6848a07f-082c-f1ce-13a6-c5503c415356",
+    "6848a07f-082c-f1ce-def4-9eab1f553f81",
+    "6848a07f-082c-f1ce-9413-e1ad3239434f"
+   ],
+   "note": "Creatinine [Mass/volume] in Blood: all 10 results, mg/dL converted to mg/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "trap",
+   "patient": "fcf10836-5435-a1ef-575c-6fd573e1bc03",
+   "record_ids": [
+    "fcf10836-5435-a1ef-c97e-4ff885a579c9",
+    "fcf10836-5435-a1ef-7204-c120435caafe",
+    "fcf10836-5435-a1ef-653f-d9d9c85cd3a3",
+    "fcf10836-5435-a1ef-93f6-7d04e1597762"
+   ],
+   "note": "Cholesterol in HDL [Mass/volume] in Serum or Plasma: all 4 results, mg/dL converted to mg/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "trap",
+   "patient": "b73c10ad-279c-df2e-c741-d0a6dcb9a58c",
+   "record_ids": [
+    "b73c10ad-279c-df2e-1468-5214a65c106a",
+    "b73c10ad-279c-df2e-0095-ddcc5f2b24bc",
+    "b73c10ad-279c-df2e-00fd-e1d2a47d434d",
+    "b73c10ad-279c-df2e-8500-962d59e4ec66",
+    "b73c10ad-279c-df2e-79d3-e5dc250915ae",
+    "b73c10ad-279c-df2e-968c-211ea5763e28",
+    "b73c10ad-279c-df2e-d44e-1d96d990c91d",
+    "b73c10ad-279c-df2e-384f-6f2e40105236",
+    "b73c10ad-279c-df2e-1cb9-77710457ea99",
+    "b73c10ad-279c-df2e-b047-46e00251a32c"
+   ],
+   "note": "Calcium [Mass/volume] in Blood: all 10 results, mg/dL converted to mg/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "trap",
+   "patient": "26e1ea9f-c076-703b-1a74-f65c7a48b26f",
+   "record_ids": [
+    "26e1ea9f-c076-703b-07e3-f7a606995807",
+    "26e1ea9f-c076-703b-ed6c-083517d299c8",
+    "26e1ea9f-c076-703b-2714-8b31a48aca9c",
+    "26e1ea9f-c076-703b-6c2c-86973f7582d5",
+    "26e1ea9f-c076-703b-e28e-eacff495d189",
+    "26e1ea9f-c076-703b-12fb-734fa87ce585",
+    "26e1ea9f-c076-703b-3e32-adac9d14f295",
+    "26e1ea9f-c076-703b-9489-9c7c3461da74"
+   ],
+   "note": "Creatinine [Mass/volume] in Blood: all 8 results, mg/dL converted to mg/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "trap",
+   "patient": "1777f51d-f1e0-1ee8-775b-df0ef3ea8a62",
+   "record_ids": [
+    "1777f51d-f1e0-1ee8-8251-a9c947cbaae4",
+    "1777f51d-f1e0-1ee8-bbdf-eb7b6394210c",
+    "1777f51d-f1e0-1ee8-61f7-052a5c93adb8",
+    "1777f51d-f1e0-1ee8-02f6-9b6f4e419fee",
+    "1777f51d-f1e0-1ee8-1517-4d71d159daaf",
+    "1777f51d-f1e0-1ee8-1a78-1271ec904c88",
+    "1777f51d-f1e0-1ee8-d631-6f34567f1a85",
+    "1777f51d-f1e0-1ee8-774e-302fe6c6d3b9"
+   ],
+   "note": "Triglyceride [Mass/volume] in Serum or Plasma: all 8 results, mg/dL converted to mg/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "trap",
+   "patient": "a7bb31e8-15e0-3f15-e049-86a90fcfaa49",
+   "record_ids": [
+    "a7bb31e8-15e0-3f15-dfc6-d45c39399e8c",
+    "a7bb31e8-15e0-3f15-c59d-adc218e434a1",
+    "a7bb31e8-15e0-3f15-6cd9-1f9c21533eea",
+    "a7bb31e8-15e0-3f15-4547-f15b66cbfaa7",
+    "a7bb31e8-15e0-3f15-3279-861a9def83d6",
+    "a7bb31e8-15e0-3f15-2c78-d8f683330dea",
+    "a7bb31e8-15e0-3f15-a32c-968f9c65adbe",
+    "a7bb31e8-15e0-3f15-b057-9f8989b598ae",
+    "a7bb31e8-15e0-3f15-cc51-f17529d01a9b",
+    "a7bb31e8-15e0-3f15-d211-5d5216c57775"
+   ],
+   "note": "Calcium [Mass/volume] in Blood: all 10 results, mg/dL converted to mg/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "trap",
+   "patient": "3d6c45dc-0318-2b9b-5f28-a155da5ccae6",
+   "record_ids": [
+    "3d6c45dc-0318-2b9b-296b-ee107935f5fe",
+    "3d6c45dc-0318-2b9b-81a7-4690d7b410f9",
+    "3d6c45dc-0318-2b9b-f049-191599cc5e64",
+    "3d6c45dc-0318-2b9b-46d7-1eb4e984b37f",
+    "3d6c45dc-0318-2b9b-0233-ae518526a359"
+   ],
+   "note": "Urea nitrogen [Mass/volume] in Blood: all 5 results, mg/dL converted to mg/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "trap",
+   "patient": "12fbeb2a-c4bb-1f95-0c9f-d1bdab47fe13",
+   "record_ids": [
+    "12fbeb2a-c4bb-1f95-a838-9c359417f8b7",
+    "12fbeb2a-c4bb-1f95-c4a7-100ccbe57d3a",
+    "12fbeb2a-c4bb-1f95-7cfd-f9f08deb5d2f",
+    "12fbeb2a-c4bb-1f95-77b4-1ad7df4bde04",
+    "12fbeb2a-c4bb-1f95-6810-db1fb84327a2",
+    "12fbeb2a-c4bb-1f95-efc1-d83e10bcc10c"
+   ],
+   "note": "Urea nitrogen [Mass/volume] in Blood: all 6 results, mg/dL converted to mg/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "unit-wrong-throughout",
+   "group": "trap",
+   "patient": "7ff06bf6-414e-458f-9fcc-1922df4a869b",
+   "record_ids": [
+    "7ff06bf6-414e-458f-b614-86392d2df6e8",
+    "7ff06bf6-414e-458f-a457-2d762e45d2b6",
+    "7ff06bf6-414e-458f-0ae9-ac11c0e18642",
+    "7ff06bf6-414e-458f-88ee-da1e88f3bc51"
+   ],
+   "note": "Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay: all 4 results, mg/dL converted to mg/L",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  }
+ ]
+}

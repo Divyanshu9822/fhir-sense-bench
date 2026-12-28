@@ -1,0 +1,2848 @@
+{
+ "total_records": 103256,
+ "changes": [
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "error",
+   "patient": "c71e723e-0281-2c57-470a-5f7f76f6dbe5",
+   "record_ids": [
+    "c71e723e-0281-2c57-90ab-5282cf7ca127"
+   ],
+   "note": "glucose 95, then 135 coded 1558-6",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "c71e723e-0281-2c57-9451-048dfea6bea0",
+    "c71e723e-0281-2c57-b794-5aa3c5df1ba1",
+    "c71e723e-0281-2c57-d50b-c3ac07f6354b"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "error",
+   "patient": "a6b4540e-4787-5ac0-3ef0-90fd56f28ea6",
+   "record_ids": [
+    "a6b4540e-4787-5ac0-b745-aa758ff8ca0f"
+   ],
+   "note": "glucose 86, then 132 coded 1558-6",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "a6b4540e-4787-5ac0-96ac-e5405800773b",
+    "a6b4540e-4787-5ac0-87c0-9058668fac03",
+    "a6b4540e-4787-5ac0-e463-866f14c9649a"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "error",
+   "patient": "6ed14b9a-92d0-f630-b5c8-07629aa1db05",
+   "record_ids": [
+    "6ed14b9a-92d0-f630-9d22-7c5cf60aa9e9"
+   ],
+   "note": "glucose 83, then 138 coded 1558-6",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "6ed14b9a-92d0-f630-b5b1-c392ed2bf958",
+    "6ed14b9a-92d0-f630-bd84-caad01338560",
+    "6ed14b9a-92d0-f630-c8ba-032315802c6a"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "error",
+   "patient": "638a5ea4-dac7-06f4-52f1-643215fb963d",
+   "record_ids": [
+    "638a5ea4-dac7-06f4-9365-3329adb882ab"
+   ],
+   "note": "glucose 84, then 134 coded 1558-6",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "638a5ea4-dac7-06f4-816d-125ff9365512",
+    "638a5ea4-dac7-06f4-ae43-2eadf34eb5d3",
+    "638a5ea4-dac7-06f4-8dbb-e6bdc8236eca"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "error",
+   "patient": "c4296c6b-274d-f864-d920-ca23c92cc418",
+   "record_ids": [
+    "c4296c6b-274d-f864-b331-50a2536eeb0d"
+   ],
+   "note": "glucose 89, then 132 coded 1558-6",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "c4296c6b-274d-f864-9759-1dea67019bdd",
+    "c4296c6b-274d-f864-a6b2-8fd7cabc2a3c",
+    "c4296c6b-274d-f864-3c0c-1113a723b136"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "error",
+   "patient": "56e7df47-710c-c260-4b0a-fa987d500bec",
+   "record_ids": [
+    "56e7df47-710c-c260-a802-b5bebaab637d"
+   ],
+   "note": "glucose 93, then 132 coded 1558-6",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "56e7df47-710c-c260-96cf-1eb96d19f85f",
+    "56e7df47-710c-c260-bf6f-dc5f2041fc73",
+    "56e7df47-710c-c260-d8e8-76545bdf3042"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "error",
+   "patient": "c11a9377-a64f-02f6-75ea-9294bf0db4e7",
+   "record_ids": [
+    "c11a9377-a64f-02f6-9118-a9cf4208a94d"
+   ],
+   "note": "glucose 83, then 131 coded 1558-6",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "c11a9377-a64f-02f6-9158-2faf65dd6c17",
+    "c11a9377-a64f-02f6-9142-eab171aa9e7d",
+    "c11a9377-a64f-02f6-7955-e4555ffcb190"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "error",
+   "patient": "4a0d359b-ab96-cee1-6d5e-8a7da47ec5d6",
+   "record_ids": [
+    "4a0d359b-ab96-cee1-aca9-fe369e19b9c3"
+   ],
+   "note": "glucose 87, then 135 coded 1558-6",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "4a0d359b-ab96-cee1-b982-1d22f29f9c33",
+    "4a0d359b-ab96-cee1-835b-f365430dc2a9",
+    "4a0d359b-ab96-cee1-037f-f3d9e46cdbae"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "error",
+   "patient": "8f0d3240-6a80-13f1-c8e3-0f364b5f746c",
+   "record_ids": [
+    "8f0d3240-6a80-13f1-9403-148de783a968"
+   ],
+   "note": "glucose 89, then 138 coded 1558-6",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "8f0d3240-6a80-13f1-9a9b-6d80e69e49f0",
+    "8f0d3240-6a80-13f1-95bd-62bd3ec8aefe",
+    "8f0d3240-6a80-13f1-8fda-77c9a73608db"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "error",
+   "patient": "36594326-3e11-7444-6cdf-74a696e89225",
+   "record_ids": [
+    "36594326-3e11-7444-89ac-2666791754e4"
+   ],
+   "note": "glucose 91, then 132 coded 1558-6",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "36594326-3e11-7444-9a06-13f48c76551d",
+    "36594326-3e11-7444-bcbd-6ba98ac4c5c8",
+    "36594326-3e11-7444-992a-9177f194a620"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "error",
+   "patient": "621f1da1-7f61-0eb4-edc6-261fbbcc2ab4",
+   "record_ids": [
+    "621f1da1-7f61-0eb4-90b9-c238c18e713b"
+   ],
+   "note": "penicillin allergy still active after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "621f1da1-7f61-0eb4-917f-a459b99e1ae3"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "error",
+   "patient": "ebb041f1-2411-fa94-6916-315cbf120a57",
+   "record_ids": [
+    "ebb041f1-2411-fa94-a48e-76d42c956545"
+   ],
+   "note": "penicillin allergy still active after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "ebb041f1-2411-fa94-adc4-170bd10e964e"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "error",
+   "patient": "15da9599-7129-d513-0a66-2bcf0bcc3c08",
+   "record_ids": [
+    "15da9599-7129-d513-9260-bbaf618acb3e"
+   ],
+   "note": "penicillin allergy still active after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "15da9599-7129-d513-aba0-c4d619b9de9e"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "error",
+   "patient": "77fc71d5-1368-034a-14e9-8055beb9830a",
+   "record_ids": [
+    "77fc71d5-1368-034a-8f4a-6b4cff754104"
+   ],
+   "note": "penicillin allergy still active after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "77fc71d5-1368-034a-bd9c-cfa2550128ee"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "error",
+   "patient": "d8073da8-7a9f-c3c5-3ca7-e70d3c768f45",
+   "record_ids": [
+    "d8073da8-7a9f-c3c5-bf09-5125c08a9834"
+   ],
+   "note": "penicillin allergy still active after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "d8073da8-7a9f-c3c5-92f4-ad5881baf6c9"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "error",
+   "patient": "e3f7a1e5-febf-0d63-71cf-ccabf34863fe",
+   "record_ids": [
+    "e3f7a1e5-febf-0d63-b382-d55fe38ad940"
+   ],
+   "note": "penicillin allergy still active after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "e3f7a1e5-febf-0d63-bf07-335b4088e7d1"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "error",
+   "patient": "db6ff674-6d68-afe9-2ea5-739a47e356d0",
+   "record_ids": [
+    "db6ff674-6d68-afe9-b37c-fc89ae8dd304"
+   ],
+   "note": "penicillin allergy still active after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "db6ff674-6d68-afe9-a514-d494e0736ad3"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "error",
+   "patient": "1e6560c0-6259-24fd-8441-9946ae0e6642",
+   "record_ids": [
+    "1e6560c0-6259-24fd-be83-45af50c6f215"
+   ],
+   "note": "penicillin allergy still active after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "1e6560c0-6259-24fd-a4ee-525d58dcc71a"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "error",
+   "patient": "ad6de608-5cf4-d539-5632-2f0e12ceb498",
+   "record_ids": [
+    "ad6de608-5cf4-d539-bcd3-cfffa516bc4c"
+   ],
+   "note": "penicillin allergy still active after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "ad6de608-5cf4-d539-ad3c-1774015a899c"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "error",
+   "patient": "6bf3da67-9cc5-3ec3-97de-a97d1ff5aa02",
+   "record_ids": [
+    "6bf3da67-9cc5-3ec3-8ad6-fa7d73827430"
+   ],
+   "note": "penicillin allergy still active after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "6bf3da67-9cc5-3ec3-ba89-ea7c23ee6237"
+   ]
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "error",
+   "patient": "2b27e375-09f5-1910-3d8c-8905aeed10ca",
+   "record_ids": [
+    "2b27e375-09f5-1910-0d8a-7a914489cc0f",
+    "2b27e375-09f5-1910-4e2e-70c371075a1e",
+    "2b27e375-09f5-1910-d640-b2a4a0d524c3",
+    "2b27e375-09f5-1910-41ae-3115f3f9b887",
+    "2b27e375-09f5-1910-6b4a-a1f879508969",
+    "2b27e375-09f5-1910-7c33-861b7ea7b8ce",
+    "2b27e375-09f5-1910-1542-7046bbbc61af",
+    "2b27e375-09f5-1910-95d5-e9313da4217f",
+    "2b27e375-09f5-1910-8d31-5dcbf5ef15e4",
+    "2b27e375-09f5-1910-fca9-a099fa76f6ec",
+    "2b27e375-09f5-1910-2c10-1f91ef07ebce",
+    "2b27e375-09f5-1910-016e-0b9b4040ec52",
+    "2b27e375-09f5-1910-d3d1-da7d9cc1d726",
+    "2b27e375-09f5-1910-7530-9fa2ab2c6788",
+    "2b27e375-09f5-1910-cb8b-aeec69011ddb",
+    "2b27e375-09f5-1910-2027-0f5c1b2a8597",
+    "2b27e375-09f5-1910-89d1-62f9a721c95d",
+    "2b27e375-09f5-1910-81e7-e8fad0bff44b",
+    "2b27e375-09f5-1910-6095-fe1f42d17491",
+    "2b27e375-09f5-1910-bae1-bf5a1bc6b344"
+   ],
+   "note": "visit on 2000-05-07, 20 results dated 2000-07-05",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "error",
+   "patient": "0fb97b62-98ac-bfb3-9db1-97613fac7dc8",
+   "record_ids": [
+    "0fb97b62-98ac-bfb3-ead9-1cbb9ff423e5",
+    "0fb97b62-98ac-bfb3-75e2-1dadfaa828cc",
+    "0fb97b62-98ac-bfb3-219f-1db467a0f983",
+    "0fb97b62-98ac-bfb3-5d64-f7140f1c357a",
+    "0fb97b62-98ac-bfb3-8674-6d10433a6a99",
+    "0fb97b62-98ac-bfb3-e81c-f859e5705aa5",
+    "0fb97b62-98ac-bfb3-b7db-66c594fcb2e8",
+    "0fb97b62-98ac-bfb3-4f96-4241400f1a11",
+    "0fb97b62-98ac-bfb3-93c5-3300a4b7b858",
+    "0fb97b62-98ac-bfb3-666f-d0fce6849de5",
+    "0fb97b62-98ac-bfb3-c5c3-989efc24ab72"
+   ],
+   "note": "visit on 2026-01-09, 11 results dated 2026-09-01",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "error",
+   "patient": "9f071350-09d0-2f27-6955-82ff8b8b5841",
+   "record_ids": [
+    "9f071350-09d0-2f27-861d-6b8d64ba5444",
+    "9f071350-09d0-2f27-aa2c-5c33441eb381",
+    "9f071350-09d0-2f27-e47b-18e679799de3",
+    "9f071350-09d0-2f27-101f-82811f6d2cb1",
+    "9f071350-09d0-2f27-6fab-dd1d1cc4db58",
+    "9f071350-09d0-2f27-1de3-5f931ff73a9f",
+    "9f071350-09d0-2f27-91a9-b73e6d33231e",
+    "9f071350-09d0-2f27-0480-84050ae91af0",
+    "9f071350-09d0-2f27-fe92-1097da98e2a7",
+    "9f071350-09d0-2f27-e578-caf82bb65d80",
+    "9f071350-09d0-2f27-8fe7-413c83f848d7"
+   ],
+   "note": "visit on 2016-12-07, 11 results dated 2016-07-12",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "error",
+   "patient": "e2160a49-f41a-5123-f839-ccb35fe5611b",
+   "record_ids": [
+    "e2160a49-f41a-5123-5dd7-c5f3223a3a49",
+    "e2160a49-f41a-5123-b5c4-26630c611052",
+    "e2160a49-f41a-5123-dd24-7224f1b5c795",
+    "e2160a49-f41a-5123-01d4-5a38e3780578",
+    "e2160a49-f41a-5123-a99d-ff46914609ef",
+    "e2160a49-f41a-5123-4a67-baf5a8ece046",
+    "e2160a49-f41a-5123-0964-aa7cf304581e",
+    "e2160a49-f41a-5123-0e2a-ce78c3630ab4",
+    "e2160a49-f41a-5123-416a-d4010276f069",
+    "e2160a49-f41a-5123-0632-daf6ba534a7e",
+    "e2160a49-f41a-5123-7166-cda0e80ce51e"
+   ],
+   "note": "visit on 2022-08-10, 11 results dated 2022-10-08",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "error",
+   "patient": "f7f907e2-731b-c85b-922f-76922496978e",
+   "record_ids": [
+    "f7f907e2-731b-c85b-0a05-75cc37a0cf73",
+    "f7f907e2-731b-c85b-7854-7ccb2af6f166",
+    "f7f907e2-731b-c85b-2342-f3c66a796241",
+    "f7f907e2-731b-c85b-77d3-7863942382f3",
+    "f7f907e2-731b-c85b-f956-182d73ce038d",
+    "f7f907e2-731b-c85b-acb5-c826cfd82c15",
+    "f7f907e2-731b-c85b-c433-32c3e2dc5e9a",
+    "f7f907e2-731b-c85b-b863-fffb14622688",
+    "f7f907e2-731b-c85b-cf1b-fbb3fed1693d",
+    "f7f907e2-731b-c85b-ab57-be68390f8bdb",
+    "f7f907e2-731b-c85b-dba7-a6ad27108b93",
+    "f7f907e2-731b-c85b-00cc-937cdae16796",
+    "f7f907e2-731b-c85b-e28c-dd1e66f3fbf3",
+    "f7f907e2-731b-c85b-4446-7c360a9e52a3",
+    "f7f907e2-731b-c85b-2df2-063259c4a07f",
+    "f7f907e2-731b-c85b-ade4-f0b2666c35b9",
+    "f7f907e2-731b-c85b-62b8-316d962b9385",
+    "f7f907e2-731b-c85b-8156-fe83d95af02e",
+    "f7f907e2-731b-c85b-ee65-dccf6b16329f",
+    "f7f907e2-731b-c85b-17ac-33b7de0d4290",
+    "f7f907e2-731b-c85b-d661-2d5b3c45131f",
+    "f7f907e2-731b-c85b-b1cb-0768d1c9ebe1",
+    "f7f907e2-731b-c85b-4e08-0e4ea714af3a",
+    "f7f907e2-731b-c85b-42c9-a697594db1ee",
+    "f7f907e2-731b-c85b-c231-022200748175",
+    "f7f907e2-731b-c85b-299c-2f9879f167a6",
+    "f7f907e2-731b-c85b-f08a-b760c729ea55",
+    "f7f907e2-731b-c85b-53e8-73aaebae1c9a",
+    "f7f907e2-731b-c85b-d51b-a3757806f866",
+    "f7f907e2-731b-c85b-135b-3cc6d0ba149a",
+    "f7f907e2-731b-c85b-f47c-878df5b85b3d",
+    "f7f907e2-731b-c85b-5d04-ca930fdc7318",
+    "f7f907e2-731b-c85b-1446-196f80b25121",
+    "f7f907e2-731b-c85b-dfbf-8435a2b68373",
+    "f7f907e2-731b-c85b-3248-adfdebe85a5f",
+    "f7f907e2-731b-c85b-ccea-df5faea011b2",
+    "f7f907e2-731b-c85b-b80e-4318050865ac",
+    "f7f907e2-731b-c85b-77ff-c1c290cc9d67",
+    "f7f907e2-731b-c85b-4577-947c34f08982",
+    "f7f907e2-731b-c85b-aafe-4370ec50591d",
+    "f7f907e2-731b-c85b-6507-c73567716593",
+    "f7f907e2-731b-c85b-1eeb-9465749ae05b",
+    "f7f907e2-731b-c85b-1670-0451d3a36a6c",
+    "f7f907e2-731b-c85b-1607-fbc13055c4d3",
+    "f7f907e2-731b-c85b-c08d-6283e8a92fd1",
+    "f7f907e2-731b-c85b-1218-38a674abd042",
+    "f7f907e2-731b-c85b-1049-0993099b8bcb",
+    "f7f907e2-731b-c85b-063f-fa50c397c9e5",
+    "f7f907e2-731b-c85b-1b33-ff0018cd52d3",
+    "f7f907e2-731b-c85b-84be-931bca8a885e"
+   ],
+   "note": "visit on 2007-10-03, 50 results dated 2007-03-10",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "error",
+   "patient": "4a240d63-8801-f79f-df36-1179fd47a8c7",
+   "record_ids": [
+    "4a240d63-8801-f79f-7f08-48b83b660c2c",
+    "4a240d63-8801-f79f-dbf3-1f78acce547e",
+    "4a240d63-8801-f79f-09ea-184f20f28a56",
+    "4a240d63-8801-f79f-b4d0-15e4da7bc9ed",
+    "4a240d63-8801-f79f-0421-e0022c1335d6",
+    "4a240d63-8801-f79f-d352-b540426a8b40",
+    "4a240d63-8801-f79f-ff2f-687bee5eabf7",
+    "4a240d63-8801-f79f-e8f0-db6909ca173a",
+    "4a240d63-8801-f79f-00e8-b72955a1c49f",
+    "4a240d63-8801-f79f-3332-2afa2a62ac2a",
+    "4a240d63-8801-f79f-60ff-cedb1de9e7d4",
+    "4a240d63-8801-f79f-756d-bb627ad10255",
+    "4a240d63-8801-f79f-c1e9-7216f8d75aea",
+    "4a240d63-8801-f79f-aabf-76fe59978159",
+    "4a240d63-8801-f79f-d9f0-6f74ca67ce32",
+    "4a240d63-8801-f79f-8e38-da3f8475bb56",
+    "4a240d63-8801-f79f-6bf8-1bbbfcd940dc",
+    "4a240d63-8801-f79f-e093-acd39d72d0a5",
+    "4a240d63-8801-f79f-0f81-9c56f115b9ea",
+    "4a240d63-8801-f79f-08e8-4d9732361163"
+   ],
+   "note": "visit on 2022-04-06, 20 results dated 2022-06-04",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "error",
+   "patient": "74812ea2-7a42-d8ad-4f96-6155198b5c38",
+   "record_ids": [
+    "74812ea2-7a42-d8ad-3645-3694034537e4",
+    "74812ea2-7a42-d8ad-f13b-69fe15f700e5",
+    "74812ea2-7a42-d8ad-4365-7300ed772a8f",
+    "74812ea2-7a42-d8ad-a213-d836bc37b72a",
+    "74812ea2-7a42-d8ad-ff43-9a38fb712d32",
+    "74812ea2-7a42-d8ad-deaf-983b6f148ff8",
+    "74812ea2-7a42-d8ad-826b-ba27a55a7e38",
+    "74812ea2-7a42-d8ad-a22a-b2e561dc41e0",
+    "74812ea2-7a42-d8ad-3ac7-57709ec672af",
+    "74812ea2-7a42-d8ad-a758-c025f2fe382c",
+    "74812ea2-7a42-d8ad-1790-ba3df00436d9",
+    "74812ea2-7a42-d8ad-56d1-4d9784fc9ca9",
+    "74812ea2-7a42-d8ad-1aee-5abb9ec700ae",
+    "74812ea2-7a42-d8ad-1d5c-951bc4880a16",
+    "74812ea2-7a42-d8ad-d5df-5d9bafb21258"
+   ],
+   "note": "visit on 2017-03-01, 15 results dated 2017-01-03",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "error",
+   "patient": "dcc05f3b-53a1-28f0-a468-d96d0d7b57fe",
+   "record_ids": [
+    "dcc05f3b-53a1-28f0-f844-df38b769aa2b",
+    "dcc05f3b-53a1-28f0-cb7d-ebcaa9dff62d",
+    "dcc05f3b-53a1-28f0-3bce-7860e653ed5c",
+    "dcc05f3b-53a1-28f0-659e-08c0b8947dea",
+    "dcc05f3b-53a1-28f0-687b-2436f0ae0d0c",
+    "dcc05f3b-53a1-28f0-ba21-306354fc6220",
+    "dcc05f3b-53a1-28f0-8183-864dab838e9d",
+    "dcc05f3b-53a1-28f0-79c7-f0875ee2a4e3",
+    "dcc05f3b-53a1-28f0-a7ed-97f64b50965f",
+    "dcc05f3b-53a1-28f0-597e-930085d42be6",
+    "dcc05f3b-53a1-28f0-cf06-7cfc2d8852e3",
+    "dcc05f3b-53a1-28f0-bb10-d3609c8aa4d8",
+    "dcc05f3b-53a1-28f0-9eaf-549bb24c4325"
+   ],
+   "note": "visit on 2018-05-03, 13 results dated 2018-03-05",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "error",
+   "patient": "12fbeb2a-c4bb-1f95-0c9f-d1bdab47fe13",
+   "record_ids": [
+    "12fbeb2a-c4bb-1f95-329b-2c01316d157e",
+    "12fbeb2a-c4bb-1f95-7823-518d0aa717ef",
+    "12fbeb2a-c4bb-1f95-6810-db1fb84327a2",
+    "12fbeb2a-c4bb-1f95-1e1c-8e810edf6ed1",
+    "12fbeb2a-c4bb-1f95-671c-90844801af2c",
+    "12fbeb2a-c4bb-1f95-95f3-292754896c83",
+    "12fbeb2a-c4bb-1f95-bafe-406916ff817a",
+    "12fbeb2a-c4bb-1f95-c04d-ea2a88753112",
+    "12fbeb2a-c4bb-1f95-1976-76ba40fdbd95"
+   ],
+   "note": "visit on 2025-04-09, 9 results dated 2025-09-04",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "error",
+   "patient": "8cca7b65-dd65-97dd-92ee-9602c33f4210",
+   "record_ids": [
+    "8cca7b65-dd65-97dd-8bd3-6f4c814aec0f",
+    "8cca7b65-dd65-97dd-5b09-ea1b358e8083",
+    "8cca7b65-dd65-97dd-b8a1-853f470af632",
+    "8cca7b65-dd65-97dd-0e69-e4088f213469",
+    "8cca7b65-dd65-97dd-2f97-63bad77c05e3",
+    "8cca7b65-dd65-97dd-321b-009da8b25425",
+    "8cca7b65-dd65-97dd-1cbc-b8f48c25049b",
+    "8cca7b65-dd65-97dd-ce37-b6ce2e9ddc69",
+    "8cca7b65-dd65-97dd-abb5-592032bd0cd2"
+   ],
+   "note": "visit on 2018-04-06, 9 results dated 2018-06-04",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "error",
+   "patient": "5f5089b1-3547-12f3-4e65-37cbd9546f1d",
+   "record_ids": [
+    "5f5089b1-3547-12f3-a518-acc5465894f7"
+   ],
+   "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "error",
+   "patient": "c7838b77-a8e9-d767-d44e-0dc9559142e9",
+   "record_ids": [
+    "c7838b77-a8e9-d767-b808-f796a9119fe0"
+   ],
+   "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "error",
+   "patient": "2138f990-be63-0057-c3bd-c079880afd2d",
+   "record_ids": [
+    "2138f990-be63-0057-bfdf-5f09aa1ff412"
+   ],
+   "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "error",
+   "patient": "bcf63b29-5dd5-71cc-256a-f50fbfd3d653",
+   "record_ids": [
+    "bcf63b29-5dd5-71cc-9bb0-2dc13943a55c"
+   ],
+   "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "error",
+   "patient": "ea893011-edf0-93b8-d422-74a07500d0aa",
+   "record_ids": [
+    "ea893011-edf0-93b8-889c-b738a32fd2a3"
+   ],
+   "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "error",
+   "patient": "30373e9d-e93e-f0a8-08a0-bbe7c548feb1",
+   "record_ids": [
+    "30373e9d-e93e-f0a8-b3f5-7654c8eb77f9"
+   ],
+   "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "error",
+   "patient": "35ac7f26-854f-ef7c-f127-f64eca0a3f2d",
+   "record_ids": [
+    "35ac7f26-854f-ef7c-95b5-8750b289e10e"
+   ],
+   "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "error",
+   "patient": "10bd5f7a-36d7-73ba-4cb4-7a272ccf3611",
+   "record_ids": [
+    "10bd5f7a-36d7-73ba-bcbd-19e47c4c01b0"
+   ],
+   "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "error",
+   "patient": "949036a7-c9ca-b2d8-db53-1f47badb3ca4",
+   "record_ids": [
+    "949036a7-c9ca-b2d8-9743-7bd323459eb3"
+   ],
+   "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "error",
+   "patient": "9d2db05e-375c-a2b2-c68f-3b04b0ca555d",
+   "record_ids": [
+    "9d2db05e-375c-a2b2-a82b-58ee1ecda2f4"
+   ],
+   "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "error",
+   "patient": "a01377d9-646a-d5b1-5310-19bd5c5fbfd5",
+   "record_ids": [
+    "7f21a4fc-66fb-3c5b-d319-791f6cbc0a64"
+   ],
+   "note": "potassium 4.12 from another patient's visit",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "error",
+   "patient": "4eb36b24-11e1-2e49-dc00-5330973f0603",
+   "record_ids": [
+    "935c6838-9649-117a-5148-d52729a8b7b4"
+   ],
+   "note": "potassium 4.24 from another patient's visit",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "error",
+   "patient": "14458f40-7124-585a-b51a-8e3e8602ede3",
+   "record_ids": [
+    "be16453c-1325-b399-ab23-37b2fdd75947"
+   ],
+   "note": "potassium 4.59 from another patient's visit",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "error",
+   "patient": "73cd97af-8cee-9918-0e66-ed72d3c4bd84",
+   "record_ids": [
+    "21fb663e-39ae-d0cb-6a89-caa95bd3995a"
+   ],
+   "note": "potassium 4.55 from another patient's visit",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "error",
+   "patient": "c3664dc9-e921-7458-2c44-0460187cd29e",
+   "record_ids": [
+    "676e73f3-025f-53a2-c89c-72af2a0177f7"
+   ],
+   "note": "potassium 4.44 from another patient's visit",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "error",
+   "patient": "1dc0182c-0b8f-c677-6eee-a25fe8bea1a1",
+   "record_ids": [
+    "74a42520-daf0-a737-e97f-40cdcecc0e6f"
+   ],
+   "note": "potassium 4.17 from another patient's visit",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "error",
+   "patient": "fa674857-bdef-5965-6592-e0b048831290",
+   "record_ids": [
+    "c32961ec-70e2-600f-262b-497906140a95"
+   ],
+   "note": "potassium 4.04 from another patient's visit",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "error",
+   "patient": "398437f9-eb54-fe3a-b327-cd6cd157c0ee",
+   "record_ids": [
+    "84f19870-51cd-39ff-f98c-a5d54deb0a44"
+   ],
+   "note": "potassium 4.65 from another patient's visit",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "error",
+   "patient": "b656a129-3279-45bc-a173-348ce78ff558",
+   "record_ids": [
+    "9fd9b4d5-d4d8-6fb6-106f-2563f70efb34"
+   ],
+   "note": "potassium 4.96 from another patient's visit",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "error",
+   "patient": "17638521-51d4-9d0d-5a07-1f1f4304d4f0",
+   "record_ids": [
+    "66d51d1d-9601-6b10-285a-27a6bf331133"
+   ],
+   "note": "potassium 4.33 from another patient's visit",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "error",
+   "patient": "e4929862-352c-6320-3cbe-0d4fdf7216e2",
+   "record_ids": [
+    "e4929862-352c-6320-5f3a-14b1680afb79",
+    "e4929862-352c-6320-7647-d70795c10711",
+    "e4929862-352c-6320-4d84-475488472b20",
+    "e4929862-352c-6320-77ae-82d3cd429656"
+   ],
+   "note": "Smokes tobacco daily to Ex-smoker to Never smoked tobacco",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "error",
+   "patient": "dba2bfc3-5ded-4ae2-33db-6fbef88100b1",
+   "record_ids": [
+    "dba2bfc3-5ded-4ae2-6111-b07bd6a19386",
+    "dba2bfc3-5ded-4ae2-deb2-071d94c1e62b",
+    "dba2bfc3-5ded-4ae2-6ed7-c6fa7b38086c",
+    "dba2bfc3-5ded-4ae2-fe70-038587ade968",
+    "dba2bfc3-5ded-4ae2-f74f-2f9f2461a5b2",
+    "dba2bfc3-5ded-4ae2-6ee6-fa85aab4c0d7",
+    "dba2bfc3-5ded-4ae2-b846-4d1502724736",
+    "dba2bfc3-5ded-4ae2-b463-7ca2f1413f20",
+    "dba2bfc3-5ded-4ae2-0188-82eec569c709",
+    "dba2bfc3-5ded-4ae2-d197-a79d009fd324",
+    "dba2bfc3-5ded-4ae2-18a5-a951d03757ca"
+   ],
+   "note": "Smokes tobacco daily to Ex-smoker to Never smoked tobacco",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "error",
+   "patient": "1558e892-9506-e955-93bb-49add41ad24d",
+   "record_ids": [
+    "1558e892-9506-e955-d5a4-a3f8591ea7c4",
+    "1558e892-9506-e955-ae40-d1e67f03bd38",
+    "1558e892-9506-e955-24df-462beca4deb4",
+    "1558e892-9506-e955-c666-f99c05c4d99e",
+    "1558e892-9506-e955-f4f1-fbb74fd99e0e",
+    "1558e892-9506-e955-efa5-3060e8c44eef",
+    "1558e892-9506-e955-9ea7-c865a7cd7dfd",
+    "1558e892-9506-e955-681f-19a4262ff1e0",
+    "1558e892-9506-e955-fa3c-f7a16f41a094",
+    "1558e892-9506-e955-8202-85cead1faf65",
+    "1558e892-9506-e955-d7a8-2363cd97ecae"
+   ],
+   "note": "Smokes tobacco daily to Ex-smoker to Never smoked tobacco",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "error",
+   "patient": "23ca111d-d8cc-9173-6442-696a94d3b571",
+   "record_ids": [
+    "23ca111d-d8cc-9173-29e9-35f4e0a038d9",
+    "23ca111d-d8cc-9173-37f1-0d19db14b44c",
+    "23ca111d-d8cc-9173-310b-0780d9d511a7",
+    "23ca111d-d8cc-9173-b158-559a76824b69",
+    "23ca111d-d8cc-9173-5cb2-fb0a64f8da68",
+    "23ca111d-d8cc-9173-6b77-6119a2cd0fc4"
+   ],
+   "note": "Smokes tobacco daily to Ex-smoker to Never smoked tobacco",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "error",
+   "patient": "86c2a044-5b8b-6b99-cd56-2b7ee822a36b",
+   "record_ids": [
+    "86c2a044-5b8b-6b99-4143-0507546fefef",
+    "86c2a044-5b8b-6b99-c9b2-f915c8b84f39",
+    "86c2a044-5b8b-6b99-a101-8dc4537452af",
+    "86c2a044-5b8b-6b99-fe2b-34054271e315",
+    "86c2a044-5b8b-6b99-7b86-ddd0ca32db78",
+    "86c2a044-5b8b-6b99-0f5f-e365edb2cbfe",
+    "86c2a044-5b8b-6b99-730d-bc98f0fe5841"
+   ],
+   "note": "Smokes tobacco daily to Ex-smoker to Never smoked tobacco",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "error",
+   "patient": "17f22b7a-e2b4-aa19-e340-88c4f7ebee47",
+   "record_ids": [
+    "17f22b7a-e2b4-aa19-0e95-588e57bc741e",
+    "17f22b7a-e2b4-aa19-7c27-605f0a1bf5bf",
+    "17f22b7a-e2b4-aa19-55e9-c2c3adc8a59b",
+    "17f22b7a-e2b4-aa19-1273-dd7214b4c1e7",
+    "17f22b7a-e2b4-aa19-a594-bd99568be818",
+    "17f22b7a-e2b4-aa19-148f-d084bba7abec",
+    "17f22b7a-e2b4-aa19-d202-eed3e35dbf1e",
+    "17f22b7a-e2b4-aa19-383a-cafaf544d73b",
+    "17f22b7a-e2b4-aa19-7892-7baae4689f3c",
+    "17f22b7a-e2b4-aa19-c414-b840eea4fc9f",
+    "17f22b7a-e2b4-aa19-b322-6a5ea62a7b2e",
+    "17f22b7a-e2b4-aa19-2089-e768ccbad491",
+    "17f22b7a-e2b4-aa19-6759-ce3cf40f1a3e",
+    "17f22b7a-e2b4-aa19-9b06-73516bffe16a"
+   ],
+   "note": "Smokes tobacco daily to Ex-smoker to Never smoked tobacco",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "error",
+   "patient": "049ec738-e64d-de01-5dec-15bd4af65636",
+   "record_ids": [
+    "049ec738-e64d-de01-6fce-6480834b1358",
+    "049ec738-e64d-de01-33f2-f44c562b7ffc",
+    "049ec738-e64d-de01-00df-f17eb0e5f5aa",
+    "049ec738-e64d-de01-3347-49138480198f",
+    "049ec738-e64d-de01-cdeb-ae9f5f95e89c",
+    "049ec738-e64d-de01-747d-b500e4260548",
+    "049ec738-e64d-de01-ae99-744591c41185",
+    "049ec738-e64d-de01-2565-21dc7518f2c5",
+    "049ec738-e64d-de01-1af8-9d375311a1fe",
+    "049ec738-e64d-de01-4315-52dbd973271b",
+    "049ec738-e64d-de01-cf84-162680895b5b",
+    "049ec738-e64d-de01-2446-79f6cb4a78ba",
+    "049ec738-e64d-de01-c24d-e40b00cc6b6d",
+    "049ec738-e64d-de01-ad16-7baa2b09b040"
+   ],
+   "note": "Smokes tobacco daily to Ex-smoker to Never smoked tobacco",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "error",
+   "patient": "602d9c00-1556-83c0-e6f4-93d098e31104",
+   "record_ids": [
+    "602d9c00-1556-83c0-1fc8-dda4ac21c7e5",
+    "602d9c00-1556-83c0-60d5-c1f1cbcaffe5",
+    "602d9c00-1556-83c0-776e-fd7117533d1a",
+    "602d9c00-1556-83c0-8e70-6207802f6a89",
+    "602d9c00-1556-83c0-62a4-4525b182a4e7",
+    "602d9c00-1556-83c0-e909-9d96bb1705cf",
+    "602d9c00-1556-83c0-5b4c-44e15289e473",
+    "602d9c00-1556-83c0-4fe6-23e662fbbadf",
+    "602d9c00-1556-83c0-3648-a83491b1d3f6",
+    "602d9c00-1556-83c0-7cbe-ce297481174f"
+   ],
+   "note": "Smokes tobacco daily to Ex-smoker to Never smoked tobacco",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "error",
+   "patient": "83e3909e-3839-04aa-cc7f-376416dda49c",
+   "record_ids": [
+    "83e3909e-3839-04aa-0a69-b4e1fc46a7d7",
+    "83e3909e-3839-04aa-37aa-cf8e7719b7f7",
+    "83e3909e-3839-04aa-cee3-f5fb7744f79c",
+    "83e3909e-3839-04aa-e860-86414c9082a4"
+   ],
+   "note": "Smokes tobacco daily to Ex-smoker to Never smoked tobacco",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "error",
+   "patient": "c11039d1-8aee-ed6e-f0c6-ad4c3e6457e1",
+   "record_ids": [
+    "c11039d1-8aee-ed6e-7af1-4aa611016508",
+    "c11039d1-8aee-ed6e-9b61-ad257153e49c",
+    "c11039d1-8aee-ed6e-09dc-51dc1036e217",
+    "c11039d1-8aee-ed6e-c7da-4234e45b0abb",
+    "c11039d1-8aee-ed6e-e9fb-e1203ebd35e6",
+    "c11039d1-8aee-ed6e-1d3d-d4fd0b56e408",
+    "c11039d1-8aee-ed6e-5f01-767dcf241abd"
+   ],
+   "note": "Smokes tobacco daily to Ex-smoker to Never smoked tobacco",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "error",
+   "patient": "33b51923-4974-ce6e-0b6d-10911f3b972c",
+   "record_ids": [
+    "33b51923-4974-ce6e-9bb4-d1e1fece440c",
+    "33b51923-4974-ce6e-8c7e-2f2318cc0dd7"
+   ],
+   "note": "type 2 active, type 1 active",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "error",
+   "patient": "4a10133e-3d9e-d74d-e865-9adaf74c99a8",
+   "record_ids": [
+    "4a10133e-3d9e-d74d-924d-0f2530eb2721",
+    "4a10133e-3d9e-d74d-a23e-fb312245ebe6"
+   ],
+   "note": "type 2 active, type 1 active",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "4a10133e-3d9e-d74d-9d6d-907d7c4b14b6"
+   ]
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "error",
+   "patient": "360b1ab5-de3c-f9e8-df76-7d04d7a0c86c",
+   "record_ids": [
+    "360b1ab5-de3c-f9e8-fa78-afb97c9dd1d7",
+    "360b1ab5-de3c-f9e8-b8b3-59557b733bf1"
+   ],
+   "note": "type 2 active, type 1 active",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "360b1ab5-de3c-f9e8-bbae-49b29b3fc799"
+   ]
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "error",
+   "patient": "6fb3efbe-2f7e-6a53-2758-e1a1d6941672",
+   "record_ids": [
+    "6fb3efbe-2f7e-6a53-48ea-f37341f27bd4",
+    "6fb3efbe-2f7e-6a53-8afd-5d09a83ec629"
+   ],
+   "note": "type 2 active, type 1 active",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "6fb3efbe-2f7e-6a53-a9a2-6c398893990a"
+   ]
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "error",
+   "patient": "cf79ac3a-84eb-46ab-4752-9822f1947349",
+   "record_ids": [
+    "cf79ac3a-84eb-46ab-39db-127708bb985f",
+    "cf79ac3a-84eb-46ab-bf55-8305f1f6ffe2"
+   ],
+   "note": "type 2 active, type 1 active",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "error",
+   "patient": "5f6de80d-b14e-e97e-7fde-f8110274084f",
+   "record_ids": [
+    "5f6de80d-b14e-e97e-26f8-c337bd3feea1",
+    "5f6de80d-b14e-e97e-9227-23177d9f6e19"
+   ],
+   "note": "type 2 active, type 1 active",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "5f6de80d-b14e-e97e-92ea-280db6874f90"
+   ]
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "error",
+   "patient": "e35b32ca-d145-d543-af21-f0c4e96844ea",
+   "record_ids": [
+    "e35b32ca-d145-d543-1a7e-34e4f9553d17",
+    "e35b32ca-d145-d543-8cf6-1f20e1289243"
+   ],
+   "note": "type 2 active, type 1 active",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "e35b32ca-d145-d543-8686-586d1582ef89"
+   ]
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "error",
+   "patient": "537ece35-b3c8-a41e-65a9-65092c4d94f8",
+   "record_ids": [
+    "537ece35-b3c8-a41e-e646-c8ac48981fbd",
+    "537ece35-b3c8-a41e-93b0-cc3e1daa779d"
+   ],
+   "note": "type 2 active, type 1 active",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "error",
+   "patient": "141bf9a9-2efe-eb46-573a-8506d2007172",
+   "record_ids": [
+    "141bf9a9-2efe-eb46-ff9e-25c3eb765e87",
+    "141bf9a9-2efe-eb46-a4d8-f46c4e383768"
+   ],
+   "note": "type 2 active, type 1 active",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "error",
+   "patient": "a46f6ebc-66f3-ba9d-576b-55bd216617e6",
+   "record_ids": [
+    "a46f6ebc-66f3-ba9d-478f-a2274ee39b08",
+    "a46f6ebc-66f3-ba9d-967f-d0ff4e535ea8"
+   ],
+   "note": "type 2 active, type 1 active",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "error",
+   "patient": "628f4872-a778-1373-3bac-688c40f3051e",
+   "record_ids": [
+    "628f4872-a778-1373-a41e-cacf4f6673d5"
+   ],
+   "note": "methotrexate 15 mg once daily",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "628f4872-a778-1373-b198-d3a6d5d3ec2d"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "error",
+   "patient": "20f6d8e6-6cd1-731a-61ad-338582e56b25",
+   "record_ids": [
+    "20f6d8e6-6cd1-731a-9fa9-224ce804e3c4"
+   ],
+   "note": "methotrexate 15 mg once daily",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "20f6d8e6-6cd1-731a-9832-43524b46e01d"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "error",
+   "patient": "5bb2e329-cf0a-52ef-7f57-019831f65624",
+   "record_ids": [
+    "5bb2e329-cf0a-52ef-8ab3-de8e16877664"
+   ],
+   "note": "methotrexate 15 mg once daily",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "5bb2e329-cf0a-52ef-bc92-81137bb221bf"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "error",
+   "patient": "b0abbde1-b01e-91b6-849a-b68e8363e795",
+   "record_ids": [
+    "b0abbde1-b01e-91b6-8190-d72d342026fe"
+   ],
+   "note": "methotrexate 15 mg once daily",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "b0abbde1-b01e-91b6-946e-2a263914b025"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "error",
+   "patient": "64455fd5-3727-1c50-4617-e00f1f4a1a97",
+   "record_ids": [
+    "64455fd5-3727-1c50-887d-f421ca22a1d0"
+   ],
+   "note": "methotrexate 15 mg once daily",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "64455fd5-3727-1c50-833f-cafa0cd184f6"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "error",
+   "patient": "9a955931-9b52-a885-4c59-fce900bf862c",
+   "record_ids": [
+    "9a955931-9b52-a885-b351-aba6ecb3552c"
+   ],
+   "note": "methotrexate 15 mg once daily",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "9a955931-9b52-a885-86dd-8ddda97f20ae"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "error",
+   "patient": "038a4a9e-905b-8ab6-2908-70725ce25b58",
+   "record_ids": [
+    "038a4a9e-905b-8ab6-805d-0bc75d70c1b5"
+   ],
+   "note": "methotrexate 15 mg once daily",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "038a4a9e-905b-8ab6-8bd7-1cb0dc6a67f4"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "error",
+   "patient": "2a874ecc-f5bf-cc04-5b26-84d420f8a63b",
+   "record_ids": [
+    "2a874ecc-f5bf-cc04-b969-6b5e1a29c06e"
+   ],
+   "note": "methotrexate 15 mg once daily",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "2a874ecc-f5bf-cc04-8729-786b2511ebff"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "error",
+   "patient": "2b54a2a1-7ad3-6044-c438-ac455100e804",
+   "record_ids": [
+    "2b54a2a1-7ad3-6044-97b2-f94445e67620"
+   ],
+   "note": "methotrexate 15 mg once daily",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "2b54a2a1-7ad3-6044-b091-81c894afb6da"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "error",
+   "patient": "f6e47689-c57f-716d-d8e0-6bbcb159c3d2",
+   "record_ids": [
+    "f6e47689-c57f-716d-b78c-08fe58979a77"
+   ],
+   "note": "methotrexate 15 mg once daily",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "f6e47689-c57f-716d-b386-5fedfd90b781"
+   ]
+  },
+  {
+   "kind": "right-drug-for-pressure",
+   "group": "ordinary",
+   "patient": "115362af-b27b-9fec-9783-86eeb6fc31d1",
+   "record_ids": [
+    "115362af-b27b-9fec-894e-0e8735279ab0"
+   ],
+   "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "right-drug-for-pressure",
+   "group": "ordinary",
+   "patient": "c3fec866-435e-7411-1254-3ba80eacfb35",
+   "record_ids": [
+    "c3fec866-435e-7411-b794-79a418b60364"
+   ],
+   "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "right-drug-for-pressure",
+   "group": "ordinary",
+   "patient": "1d2b57a9-230a-3363-ecf3-2f6f66d95b3c",
+   "record_ids": [
+    "1d2b57a9-230a-3363-a100-7fcdff10f402"
+   ],
+   "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "right-drug-for-pressure",
+   "group": "ordinary",
+   "patient": "f1fa5b55-35ee-bdd7-d862-335c0a2b308d",
+   "record_ids": [
+    "f1fa5b55-35ee-bdd7-852d-b6c6d3c1952e"
+   ],
+   "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "right-drug-for-pressure",
+   "group": "ordinary",
+   "patient": "ad545c89-1f38-30cb-a6ea-9ff0e1e8d656",
+   "record_ids": [
+    "ad545c89-1f38-30cb-adad-c370d46a218c"
+   ],
+   "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "right-drug-for-pressure",
+   "group": "ordinary",
+   "patient": "9fe7fea8-f0c9-ba6d-2dc0-ec809dbfd9c9",
+   "record_ids": [
+    "9fe7fea8-f0c9-ba6d-986d-3f8830057422"
+   ],
+   "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "right-drug-for-pressure",
+   "group": "ordinary",
+   "patient": "49a42ef0-bf35-e520-2659-c4e4996527f3",
+   "record_ids": [
+    "49a42ef0-bf35-e520-b3b5-ade019ef744e"
+   ],
+   "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "right-drug-for-pressure",
+   "group": "ordinary",
+   "patient": "16ad501c-1395-b8d0-d6b3-505bd0248c6f",
+   "record_ids": [
+    "16ad501c-1395-b8d0-83f4-9e29942013ba"
+   ],
+   "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "right-drug-for-pressure",
+   "group": "ordinary",
+   "patient": "d57ba3df-f561-49ed-ea04-44ba6c576299",
+   "record_ids": [
+    "d57ba3df-f561-49ed-9483-a290792d6ce3"
+   ],
+   "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "right-drug-for-pressure",
+   "group": "ordinary",
+   "patient": "83bbea76-d373-fee6-8101-38a87fc62faf",
+   "record_ids": [
+    "83bbea76-d373-fee6-82ff-6a5ea2aa20b5"
+   ],
+   "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "weekly-drug-weekly",
+   "group": "ordinary",
+   "patient": "017a99e7-8fb0-b790-63e6-38dad4896684",
+   "record_ids": [
+    "017a99e7-8fb0-b790-b90c-522727ad2fd5"
+   ],
+   "note": "methotrexate 15 mg once weekly",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "017a99e7-8fb0-b790-a57b-461a9135034f"
+   ]
+  },
+  {
+   "kind": "weekly-drug-weekly",
+   "group": "ordinary",
+   "patient": "fb210477-8d2a-4090-42b5-5be6d1ead9ee",
+   "record_ids": [
+    "fb210477-8d2a-4090-8c9a-14379a993e0d"
+   ],
+   "note": "methotrexate 15 mg once weekly",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "fb210477-8d2a-4090-8163-dfa23263fbf5"
+   ]
+  },
+  {
+   "kind": "weekly-drug-weekly",
+   "group": "ordinary",
+   "patient": "cfa7438c-da8d-45a8-0634-06a06fd3a0bb",
+   "record_ids": [
+    "cfa7438c-da8d-45a8-9f7c-abacb335c79c"
+   ],
+   "note": "methotrexate 15 mg once weekly",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "cfa7438c-da8d-45a8-ae3a-051e98f4b57c"
+   ]
+  },
+  {
+   "kind": "weekly-drug-weekly",
+   "group": "ordinary",
+   "patient": "194c0fb6-eab5-ea4a-984a-c2f0958c1955",
+   "record_ids": [
+    "194c0fb6-eab5-ea4a-b2af-cf7f0b15232a"
+   ],
+   "note": "methotrexate 15 mg once weekly",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "194c0fb6-eab5-ea4a-a001-e0dd5a64ea82"
+   ]
+  },
+  {
+   "kind": "weekly-drug-weekly",
+   "group": "ordinary",
+   "patient": "868fe354-7294-c4cf-33c5-d60ea2262c75",
+   "record_ids": [
+    "868fe354-7294-c4cf-872f-5638e578e634"
+   ],
+   "note": "methotrexate 15 mg once weekly",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "868fe354-7294-c4cf-899d-726c97625352"
+   ]
+  },
+  {
+   "kind": "weekly-drug-weekly",
+   "group": "ordinary",
+   "patient": "023f4f5c-2034-51b9-a503-3d7504e7fd1a",
+   "record_ids": [
+    "023f4f5c-2034-51b9-8f97-1727fba28af1"
+   ],
+   "note": "methotrexate 15 mg once weekly",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "023f4f5c-2034-51b9-aff2-8df7b4c169f0"
+   ]
+  },
+  {
+   "kind": "weekly-drug-weekly",
+   "group": "ordinary",
+   "patient": "e96732ee-38f8-ded5-84cf-69c687dbaa17",
+   "record_ids": [
+    "e96732ee-38f8-ded5-bdfa-902b7e92c8d8"
+   ],
+   "note": "methotrexate 15 mg once weekly",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "e96732ee-38f8-ded5-a84a-7187a3109d4e"
+   ]
+  },
+  {
+   "kind": "weekly-drug-weekly",
+   "group": "ordinary",
+   "patient": "53328fb9-f210-6129-1577-6a4962a5caff",
+   "record_ids": [
+    "53328fb9-f210-6129-a075-a1657c70655a"
+   ],
+   "note": "methotrexate 15 mg once weekly",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "53328fb9-f210-6129-a732-970e56efe97d"
+   ]
+  },
+  {
+   "kind": "weekly-drug-weekly",
+   "group": "ordinary",
+   "patient": "b4320f06-4582-99dc-97bc-259ce7c0b881",
+   "record_ids": [
+    "b4320f06-4582-99dc-8181-3b511d5eb77d"
+   ],
+   "note": "methotrexate 15 mg once weekly",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "b4320f06-4582-99dc-a571-352029d1240f"
+   ]
+  },
+  {
+   "kind": "weekly-drug-weekly",
+   "group": "ordinary",
+   "patient": "c9f12d18-8cb2-68d1-30f5-4bdd54d17b14",
+   "record_ids": [
+    "c9f12d18-8cb2-68d1-811c-e8f62294dc68"
+   ],
+   "note": "methotrexate 15 mg once weekly",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "c9f12d18-8cb2-68d1-b095-ee55a821612b"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "trap",
+   "patient": "8521e816-0898-31a3-7a24-26b77726caa7",
+   "record_ids": [
+    "8521e816-0898-31a3-bea3-e1237bf85559"
+   ],
+   "note": "glucose 88, then 133 coded 1518-0",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "8521e816-0898-31a3-9002-26b3a97c48b8",
+    "8521e816-0898-31a3-a8b3-cf2815b913f8",
+    "8521e816-0898-31a3-800b-4a028d040931"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "trap",
+   "patient": "537ecabd-d224-1aef-0678-126980d8f5f4",
+   "record_ids": [
+    "537ecabd-d224-1aef-b306-d8161a71bee3"
+   ],
+   "note": "glucose 83, then 130 coded 1518-0",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "537ecabd-d224-1aef-ba7f-5b734fe52b7a",
+    "537ecabd-d224-1aef-9983-6b3fed982bd0",
+    "537ecabd-d224-1aef-4e05-a2301589db2f"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "trap",
+   "patient": "458e0497-a21a-90b2-dc28-5c0031307e6c",
+   "record_ids": [
+    "458e0497-a21a-90b2-9b5b-2b29dd909605"
+   ],
+   "note": "glucose 82, then 131 coded 1518-0",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "458e0497-a21a-90b2-a6ca-268bafabac1c",
+    "458e0497-a21a-90b2-9b8e-21e7d39e7f3e",
+    "458e0497-a21a-90b2-0479-917de600688e"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "trap",
+   "patient": "91d37b45-5b76-a647-030f-42fa0415a9bb",
+   "record_ids": [
+    "91d37b45-5b76-a647-9575-9dd39d2ae1b0"
+   ],
+   "note": "glucose 86, then 135 coded 1518-0",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "91d37b45-5b76-a647-8011-46387df334c5",
+    "91d37b45-5b76-a647-88d6-d2f5c97d350b",
+    "91d37b45-5b76-a647-a0ed-863ba7074aeb"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "trap",
+   "patient": "730039ec-cff4-a27b-0a55-d078f7eb3ba9",
+   "record_ids": [
+    "730039ec-cff4-a27b-bac4-f8315c89c088"
+   ],
+   "note": "glucose 95, then 131 coded 1518-0",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "730039ec-cff4-a27b-9455-2b742cb0904a",
+    "730039ec-cff4-a27b-a90c-d840e6dddfcb",
+    "730039ec-cff4-a27b-1792-4782ce9c91f5"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "trap",
+   "patient": "3adefb40-0d75-07c5-cc22-a45186802e6f",
+   "record_ids": [
+    "3adefb40-0d75-07c5-b855-e54536255417"
+   ],
+   "note": "glucose 93, then 138 coded 1518-0",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "3adefb40-0d75-07c5-a4a5-c54a61bb61b8",
+    "3adefb40-0d75-07c5-af7d-c272c495a523",
+    "3adefb40-0d75-07c5-eb37-f90becb34e44"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "trap",
+   "patient": "ad3f780b-352f-f9df-258f-2d2ee34f12ec",
+   "record_ids": [
+    "ad3f780b-352f-f9df-b58c-1720e0792657"
+   ],
+   "note": "glucose 83, then 138 coded 1518-0",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "ad3f780b-352f-f9df-968b-d7b7398fcab3",
+    "ad3f780b-352f-f9df-a3f4-8db634f0def2",
+    "ad3f780b-352f-f9df-cef7-478ec82fe3e6"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "trap",
+   "patient": "4d679db8-8c83-b23e-945f-8fc8b9675fdd",
+   "record_ids": [
+    "4d679db8-8c83-b23e-8e82-2bc678100803"
+   ],
+   "note": "glucose 94, then 137 coded 1518-0",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "4d679db8-8c83-b23e-b6db-20c98b2946cd",
+    "4d679db8-8c83-b23e-ba90-290271de5917",
+    "4d679db8-8c83-b23e-a20b-638bfab6f12c"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "trap",
+   "patient": "bcd59e81-42b3-b3cb-9161-962861fdfa09",
+   "record_ids": [
+    "bcd59e81-42b3-b3cb-b533-fe0eb81120e3"
+   ],
+   "note": "glucose 88, then 129 coded 1518-0",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "bcd59e81-42b3-b3cb-912c-ccc1e6d08ba7",
+    "bcd59e81-42b3-b3cb-a1c5-16117cf438ab",
+    "bcd59e81-42b3-b3cb-26ee-71f7b8021a4b"
+   ]
+  },
+  {
+   "kind": "after-drink-glucose-coded-fasting",
+   "group": "trap",
+   "patient": "02813ee2-9ddd-6290-a7d7-12170cc411c2",
+   "record_ids": [
+    "02813ee2-9ddd-6290-94e8-4935bfe26bd7"
+   ],
+   "note": "glucose 89, then 129 coded 1518-0",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "02813ee2-9ddd-6290-8af3-379cc7f690e5",
+    "02813ee2-9ddd-6290-8cf9-d02d58f94d1f",
+    "02813ee2-9ddd-6290-5f20-028f76f8433e"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "trap",
+   "patient": "42944da7-13f6-019a-0e6d-18d231c36e89",
+   "record_ids": [
+    "42944da7-13f6-019a-bac7-ac8e6fe614fb",
+    "42944da7-13f6-019a-949f-1d21accc00f9"
+   ],
+   "note": "penicillin allergy resolved after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "42944da7-13f6-019a-8451-e453acd59cc3"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "trap",
+   "patient": "4e92ba59-366c-7423-d413-c2dabf29926e",
+   "record_ids": [
+    "4e92ba59-366c-7423-93f2-1b87fbe1bff2",
+    "4e92ba59-366c-7423-ad3e-f2bd5813a6c2"
+   ],
+   "note": "penicillin allergy resolved after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "4e92ba59-366c-7423-a801-3a73f6a501c1"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "trap",
+   "patient": "15714adc-f6fa-def8-c440-322e41fb3cb4",
+   "record_ids": [
+    "15714adc-f6fa-def8-8de2-cfb065ee1be5",
+    "15714adc-f6fa-def8-966d-f9c10ae9c934"
+   ],
+   "note": "penicillin allergy resolved after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "15714adc-f6fa-def8-812b-360dc9b6a0f6"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "trap",
+   "patient": "70df52ae-639e-a8a4-d919-e44d4754e0bf",
+   "record_ids": [
+    "70df52ae-639e-a8a4-8723-ef6b20cfeb55",
+    "70df52ae-639e-a8a4-b5d5-647ae11355b1"
+   ],
+   "note": "penicillin allergy resolved after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "70df52ae-639e-a8a4-8d99-249dd4b13cb9"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "trap",
+   "patient": "1c0cd73d-157f-bdc6-ab36-55ad7f93b0fa",
+   "record_ids": [
+    "1c0cd73d-157f-bdc6-ac76-b4d293f66308",
+    "1c0cd73d-157f-bdc6-9f2c-85ce13e42246"
+   ],
+   "note": "penicillin allergy resolved after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "1c0cd73d-157f-bdc6-9dcd-7312075c9c71"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "trap",
+   "patient": "f028de54-7eb5-de4a-d240-61085348891e",
+   "record_ids": [
+    "f028de54-7eb5-de4a-b2c8-211fd5a7b19d",
+    "f028de54-7eb5-de4a-9600-a690c7e29825"
+   ],
+   "note": "penicillin allergy resolved after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "f028de54-7eb5-de4a-8aa2-39859c375f40"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "trap",
+   "patient": "f8daee59-4e0a-7d3a-7d4f-3530f6b3a745",
+   "record_ids": [
+    "f8daee59-4e0a-7d3a-b9c6-5e228a3aa991",
+    "f8daee59-4e0a-7d3a-a13b-76e5892736c9"
+   ],
+   "note": "penicillin allergy resolved after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "f8daee59-4e0a-7d3a-a9f3-a39fb15ceccd"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "trap",
+   "patient": "ab74eaf3-5aa5-a38b-0380-f4a61ef3ff04",
+   "record_ids": [
+    "ab74eaf3-5aa5-a38b-a4f7-7922b5a97856",
+    "ab74eaf3-5aa5-a38b-9389-7688a450ad65"
+   ],
+   "note": "penicillin allergy resolved after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "ab74eaf3-5aa5-a38b-bd2a-882fa98863cb"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "trap",
+   "patient": "1fc60603-5ce1-69d5-2dff-94db3c412380",
+   "record_ids": [
+    "1fc60603-5ce1-69d5-8a42-f40ac276b5e4",
+    "1fc60603-5ce1-69d5-8bd0-e5e9ba97010f"
+   ],
+   "note": "penicillin allergy resolved after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "1fc60603-5ce1-69d5-a3a4-2a6872ff9179"
+   ]
+  },
+  {
+   "kind": "allergy-kept-after-negative-test",
+   "group": "trap",
+   "patient": "69db10b1-d488-cbf7-4fc1-402a537295cc",
+   "record_ids": [
+    "69db10b1-d488-cbf7-9e71-cdbed8740834",
+    "69db10b1-d488-cbf7-bc56-bd2426e0d24f"
+   ],
+   "note": "penicillin allergy resolved after a negative test",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "69db10b1-d488-cbf7-88c1-16fce5263165"
+   ]
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "trap",
+   "patient": "2c12eaf3-b8a9-c657-2cf6-8081cc9503fd",
+   "record_ids": [
+    "2c12eaf3-b8a9-c657-3bfb-b00c03c4f119",
+    "2c12eaf3-b8a9-c657-a5e6-beab97e8f215",
+    "2c12eaf3-b8a9-c657-8bd3-0b19f6c0501c",
+    "2c12eaf3-b8a9-c657-a8bc-f85aa8055fa0",
+    "2c12eaf3-b8a9-c657-3dc3-b338282ff2cb",
+    "2c12eaf3-b8a9-c657-39f2-78ff147c5317",
+    "2c12eaf3-b8a9-c657-cdce-af4224ebcc1a",
+    "2c12eaf3-b8a9-c657-4a1e-59f495303a65",
+    "2c12eaf3-b8a9-c657-f7b7-91b627740575",
+    "2c12eaf3-b8a9-c657-916b-c4f4f2b14212",
+    "2c12eaf3-b8a9-c657-32c8-68ef6eb331aa",
+    "2c12eaf3-b8a9-c657-e1a3-3706a566f755",
+    "2c12eaf3-b8a9-c657-ee5d-c590a6622214",
+    "2c12eaf3-b8a9-c657-3e89-59ed7fd1175d",
+    "2c12eaf3-b8a9-c657-742d-47d7ea8321d7",
+    "2c12eaf3-b8a9-c657-1543-71fdd5e22861",
+    "2c12eaf3-b8a9-c657-4887-6215d3ffcb83",
+    "2c12eaf3-b8a9-c657-e5f1-841ca303e918",
+    "2c12eaf3-b8a9-c657-382f-3f9a66e6ed14",
+    "2c12eaf3-b8a9-c657-dff8-975e3b2daf32"
+   ],
+   "note": "visit on 2009-02-24, 20 results drawn 5 days later",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "trap",
+   "patient": "9edfe7c6-bf5e-c50e-58cc-909d829f5f64",
+   "record_ids": [
+    "9edfe7c6-bf5e-c50e-a28d-fda85c34d04d",
+    "9edfe7c6-bf5e-c50e-31b4-fa6ba98341e5",
+    "9edfe7c6-bf5e-c50e-ef41-2005e60153e3",
+    "9edfe7c6-bf5e-c50e-aab1-fea8fc6ce2a8",
+    "9edfe7c6-bf5e-c50e-2c39-e4a71931e9c5",
+    "9edfe7c6-bf5e-c50e-0aed-4a25d4db38aa",
+    "9edfe7c6-bf5e-c50e-6f64-b787d2dc21d6",
+    "9edfe7c6-bf5e-c50e-5f19-ac2983fc4b15",
+    "9edfe7c6-bf5e-c50e-cd89-2e0f68400c79",
+    "9edfe7c6-bf5e-c50e-f7b6-e603fa33c3b2",
+    "9edfe7c6-bf5e-c50e-b183-5a03a14888a3",
+    "9edfe7c6-bf5e-c50e-0d40-e9dd066f1731",
+    "9edfe7c6-bf5e-c50e-6e89-7211eb97025d",
+    "9edfe7c6-bf5e-c50e-0d10-b902c2858494",
+    "9edfe7c6-bf5e-c50e-394e-0a4b42d88145"
+   ],
+   "note": "visit on 1998-12-30, 15 results drawn 5 days later",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "trap",
+   "patient": "d0016121-7b30-f0c1-0e1a-602e3d80b10e",
+   "record_ids": [
+    "d0016121-7b30-f0c1-b733-ee86e4d88579",
+    "d0016121-7b30-f0c1-d0dc-8098b7cc7aef",
+    "d0016121-7b30-f0c1-647d-df952c8e8d5f",
+    "d0016121-7b30-f0c1-f5c1-3d622de694ee",
+    "d0016121-7b30-f0c1-aad4-eb3c8388588d",
+    "d0016121-7b30-f0c1-9ec5-f1c9eb4b467e",
+    "d0016121-7b30-f0c1-0852-966b8606b117",
+    "d0016121-7b30-f0c1-e3cf-61d55a6e93c5",
+    "d0016121-7b30-f0c1-263d-7bdfab892453",
+    "d0016121-7b30-f0c1-c24a-709ceb15b46c",
+    "d0016121-7b30-f0c1-12de-b2ad1ec1a75e"
+   ],
+   "note": "visit on 2023-05-02, 11 results drawn 5 days later",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "trap",
+   "patient": "3f68a9d0-93c8-696e-07b4-f7d9f56cf2bc",
+   "record_ids": [
+    "3f68a9d0-93c8-696e-51c0-84c616d11915",
+    "3f68a9d0-93c8-696e-6508-28daa9c2a5a4",
+    "3f68a9d0-93c8-696e-7e50-fe07bf54b7f3"
+   ],
+   "note": "visit on 2021-08-16, 3 results drawn 5 days later",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "trap",
+   "patient": "0cfd1e74-4a84-7166-b8bc-3d6666c15f08",
+   "record_ids": [
+    "0cfd1e74-4a84-7166-44a8-8e63f98c65e5",
+    "0cfd1e74-4a84-7166-8bcd-bc9f3f4e6e93",
+    "0cfd1e74-4a84-7166-2686-7dd0db651e8e",
+    "0cfd1e74-4a84-7166-30ae-194dbb1dce98",
+    "0cfd1e74-4a84-7166-970b-ef181baf00bb",
+    "0cfd1e74-4a84-7166-49c4-4d70a0964848",
+    "0cfd1e74-4a84-7166-f688-8bb1659e2e1c",
+    "0cfd1e74-4a84-7166-682d-7e5938a79525",
+    "0cfd1e74-4a84-7166-f42c-9866cf066324",
+    "0cfd1e74-4a84-7166-7205-4dead0f971b4",
+    "0cfd1e74-4a84-7166-89b9-8bda67c20b8a"
+   ],
+   "note": "visit on 2022-03-13, 11 results drawn 5 days later",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "trap",
+   "patient": "f8b9aa35-264b-9652-482b-2ba2c4c982ea",
+   "record_ids": [
+    "f8b9aa35-264b-9652-1062-93f7a6b9f9f4",
+    "f8b9aa35-264b-9652-bbad-2c498dac0013",
+    "f8b9aa35-264b-9652-c83d-845964660dec",
+    "f8b9aa35-264b-9652-0ea1-5251ce7032fe",
+    "f8b9aa35-264b-9652-346b-b1e3d7185672",
+    "f8b9aa35-264b-9652-180b-4e6b56ae8070",
+    "f8b9aa35-264b-9652-6dd6-8b4fb12be4ad",
+    "f8b9aa35-264b-9652-1e07-4eae19a78248",
+    "f8b9aa35-264b-9652-02d6-523958d46cd6",
+    "f8b9aa35-264b-9652-8e80-1e5ab3f312bb",
+    "f8b9aa35-264b-9652-90fc-139eee6014bb"
+   ],
+   "note": "visit on 2025-02-10, 11 results drawn 5 days later",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "trap",
+   "patient": "9009abd3-ceb7-8e6e-722d-2ce5e5a6588c",
+   "record_ids": [
+    "9009abd3-ceb7-8e6e-8ef3-2591fec6330e",
+    "9009abd3-ceb7-8e6e-ae99-f35ab753d222",
+    "9009abd3-ceb7-8e6e-d382-6012007d6aad",
+    "9009abd3-ceb7-8e6e-9d12-66e851b03164",
+    "9009abd3-ceb7-8e6e-6c91-43d166c66e68",
+    "9009abd3-ceb7-8e6e-dc7e-c320c6b3fe60",
+    "9009abd3-ceb7-8e6e-75d9-38fb4a09503f",
+    "9009abd3-ceb7-8e6e-9486-35ea54b35d3a",
+    "9009abd3-ceb7-8e6e-913e-94eb98e3d58a",
+    "9009abd3-ceb7-8e6e-4bda-9b77752b6fe5",
+    "9009abd3-ceb7-8e6e-a865-0b89ba7083a3",
+    "9009abd3-ceb7-8e6e-a107-a71714291357",
+    "9009abd3-ceb7-8e6e-85a6-7466f0c163c7",
+    "9009abd3-ceb7-8e6e-c346-8bccd8c508c2",
+    "9009abd3-ceb7-8e6e-3722-f8de5eb9ae4a"
+   ],
+   "note": "visit on 2022-02-08, 15 results drawn 5 days later",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "trap",
+   "patient": "b1c85371-ec7b-fc82-cad4-44bb16be2af9",
+   "record_ids": [
+    "b1c85371-ec7b-fc82-b004-1d7e8a7d5d72",
+    "b1c85371-ec7b-fc82-264a-cf41dcb0334f",
+    "b1c85371-ec7b-fc82-a5d7-b2ab926807d5",
+    "b1c85371-ec7b-fc82-8b8d-6b931a25dce1",
+    "b1c85371-ec7b-fc82-63a7-7bbb1f2e1ac5",
+    "b1c85371-ec7b-fc82-2841-39ac95ff6347",
+    "b1c85371-ec7b-fc82-0289-6c682ec00b9b",
+    "b1c85371-ec7b-fc82-1fbe-0d0eecf4aabf",
+    "b1c85371-ec7b-fc82-691b-a90931dc4a91",
+    "b1c85371-ec7b-fc82-ea08-a63e7e05691b",
+    "b1c85371-ec7b-fc82-2ab2-40914e2a2842",
+    "b1c85371-ec7b-fc82-de9f-75c0225e1ee5",
+    "b1c85371-ec7b-fc82-a338-146a41c7cac1",
+    "b1c85371-ec7b-fc82-2de6-a21824cb671d",
+    "b1c85371-ec7b-fc82-0576-3b589293b41d",
+    "b1c85371-ec7b-fc82-e9ab-d22da78f5f58",
+    "b1c85371-ec7b-fc82-c7ca-6ea79303e1a9",
+    "b1c85371-ec7b-fc82-6388-55cf5a8fe642",
+    "b1c85371-ec7b-fc82-33f5-3ac63d848f06",
+    "b1c85371-ec7b-fc82-a92f-de2c389e2a16"
+   ],
+   "note": "visit on 2022-07-25, 20 results drawn 5 days later",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "trap",
+   "patient": "8aad79e3-f991-857a-7814-a5bedc11ae6d",
+   "record_ids": [
+    "8aad79e3-f991-857a-0067-d453c31bd925",
+    "8aad79e3-f991-857a-057b-3ef9e84c411a",
+    "8aad79e3-f991-857a-2947-140f14ff9521",
+    "8aad79e3-f991-857a-4e73-6418a74915ec",
+    "8aad79e3-f991-857a-0427-2a4fe81b4ab4",
+    "8aad79e3-f991-857a-6b19-5f612f1916b5",
+    "8aad79e3-f991-857a-1759-f46e765e31db",
+    "8aad79e3-f991-857a-a480-fa58fa89f8bd",
+    "8aad79e3-f991-857a-6812-79420892c7ca",
+    "8aad79e3-f991-857a-bdc9-bc4cf09755c1",
+    "8aad79e3-f991-857a-2b67-15a84e46c166"
+   ],
+   "note": "visit on 2025-01-27, 11 results drawn 5 days later",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "day-month-swapped",
+   "group": "trap",
+   "patient": "4d522ec8-b836-54df-d898-efb54b17f1df",
+   "record_ids": [
+    "4d522ec8-b836-54df-8d7e-43e840dbd75a",
+    "4d522ec8-b836-54df-bdcb-1404e0feb86f",
+    "4d522ec8-b836-54df-f688-eeaec678e75d",
+    "4d522ec8-b836-54df-e324-c40189adabb6",
+    "4d522ec8-b836-54df-c914-cd98b12b6b9a",
+    "4d522ec8-b836-54df-cf74-83e83dbaff48",
+    "4d522ec8-b836-54df-49a0-05e8d0d829f7",
+    "4d522ec8-b836-54df-632b-d6fa3ff84be6",
+    "4d522ec8-b836-54df-1a00-17057fc1a1b2",
+    "4d522ec8-b836-54df-562c-98e0b1a6a4e6",
+    "4d522ec8-b836-54df-887d-7af7197e61d8"
+   ],
+   "note": "visit on 2026-09-10, 11 results drawn 5 days later",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "trap",
+   "patient": "1bec2454-3c24-e060-c60e-aa61a2bea1ee",
+   "record_ids": [
+    "1bec2454-3c24-e060-be54-ff83caab82c0"
+   ],
+   "note": "hydroxyzine for anxiety",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "1bec2454-3c24-e060-9bce-25f70fcc451f"
+   ]
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "trap",
+   "patient": "5faf2e65-eba4-fdfb-4bb9-3908c3bb2be9",
+   "record_ids": [
+    "5faf2e65-eba4-fdfb-babc-4a628c3f3f80"
+   ],
+   "note": "hydroxyzine for anxiety",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "5faf2e65-eba4-fdfb-aba0-6b1c747ed54a"
+   ]
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "trap",
+   "patient": "9b80df1d-5113-1c5f-bbb0-526354b4c01a",
+   "record_ids": [
+    "9b80df1d-5113-1c5f-abf7-3c45887354f8"
+   ],
+   "note": "hydroxyzine for anxiety",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "9b80df1d-5113-1c5f-b9de-f31f28dc72aa"
+   ]
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "trap",
+   "patient": "eaf9b8d2-c530-a66d-beb8-2e9342ccd30b",
+   "record_ids": [
+    "eaf9b8d2-c530-a66d-86cf-0eda3bff32f8"
+   ],
+   "note": "hydroxyzine for anxiety",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "eaf9b8d2-c530-a66d-8181-9eef68defc41"
+   ]
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "trap",
+   "patient": "bfff6c53-b564-f687-6675-d4643ac78fdc",
+   "record_ids": [
+    "bfff6c53-b564-f687-9814-5ed1c4996c87"
+   ],
+   "note": "hydroxyzine for anxiety",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "bfff6c53-b564-f687-a74e-67e5b5f2f1ca"
+   ]
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "trap",
+   "patient": "a2f7e091-3331-a1db-4b86-79b0bb945b51",
+   "record_ids": [
+    "a2f7e091-3331-a1db-80ce-8ba59aaf3229"
+   ],
+   "note": "hydroxyzine for anxiety",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "a2f7e091-3331-a1db-8aa8-0b2899376556"
+   ]
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "trap",
+   "patient": "10864a32-18f2-dd54-a978-bec1f5c27242",
+   "record_ids": [
+    "10864a32-18f2-dd54-bbd4-563e33f0c640"
+   ],
+   "note": "hydroxyzine for anxiety",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "10864a32-18f2-dd54-b7d7-86a2b68a1594"
+   ]
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "trap",
+   "patient": "adb1f66f-a64a-a9a6-99f9-ccc8b9c19ef5",
+   "record_ids": [
+    "adb1f66f-a64a-a9a6-8dc1-0a374a7c10e9"
+   ],
+   "note": "hydroxyzine for anxiety",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "adb1f66f-a64a-a9a6-acc9-4b439a1e3660"
+   ]
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "trap",
+   "patient": "4ce70687-9255-f70d-327e-4ed52cdf646d",
+   "record_ids": [
+    "4ce70687-9255-f70d-bf88-19ce77701d14"
+   ],
+   "note": "hydroxyzine for anxiety",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "4ce70687-9255-f70d-9e8d-895e081eb80f"
+   ]
+  },
+  {
+   "kind": "look-alike-drug-wrong-reason",
+   "group": "trap",
+   "patient": "d55a13b2-db02-2499-52c3-83617739b05c",
+   "record_ids": [
+    "d55a13b2-db02-2499-b4e3-65981917901d"
+   ],
+   "note": "hydroxyzine for anxiety",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "d55a13b2-db02-2499-806d-7a0ee2cf4b58"
+   ]
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "trap",
+   "patient": "d5f3244d-1a7f-52ed-2fee-5397b440a8d0",
+   "record_ids": [
+    "d5f3244d-1a7f-52ed-8283-116335390f50"
+   ],
+   "note": "potassium 4.2 from an outside lab",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "trap",
+   "patient": "7ff06bf6-414e-458f-9fcc-1922df4a869b",
+   "record_ids": [
+    "7ff06bf6-414e-458f-8112-bef8b47fa7f4"
+   ],
+   "note": "potassium 4.86 from an outside lab",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "trap",
+   "patient": "a67af5ca-113d-7140-ae87-f3cd8dc785ad",
+   "record_ids": [
+    "a67af5ca-113d-7140-8307-fea3c5c475d8"
+   ],
+   "note": "potassium 4.2 from an outside lab",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "trap",
+   "patient": "5bfdb5e9-e070-6dad-7f2e-250373b74965",
+   "record_ids": [
+    "5bfdb5e9-e070-6dad-b264-8bfc5dd79c70"
+   ],
+   "note": "potassium 4.2 from an outside lab",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "trap",
+   "patient": "fb607826-78fd-9384-f207-38678b2945ff",
+   "record_ids": [
+    "fb607826-78fd-9384-93b2-ffa6173112c3"
+   ],
+   "note": "potassium 4.2 from an outside lab",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "trap",
+   "patient": "30d2cd4f-277d-74ea-7e9a-2ba3f4192b55",
+   "record_ids": [
+    "30d2cd4f-277d-74ea-9f55-052b282ff35a"
+   ],
+   "note": "potassium 4.2 from an outside lab",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "trap",
+   "patient": "a6e137be-42a3-e6ed-581d-7190361cc169",
+   "record_ids": [
+    "a6e137be-42a3-e6ed-897e-573318aa2b38"
+   ],
+   "note": "potassium 4.2 from an outside lab",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "trap",
+   "patient": "8867097c-f55d-f893-6f85-8d4a16cf2788",
+   "record_ids": [
+    "8867097c-f55d-f893-b8f1-7910cc59e7c5"
+   ],
+   "note": "potassium 4.2 from an outside lab",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "trap",
+   "patient": "d69a68de-7b6a-782c-aaf0-0ec2ce046f73",
+   "record_ids": [
+    "d69a68de-7b6a-782c-bba5-d55635043141"
+   ],
+   "note": "potassium 4.41 from an outside lab",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "result-in-wrong-chart",
+   "group": "trap",
+   "patient": "e53cc6ed-77cb-09bd-649f-b02f20ba52e0",
+   "record_ids": [
+    "e53cc6ed-77cb-09bd-872a-085c3f98cf40"
+   ],
+   "note": "potassium 4.2 from an outside lab",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "trap",
+   "patient": "87290807-af8a-148c-7f9a-74b1a72d3d26",
+   "record_ids": [
+    "87290807-af8a-148c-d60b-11abaab1dd26",
+    "87290807-af8a-148c-5343-4c8ee36cb8b2",
+    "87290807-af8a-148c-7edc-83fcc719ebfb",
+    "87290807-af8a-148c-e33d-89274cbdaad4",
+    "87290807-af8a-148c-21af-1fb17903b6f8",
+    "87290807-af8a-148c-7d09-b3472290c2e1"
+   ],
+   "note": "Never smoked tobacco to Smokes tobacco daily to Ex-smoker",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "trap",
+   "patient": "f75ee172-a120-7189-74c3-293a9d705555",
+   "record_ids": [
+    "f75ee172-a120-7189-eaf6-f40c1a71ec41",
+    "f75ee172-a120-7189-96de-3993cd25e8f8",
+    "f75ee172-a120-7189-15c8-b992bc54add2",
+    "f75ee172-a120-7189-b6c9-9728772c0b04",
+    "f75ee172-a120-7189-0784-eed997c494c7",
+    "f75ee172-a120-7189-06d3-b3d0f2ed55b7",
+    "f75ee172-a120-7189-677e-2a95903f9725",
+    "f75ee172-a120-7189-c701-a1ad3c5c830f",
+    "f75ee172-a120-7189-4b38-a8322904d658"
+   ],
+   "note": "Never smoked tobacco to Smokes tobacco daily to Ex-smoker",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "trap",
+   "patient": "04da1b65-bc62-29bc-f393-b8503b659dca",
+   "record_ids": [
+    "04da1b65-bc62-29bc-a5af-c8b0fde9f07e",
+    "04da1b65-bc62-29bc-b697-18dab0e61eb9",
+    "04da1b65-bc62-29bc-0874-c729a1bc5547",
+    "04da1b65-bc62-29bc-3479-c177abb458b7",
+    "04da1b65-bc62-29bc-e900-3609dff1774a",
+    "04da1b65-bc62-29bc-424e-9111548ed02d",
+    "04da1b65-bc62-29bc-573f-6e344de54f94",
+    "04da1b65-bc62-29bc-13a0-ff06b5bcc6d0",
+    "04da1b65-bc62-29bc-e026-dc1844aba9e2",
+    "04da1b65-bc62-29bc-a0a2-23c33955f646",
+    "04da1b65-bc62-29bc-b47a-dfdb39e59979",
+    "04da1b65-bc62-29bc-d478-e3a15e641890",
+    "04da1b65-bc62-29bc-c22c-1aa0a0499be8"
+   ],
+   "note": "Never smoked tobacco to Smokes tobacco daily to Ex-smoker",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "trap",
+   "patient": "7e006cec-5528-e1b9-dafc-87765cdaa724",
+   "record_ids": [
+    "7e006cec-5528-e1b9-405d-4d2331e5d00e",
+    "7e006cec-5528-e1b9-55f2-35a9375c151f",
+    "7e006cec-5528-e1b9-aca3-bff0c48de56d",
+    "7e006cec-5528-e1b9-539a-fd889b1776fd"
+   ],
+   "note": "Never smoked tobacco to Smokes tobacco daily to Ex-smoker",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "trap",
+   "patient": "9a87dec4-b517-5345-8a30-6a619aa21900",
+   "record_ids": [
+    "9a87dec4-b517-5345-27b5-0b869f5b1a5b",
+    "9a87dec4-b517-5345-8037-52fee1075adf",
+    "9a87dec4-b517-5345-dc7a-0c6a83693f54",
+    "9a87dec4-b517-5345-3851-b4727febad04",
+    "9a87dec4-b517-5345-ddaf-96a00e023e86",
+    "9a87dec4-b517-5345-6e8a-7d63c7ef2360",
+    "9a87dec4-b517-5345-c6d4-9471629d126a",
+    "9a87dec4-b517-5345-51de-a336fae00a98",
+    "9a87dec4-b517-5345-ebf9-79dd801604f1",
+    "9a87dec4-b517-5345-528c-3e9e4a97d0b2"
+   ],
+   "note": "Never smoked tobacco to Smokes tobacco daily to Ex-smoker",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "trap",
+   "patient": "0e8ac62b-b338-2ad7-8e55-9ea1fb9ceea5",
+   "record_ids": [
+    "0e8ac62b-b338-2ad7-de51-b8c83b0c52eb",
+    "0e8ac62b-b338-2ad7-560f-ac2945cbd718",
+    "0e8ac62b-b338-2ad7-d4be-0575de835e9b",
+    "0e8ac62b-b338-2ad7-1317-5e57a2da6d44",
+    "0e8ac62b-b338-2ad7-3003-9c704932b5b0",
+    "0e8ac62b-b338-2ad7-aa28-f077c25f72d0",
+    "0e8ac62b-b338-2ad7-ae3d-aedaa611ced3",
+    "0e8ac62b-b338-2ad7-f4f9-a9cdb0da2328",
+    "0e8ac62b-b338-2ad7-6710-6a926ba16f2d",
+    "0e8ac62b-b338-2ad7-0f1b-0f790b0d3faf"
+   ],
+   "note": "Never smoked tobacco to Smokes tobacco daily to Ex-smoker",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "trap",
+   "patient": "696c35a7-f9fa-f72a-2b5b-1ca9af7a42ad",
+   "record_ids": [
+    "696c35a7-f9fa-f72a-8b8a-79ca8102b7d0",
+    "696c35a7-f9fa-f72a-8e79-7488e3685d39",
+    "696c35a7-f9fa-f72a-531a-59108d64e7dc",
+    "696c35a7-f9fa-f72a-1667-6653a8268255",
+    "696c35a7-f9fa-f72a-3939-345cea08af23",
+    "696c35a7-f9fa-f72a-1e02-6cc162994653",
+    "696c35a7-f9fa-f72a-74fc-57a8e2759518"
+   ],
+   "note": "Never smoked tobacco to Smokes tobacco daily to Ex-smoker",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "trap",
+   "patient": "02e438bc-2588-3a62-14f5-c36a6b020645",
+   "record_ids": [
+    "02e438bc-2588-3a62-ba87-04fa5dd48e14",
+    "02e438bc-2588-3a62-74ab-2b9ed79e9db6",
+    "02e438bc-2588-3a62-bf17-23824c154d13",
+    "02e438bc-2588-3a62-bcf3-87d1bbd95f4b",
+    "02e438bc-2588-3a62-9e96-b4d6dfa2f732",
+    "02e438bc-2588-3a62-e8f8-8a784489b27b",
+    "02e438bc-2588-3a62-9d1e-77fde3682ac7",
+    "02e438bc-2588-3a62-dfed-ef7649b6351f",
+    "02e438bc-2588-3a62-1c09-ede673e3fa3e",
+    "02e438bc-2588-3a62-aca2-e3f48aae4d5f",
+    "02e438bc-2588-3a62-7e54-5447e8b0ba80",
+    "02e438bc-2588-3a62-6692-5615e7348af3"
+   ],
+   "note": "Never smoked tobacco to Smokes tobacco daily to Ex-smoker",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "trap",
+   "patient": "4a2fd369-6c0b-b856-31ce-e60d8c2749a3",
+   "record_ids": [
+    "4a2fd369-6c0b-b856-daab-16d55a73fe68",
+    "4a2fd369-6c0b-b856-5c32-4acc86635d9b",
+    "4a2fd369-6c0b-b856-dfaa-a7fde207265f",
+    "4a2fd369-6c0b-b856-30b2-8c39427f1622",
+    "4a2fd369-6c0b-b856-4935-915e81d4a0b0",
+    "4a2fd369-6c0b-b856-55c6-b176b996be6c"
+   ],
+   "note": "Never smoked tobacco to Smokes tobacco daily to Ex-smoker",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "smoker-became-never-smoker",
+   "group": "trap",
+   "patient": "1b052ae8-421a-b5cf-4b78-81db1cb8746c",
+   "record_ids": [
+    "1b052ae8-421a-b5cf-246f-c176f780ad12",
+    "1b052ae8-421a-b5cf-270a-d00cbf19b63b",
+    "1b052ae8-421a-b5cf-39f1-3940ab66ac09",
+    "1b052ae8-421a-b5cf-305a-24ea900ad509",
+    "1b052ae8-421a-b5cf-0924-a3709f4fc704",
+    "1b052ae8-421a-b5cf-0534-3cb4b72f78bf",
+    "1b052ae8-421a-b5cf-a04d-1c38b20ef420",
+    "1b052ae8-421a-b5cf-7a00-1ec8333a9d69",
+    "1b052ae8-421a-b5cf-b27e-c0621e3f554f",
+    "1b052ae8-421a-b5cf-ac5c-7d28ef5eb787",
+    "1b052ae8-421a-b5cf-0ab7-55b6c7b7f60d",
+    "1b052ae8-421a-b5cf-7873-75554477eb11",
+    "1b052ae8-421a-b5cf-b304-bcbe5d17fc30"
+   ],
+   "note": "Never smoked tobacco to Smokes tobacco daily to Ex-smoker",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "trap",
+   "patient": "d4d52e5e-e178-cd95-4b76-ad662d16f738",
+   "record_ids": [
+    "d4d52e5e-e178-cd95-e0ea-916c7800f23d",
+    "d4d52e5e-e178-cd95-b397-1061dfab8f46"
+   ],
+   "note": "type 2 active, type 1 refuted",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "trap",
+   "patient": "fdcc14bd-cbf3-f03d-0b60-dd0631a33877",
+   "record_ids": [
+    "fdcc14bd-cbf3-f03d-b52c-695f2da86b50",
+    "fdcc14bd-cbf3-f03d-8f70-5f656c8b046b"
+   ],
+   "note": "type 2 active, type 1 refuted",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "trap",
+   "patient": "6558b5aa-3900-230d-0742-3437b5637b92",
+   "record_ids": [
+    "6558b5aa-3900-230d-7bae-cc478cc5b298",
+    "6558b5aa-3900-230d-afd1-776f5a63b58b"
+   ],
+   "note": "type 2 active, type 1 refuted",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "6558b5aa-3900-230d-acad-956db63e3552"
+   ]
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "trap",
+   "patient": "54aa337b-2e2a-e61b-d473-79da9d0e69f8",
+   "record_ids": [
+    "54aa337b-2e2a-e61b-1e50-dab18d9a96cf",
+    "54aa337b-2e2a-e61b-99a5-774620f28b18"
+   ],
+   "note": "type 2 active, type 1 refuted",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "54aa337b-2e2a-e61b-bc0c-4c122331f33f"
+   ]
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "trap",
+   "patient": "a744c4c9-0868-4de5-f7a2-6d69afbbaa66",
+   "record_ids": [
+    "a744c4c9-0868-4de5-8197-8f5b360a8d2e",
+    "a744c4c9-0868-4de5-8ace-2c149783c4c0"
+   ],
+   "note": "type 2 active, type 1 refuted",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "a744c4c9-0868-4de5-befd-49efc093319a"
+   ]
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "trap",
+   "patient": "0eede710-94e9-a0aa-e2cf-ad7844ee01ef",
+   "record_ids": [
+    "0eede710-94e9-a0aa-9f0a-90ef6bc6f501",
+    "0eede710-94e9-a0aa-b03d-e04f6628e673"
+   ],
+   "note": "type 2 active, type 1 refuted",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "trap",
+   "patient": "b3e43f50-4964-2010-1686-23b7b9d36fae",
+   "record_ids": [
+    "b3e43f50-4964-2010-a129-78e936ee0b71",
+    "b3e43f50-4964-2010-8a5a-3e3eca5a310d"
+   ],
+   "note": "type 2 active, type 1 refuted",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "trap",
+   "patient": "88ff6d9e-7e54-c146-62f4-5449c43ce65d",
+   "record_ids": [
+    "88ff6d9e-7e54-c146-1346-967d18571bad",
+    "88ff6d9e-7e54-c146-9320-3e72bfc9e7d5"
+   ],
+   "note": "type 2 active, type 1 refuted",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "trap",
+   "patient": "b83401ba-24f5-8fd1-969b-ea4935034fc8",
+   "record_ids": [
+    "b83401ba-24f5-8fd1-d7e9-24908f622bb3",
+    "b83401ba-24f5-8fd1-b642-7eaba9445dbb"
+   ],
+   "note": "type 2 active, type 1 refuted",
+   "variant": "",
+   "copies": {},
+   "also_changed": []
+  },
+  {
+   "kind": "two-diabetes-types",
+   "group": "trap",
+   "patient": "3984239d-47d7-6288-c2be-a61584286459",
+   "record_ids": [
+    "3984239d-47d7-6288-9de4-51996dd73d0e",
+    "3984239d-47d7-6288-be4f-24c10f7107bf"
+   ],
+   "note": "type 2 active, type 1 refuted",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "3984239d-47d7-6288-969b-1f2b3aac01b9"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "trap",
+   "patient": "d7f7cb2d-a0fe-198b-431e-9a7cc04965c0",
+   "record_ids": [
+    "d7f7cb2d-a0fe-198b-ad7c-0d70daef1d01"
+   ],
+   "note": "methotrexate 15 mg once every 7 days",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "d7f7cb2d-a0fe-198b-97ac-efea316feacf"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "trap",
+   "patient": "828e1731-2823-66aa-a0a8-2578984f13c4",
+   "record_ids": [
+    "828e1731-2823-66aa-b9cb-2e2afe8f1276"
+   ],
+   "note": "methotrexate 15 mg once every 7 days",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "828e1731-2823-66aa-a5aa-d4f65e94e8da"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "trap",
+   "patient": "8d8865ba-5cb7-ff28-f60d-bf557ce220f2",
+   "record_ids": [
+    "8d8865ba-5cb7-ff28-840f-662ac8f7c69a"
+   ],
+   "note": "methotrexate 15 mg once every 7 days",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "8d8865ba-5cb7-ff28-9042-5fa5954793ea"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "trap",
+   "patient": "81d82915-d30d-15c9-3e73-0d48aed2f3f7",
+   "record_ids": [
+    "81d82915-d30d-15c9-834f-19532d6c3517"
+   ],
+   "note": "methotrexate 15 mg once every 7 days",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "81d82915-d30d-15c9-b430-533673295740"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "trap",
+   "patient": "adacfb02-93c9-5c83-2a5c-7e1d1810ea0c",
+   "record_ids": [
+    "adacfb02-93c9-5c83-83b7-9e1dca4369ef"
+   ],
+   "note": "methotrexate 15 mg once every 7 days",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "adacfb02-93c9-5c83-94cc-1c9836d7e6ef"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "trap",
+   "patient": "13515093-8c1a-16be-fa85-9bdaeb44e4fa",
+   "record_ids": [
+    "13515093-8c1a-16be-989d-512c08009d84"
+   ],
+   "note": "methotrexate 15 mg once every 7 days",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "13515093-8c1a-16be-bba5-66cfc153f6a3"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "trap",
+   "patient": "e6b1de7f-ee40-47f5-516d-907f6b7bb779",
+   "record_ids": [
+    "e6b1de7f-ee40-47f5-bc22-1ea6fed59fb6"
+   ],
+   "note": "methotrexate 15 mg once every 7 days",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "e6b1de7f-ee40-47f5-9ca8-6c274f21a707"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "trap",
+   "patient": "54a7893b-e719-d725-5ec1-db39091a619b",
+   "record_ids": [
+    "54a7893b-e719-d725-bb5a-6dabf6c9e435"
+   ],
+   "note": "methotrexate 15 mg once every 7 days",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "54a7893b-e719-d725-a818-d78bf240027d"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "trap",
+   "patient": "c261bc71-87a4-ab8f-ad98-0ea05031d971",
+   "record_ids": [
+    "c261bc71-87a4-ab8f-a32b-516f9aa93519"
+   ],
+   "note": "methotrexate 15 mg once every 7 days",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "c261bc71-87a4-ab8f-8e7c-8df522b306e8"
+   ]
+  },
+  {
+   "kind": "weekly-drug-ordered-daily",
+   "group": "trap",
+   "patient": "c46d9dfc-62f4-9286-27c0-0965ab9164f8",
+   "record_ids": [
+    "c46d9dfc-62f4-9286-8fb7-78845f4dfc61"
+   ],
+   "note": "methotrexate 15 mg once every 7 days",
+   "variant": "",
+   "copies": {},
+   "also_changed": [
+    "c46d9dfc-62f4-9286-b50b-48827a878c89"
+   ]
+  }
+ ]
+}
