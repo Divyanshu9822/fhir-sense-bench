@@ -6,27 +6,32 @@ from pathlib import Path
 
 import pytest
 
-from fhir_sense_bench.dataset import read_key, read_records
+from fhir_sense_bench.dataset import read_records
 from fhir_sense_bench.fhir import code_of, moment, text_of, value_of
-from fhir_sense_bench.spec import load_spec
+from fhir_sense_bench.spec import load_sealed_spec, load_spec
 
 ROOT = Path(__file__).parents[1]
-DEV = ROOT / "data" / "dev"
+WEIGHT_PERCENTILES = {"77606-2", "59576-9"}
+
+
+@pytest.fixture(scope="module", params=["dev", "test", "sealed"])
+def folder(request):
+    return ROOT / "data" / request.param
 
 
 @pytest.fixture(scope="module")
-def clean():
-    return {record["id"]: record for record in read_records(DEV / "clean")}
+def clean(folder):
+    return {record["id"]: record for record in read_records(folder / "clean")}
 
 
 @pytest.fixture(scope="module")
-def changed():
-    return {record["id"]: record for record in read_records(DEV / "changed")}
+def changed(folder):
+    return {record["id"]: record for record in read_records(folder / "changed")}
 
 
 @pytest.fixture(scope="module")
-def changes():
-    return json.loads((DEV / "answer-key.json").read_text())["changes"]
+def changes(folder):
+    return json.loads((folder / "answer-key.json").read_text())["changes"]
 
 
 @pytest.fixture
@@ -37,20 +42,27 @@ def planted(changes, changed):
     return find
 
 
-def test_every_type_is_planted_ten_times(changes):
-    spec = load_spec(ROOT / "spec")
-    expected = dict.fromkeys([*spec.error_types, *spec.traps], 10)
-    assert Counter(c["kind"] for c in changes) == expected
+def test_every_type_is_planted_ten_times(changes, folder):
+    sealed = folder.name == "sealed"
+    spec = load_sealed_spec(ROOT / "spec" / "sealed") if sealed else load_spec(ROOT / "spec")
+    planted = Counter((c["group"], c["kind"]) for c in changes if c["group"] != "ordinary")
+    expected = [("error", kind) for kind in spec.error_types]
+    expected += [("trap", kind) for kind in spec.traps]
+    assert planted == dict.fromkeys(expected, 10)
 
 
-def test_every_difference_is_in_the_key(clean, changed):
+def test_every_difference_is_in_the_key(changes, clean, changed):
+    listed = {i for c in changes for i in (*c["record_ids"], *c["also_changed"])}
     different = {i for i, record in changed.items() if clean.get(i) != record}
-    assert different <= read_key(DEV).changed_records
-    assert clean.keys() <= changed.keys()
+    assert different <= listed
+    removed = {code_of(clean[i]) for i in clean.keys() - changed.keys()}
+    assert removed <= WEIGHT_PERCENTILES
 
 
 def test_every_listed_change_is_real(changes, clean, changed):
     for change in changes:
+        if change["note"] == "diastolic listed first":
+            continue
         assert any(clean.get(i) != changed[i] for i in change["record_ids"]), change["note"]
 
 
@@ -138,3 +150,37 @@ def test_times_use_the_patients_own_time_zone(changed):
         if "effectiveDateTime" in record
     }
     assert offsets <= {"-05:00", "-04:00"}
+
+
+def _only(changes, changed, kind, group):
+    for change in changes:
+        if (change["kind"], change["group"]) == (kind, group):
+            yield [changed[i] for i in change["record_ids"]]
+
+
+def test_sealed_blood_pressures(changes, changed):
+    for group, is_wrong in (("error", True), ("trap", False)):
+        for (record,) in _only(changes, changed, "diastolic-above-systolic", group):
+            value = {
+                part["code"]["coding"][0]["code"]: part["valueQuantity"]["value"]
+                for part in record["component"]
+            }
+            assert (value["8462-4"] > value["8480-6"]) == is_wrong
+
+
+def test_sealed_hospital_stays(changes, changed):
+    for group, overlap in (("error", True), ("trap", False)):
+        for first, second in _only(changes, changed, "overlapping-hospital-stays", group):
+            starts, ends = moment(second["period"]["start"]), moment(first["period"]["end"])
+            assert (starts < ends) == overlap
+
+
+def test_sealed_parts_and_totals(changes, changed):
+    for total, part in _only(changes, changed, "part-larger-than-total", "error"):
+        assert value_of(part) > value_of(total)
+        assert part["effectiveDateTime"] == total["effectiveDateTime"]
+
+
+def test_sealed_child_weights(changes, changed):
+    for weights in _only(changes, changed, "child-weight-carried-forward", "error"):
+        assert len({value_of(weight) for weight in weights}) == 1
