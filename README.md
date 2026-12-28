@@ -27,8 +27,8 @@ flowchart LR
 ```
 
 - **[25 error types](docs/error-types.md)** in five families, each with a published source.
-- **[24 traps](docs/traps.md)**: records that look wrong but are fine.
-- **[Data](docs/data.md)**: 198 fictional patients, 48,495 records, 490 planted changes.
+- **[25 traps](docs/traps.md)**: records that look wrong but are fine.
+- **[Data](docs/data.md)**: 198 fictional patients, 48,505 records, 500 planted changes.
 - **[Method](docs/method.md)**: scoring, fairness rules and limits.
 
 ## Status

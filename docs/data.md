@@ -16,9 +16,9 @@ Records are stored as NDJSON, one file per resource type, the same layout a FHIR
 | | Dev |
 |---|---|
 | Patients | 198 |
-| Records | 48,495 |
+| Records | 48,505 |
 | Errors | 250, ten of each type |
-| Traps | 240, ten of each type |
+| Traps | 250, ten of each type |
 
 ## How a change is planted
 

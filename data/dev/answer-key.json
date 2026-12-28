@@ -1,5 +1,5 @@
 {
- "total_records": 48495,
+ "total_records": 48505,
  "changes": [
   {
    "kind": "active-but-resolved",
@@ -1964,7 +1964,7 @@
     "9cca2f05-673f-5c44-15d4-fed8debc1234",
     "9cca2f05-673f-5c44-a8bf-629eae813838"
    ],
-   "note": "Gingivitis (disorder): listed again on 2024-05-24",
+   "note": "Gingivitis (disorder): on the problem list twice, again on 2024-05-24",
    "variant": "",
    "copies": {
     "9cca2f05-673f-5c44-a8bf-629eae813838": "9cca2f05-673f-5c44-15d4-fed8debc1234"
@@ -1979,7 +1979,7 @@
     "e63533b9-97c6-45dc-c986-b2fea318cabc",
     "e63533b9-97c6-45dc-bdf0-c12a35e50bb6"
    ],
-   "note": "Ischemic heart disease (disorder): listed again on 2021-01-23",
+   "note": "Ischemic heart disease (disorder): on the problem list twice, again on 2021-01-23",
    "variant": "",
    "copies": {
     "e63533b9-97c6-45dc-bdf0-c12a35e50bb6": "e63533b9-97c6-45dc-c986-b2fea318cabc"
@@ -1994,7 +1994,7 @@
     "d56d5e11-15b2-11e7-06c5-1512b46286ec",
     "d56d5e11-15b2-11e7-9a1f-2c5865adc218"
    ],
-   "note": "Chronic sinusitis (disorder): listed again on 2026-10-25",
+   "note": "Chronic sinusitis (disorder): on the problem list twice, again on 2026-10-25",
    "variant": "",
    "copies": {
     "d56d5e11-15b2-11e7-9a1f-2c5865adc218": "d56d5e11-15b2-11e7-06c5-1512b46286ec"
@@ -2009,7 +2009,7 @@
     "033b23bb-8f45-9173-cc64-f6f2122bfa3d",
     "033b23bb-8f45-9173-bf33-8263029826d0"
    ],
-   "note": "Essential hypertension (disorder): listed again on 2024-03-11",
+   "note": "Essential hypertension (disorder): on the problem list twice, again on 2024-03-11",
    "variant": "",
    "copies": {
     "033b23bb-8f45-9173-bf33-8263029826d0": "033b23bb-8f45-9173-cc64-f6f2122bfa3d"
@@ -2024,7 +2024,7 @@
     "fafc93cc-0748-0b2b-c2ba-ab342e0d5ffa",
     "fafc93cc-0748-0b2b-bb5f-96a46f5afd50"
    ],
-   "note": "Chronic sinusitis (disorder): listed again on 2018-11-06",
+   "note": "Chronic sinusitis (disorder): on the problem list twice, again on 2018-11-06",
    "variant": "",
    "copies": {
     "fafc93cc-0748-0b2b-bb5f-96a46f5afd50": "fafc93cc-0748-0b2b-c2ba-ab342e0d5ffa"
@@ -2039,7 +2039,7 @@
     "cc1d27a8-15ca-8431-db81-e2b8c2ce76f7",
     "cc1d27a8-15ca-8431-8df6-24f4acefed34"
    ],
-   "note": "Seizure disorder (disorder): listed again on 2022-10-07",
+   "note": "Seizure disorder (disorder): on the problem list twice, again on 2022-10-07",
    "variant": "",
    "copies": {
     "cc1d27a8-15ca-8431-8df6-24f4acefed34": "cc1d27a8-15ca-8431-db81-e2b8c2ce76f7"
@@ -2054,7 +2054,7 @@
     "35438c6b-da01-8f3c-bbd4-d8805948baca",
     "35438c6b-da01-8f3c-8c1c-8bfd727c7eb8"
    ],
-   "note": "Anemia (disorder): listed again on 2026-04-28",
+   "note": "Anemia (disorder): on the problem list twice, again on 2026-04-28",
    "variant": "",
    "copies": {
     "35438c6b-da01-8f3c-8c1c-8bfd727c7eb8": "35438c6b-da01-8f3c-bbd4-d8805948baca"
@@ -2069,7 +2069,7 @@
     "70be3494-1ae5-288c-dde4-64fee260aefc",
     "70be3494-1ae5-288c-8557-5c4a7d2cf14b"
    ],
-   "note": "Acute non-ST segment elevation myocardial infarction (disorder): listed again on 2026-06-23",
+   "note": "Acute non-ST segment elevation myocardial infarction (disorder): on the problem list twice, again on 2026-06-23",
    "variant": "",
    "copies": {
     "70be3494-1ae5-288c-8557-5c4a7d2cf14b": "70be3494-1ae5-288c-dde4-64fee260aefc"
@@ -2084,7 +2084,7 @@
     "68aa6717-6ab2-1646-1ceb-88f0d1ee67e3",
     "68aa6717-6ab2-1646-8035-fcb5c7472797"
    ],
-   "note": "Chronic sinusitis (disorder): listed again on 2018-11-18",
+   "note": "Chronic sinusitis (disorder): on the problem list twice, again on 2018-11-18",
    "variant": "",
    "copies": {
     "68aa6717-6ab2-1646-8035-fcb5c7472797": "68aa6717-6ab2-1646-1ceb-88f0d1ee67e3"
@@ -2099,7 +2099,7 @@
     "afc337a3-73c7-2d76-5206-135ad0224bfb",
     "afc337a3-73c7-2d76-a765-ce0b051d6b8a"
    ],
-   "note": "Ischemic heart disease (disorder): listed again on 2026-03-06",
+   "note": "Ischemic heart disease (disorder): on the problem list twice, again on 2026-03-06",
    "variant": "",
    "copies": {
     "afc337a3-73c7-2d76-a765-ce0b051d6b8a": "afc337a3-73c7-2d76-5206-135ad0224bfb"
@@ -4748,6 +4748,156 @@
    "also_changed": []
   },
   {
+   "kind": "diagnosis-at-each-visit",
+   "group": "trap",
+   "patient": "1667db8c-565b-b395-bc92-588f3740b913",
+   "record_ids": [
+    "1667db8c-565b-b395-c19e-2061b3b3e19e",
+    "1667db8c-565b-b395-9c17-7f58881053a8"
+   ],
+   "note": "Sleep disorder (disorder): diagnosed at two visits, again on 2017-03-01",
+   "variant": "",
+   "copies": {
+    "1667db8c-565b-b395-9c17-7f58881053a8": "1667db8c-565b-b395-c19e-2061b3b3e19e"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "diagnosis-at-each-visit",
+   "group": "trap",
+   "patient": "35a5f9b6-98e8-5f60-7f4b-37faab7319fc",
+   "record_ids": [
+    "35a5f9b6-98e8-5f60-904f-e1511275e51c",
+    "35a5f9b6-98e8-5f60-bb40-931fc8064c4f"
+   ],
+   "note": "Chronic sinusitis (disorder): diagnosed at two visits, again on 2021-06-11",
+   "variant": "",
+   "copies": {
+    "35a5f9b6-98e8-5f60-bb40-931fc8064c4f": "35a5f9b6-98e8-5f60-904f-e1511275e51c"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "diagnosis-at-each-visit",
+   "group": "trap",
+   "patient": "ad0878f1-e294-679f-6325-a165d4f26378",
+   "record_ids": [
+    "ad0878f1-e294-679f-e9ca-6363cf96bb1b",
+    "ad0878f1-e294-679f-bb34-241af2282781"
+   ],
+   "note": "Seasonal allergic rhinitis (disorder): diagnosed at two visits, again on 2026-06-27",
+   "variant": "",
+   "copies": {
+    "ad0878f1-e294-679f-bb34-241af2282781": "ad0878f1-e294-679f-e9ca-6363cf96bb1b"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "diagnosis-at-each-visit",
+   "group": "trap",
+   "patient": "6d051dff-95b9-1073-f4f7-0c681fda33df",
+   "record_ids": [
+    "6d051dff-95b9-1073-a2ca-55fa38422385",
+    "6d051dff-95b9-1073-a645-4945b96e5f29"
+   ],
+   "note": "Chronic sinusitis (disorder): diagnosed at two visits, again on 2019-08-25",
+   "variant": "",
+   "copies": {
+    "6d051dff-95b9-1073-a645-4945b96e5f29": "6d051dff-95b9-1073-a2ca-55fa38422385"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "diagnosis-at-each-visit",
+   "group": "trap",
+   "patient": "5f9e83d2-05bb-2f4b-dd85-2bfaebb4296f",
+   "record_ids": [
+    "5f9e83d2-05bb-2f4b-92f8-2a3125c5f8bb",
+    "5f9e83d2-05bb-2f4b-8731-d8f302db0fbc"
+   ],
+   "note": "Ischemic heart disease (disorder): diagnosed at two visits, again on 2004-04-09",
+   "variant": "",
+   "copies": {
+    "5f9e83d2-05bb-2f4b-8731-d8f302db0fbc": "5f9e83d2-05bb-2f4b-92f8-2a3125c5f8bb"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "diagnosis-at-each-visit",
+   "group": "trap",
+   "patient": "8e8bf50f-1432-8aec-f6b1-5c7040b50ad6",
+   "record_ids": [
+    "8e8bf50f-1432-8aec-f06c-eb795a81eeb6",
+    "8e8bf50f-1432-8aec-8923-3cdfe2d6859a"
+   ],
+   "note": "Seizure disorder (disorder): diagnosed at two visits, again on 1977-03-13",
+   "variant": "",
+   "copies": {
+    "8e8bf50f-1432-8aec-8923-3cdfe2d6859a": "8e8bf50f-1432-8aec-f06c-eb795a81eeb6"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "diagnosis-at-each-visit",
+   "group": "trap",
+   "patient": "a1a3ac44-f535-653d-fdd2-f139c1f7e2b5",
+   "record_ids": [
+    "a1a3ac44-f535-653d-1d16-bfc71f1fc133",
+    "a1a3ac44-f535-653d-a507-f5d1bd9f1e3d"
+   ],
+   "note": "Osteoporosis (disorder): diagnosed at two visits, again on 2026-07-26",
+   "variant": "",
+   "copies": {
+    "a1a3ac44-f535-653d-a507-f5d1bd9f1e3d": "a1a3ac44-f535-653d-1d16-bfc71f1fc133"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "diagnosis-at-each-visit",
+   "group": "trap",
+   "patient": "da31e54b-67e8-e4c6-41cc-553f5bde333a",
+   "record_ids": [
+    "da31e54b-67e8-e4c6-4d0a-c99ddcd7f0ca",
+    "da31e54b-67e8-e4c6-887d-8f82920ff7cd"
+   ],
+   "note": "Gingivitis (disorder): diagnosed at two visits, again on 2022-10-05",
+   "variant": "",
+   "copies": {
+    "da31e54b-67e8-e4c6-887d-8f82920ff7cd": "da31e54b-67e8-e4c6-4d0a-c99ddcd7f0ca"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "diagnosis-at-each-visit",
+   "group": "trap",
+   "patient": "b95de55a-2b09-dbcd-559d-32b8d11857d5",
+   "record_ids": [
+    "b95de55a-2b09-dbcd-6571-a27418094353",
+    "b95de55a-2b09-dbcd-9f76-a144956cfdb8"
+   ],
+   "note": "Major depressive disorder (disorder): diagnosed at two visits, again on 1992-03-02",
+   "variant": "",
+   "copies": {
+    "b95de55a-2b09-dbcd-9f76-a144956cfdb8": "b95de55a-2b09-dbcd-6571-a27418094353"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "diagnosis-at-each-visit",
+   "group": "trap",
+   "patient": "055d1f9b-b477-da2f-9b29-e8880a1bb0fe",
+   "record_ids": [
+    "055d1f9b-b477-da2f-2fb5-0f2bcfac2f8b",
+    "055d1f9b-b477-da2f-a25e-c64545aaca65"
+   ],
+   "note": "Seizure disorder (disorder): diagnosed at two visits, again on 2024-06-23",
+   "variant": "",
+   "copies": {
+    "055d1f9b-b477-da2f-a25e-c64545aaca65": "055d1f9b-b477-da2f-2fb5-0f2bcfac2f8b"
+   },
+   "also_changed": []
+  },
+  {
    "kind": "dose-in-milligrams",
    "group": "trap",
    "patient": "a89b692f-03a9-f259-5f21-ebe1b103cfe5",
@@ -6592,30 +6742,45 @@
   {
    "kind": "recurring-illness",
    "group": "trap",
-   "patient": "6b2e901b-95fa-9a0d-3cb7-ec9a8a3e633e",
+   "patient": "68aa6717-6ab2-1646-8bf0-522088732499",
    "record_ids": [
-    "6b2e901b-95fa-9a0d-cf2d-775c7656d8f0",
-    "6b2e901b-95fa-9a0d-8488-a97d768001fa"
+    "68aa6717-6ab2-1646-b8a2-9f50d529ba41",
+    "68aa6717-6ab2-1646-95a1-20734a2284b6"
    ],
-   "note": "Otitis media (disorder): earlier episode added in 2023",
+   "note": "Sprain (morphologic abnormality): earlier episode added in 2022",
    "variant": "",
    "copies": {
-    "6b2e901b-95fa-9a0d-8488-a97d768001fa": "6b2e901b-95fa-9a0d-cf2d-775c7656d8f0"
+    "68aa6717-6ab2-1646-95a1-20734a2284b6": "68aa6717-6ab2-1646-b8a2-9f50d529ba41"
    },
    "also_changed": []
   },
   {
    "kind": "recurring-illness",
    "group": "trap",
-   "patient": "68aa6717-6ab2-1646-8bf0-522088732499",
+   "patient": "bde47cbd-c00f-dc4b-4f69-aaace8bb1aef",
    "record_ids": [
-    "68aa6717-6ab2-1646-f6c2-d7f06918eb84",
-    "68aa6717-6ab2-1646-ba10-ecd2a61937fe"
+    "bde47cbd-c00f-dc4b-8558-b60545603478",
+    "bde47cbd-c00f-dc4b-86f6-d0be19f21844"
    ],
-   "note": "Acute bronchitis (disorder): earlier episode added in 2018",
+   "note": "Viral sinusitis (disorder): earlier episode added in 2017",
    "variant": "",
    "copies": {
-    "68aa6717-6ab2-1646-ba10-ecd2a61937fe": "68aa6717-6ab2-1646-f6c2-d7f06918eb84"
+    "bde47cbd-c00f-dc4b-86f6-d0be19f21844": "bde47cbd-c00f-dc4b-8558-b60545603478"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "recurring-illness",
+   "group": "trap",
+   "patient": "89a80980-38ce-6aae-2332-d8712a9a1b86",
+   "record_ids": [
+    "89a80980-38ce-6aae-259a-61b116bec814",
+    "89a80980-38ce-6aae-8a96-e6427542f0c0"
+   ],
+   "note": "Viral sinusitis (disorder): earlier episode added in 1986",
+   "variant": "",
+   "copies": {
+    "89a80980-38ce-6aae-8a96-e6427542f0c0": "89a80980-38ce-6aae-259a-61b116bec814"
    },
    "also_changed": []
   },
@@ -6624,43 +6789,73 @@
    "group": "trap",
    "patient": "47e8119f-d936-88f4-c810-aefb2fe22e06",
    "record_ids": [
-    "47e8119f-d936-88f4-12ac-0651d5e6b658",
-    "47e8119f-d936-88f4-9c5f-9915f18d8f81"
+    "47e8119f-d936-88f4-94a1-9626f412964f",
+    "47e8119f-d936-88f4-9fa0-2136fa5ad151"
    ],
-   "note": "Sprain (morphologic abnormality): earlier episode added in 2018",
+   "note": "Sprain of ankle (disorder): earlier episode added in 2019",
    "variant": "",
    "copies": {
-    "47e8119f-d936-88f4-9c5f-9915f18d8f81": "47e8119f-d936-88f4-12ac-0651d5e6b658"
+    "47e8119f-d936-88f4-9fa0-2136fa5ad151": "47e8119f-d936-88f4-94a1-9626f412964f"
    },
    "also_changed": []
   },
   {
    "kind": "recurring-illness",
    "group": "trap",
-   "patient": "6fcd8f32-f3be-2596-05b9-fe6908203cde",
+   "patient": "cab8d6d3-3e04-1e78-a0b7-b443edb4bca3",
    "record_ids": [
-    "6fcd8f32-f3be-2596-50bb-025d2f33083b",
-    "6fcd8f32-f3be-2596-8731-d8f302db0fbc"
+    "cab8d6d3-3e04-1e78-de4c-c26c0bd7f6b3",
+    "cab8d6d3-3e04-1e78-85a7-37a9e66723f9"
    ],
-   "note": "Viral sinusitis (disorder): earlier episode added in 2015",
+   "note": "Otitis media (disorder): earlier episode added in 2017",
    "variant": "",
    "copies": {
-    "6fcd8f32-f3be-2596-8731-d8f302db0fbc": "6fcd8f32-f3be-2596-50bb-025d2f33083b"
+    "cab8d6d3-3e04-1e78-85a7-37a9e66723f9": "cab8d6d3-3e04-1e78-de4c-c26c0bd7f6b3"
    },
    "also_changed": []
   },
   {
    "kind": "recurring-illness",
    "group": "trap",
-   "patient": "461c076a-a181-e542-7802-e76218de7a9e",
+   "patient": "a2134761-c63a-5a55-5a71-ba12656c302a",
    "record_ids": [
-    "461c076a-a181-e542-58c0-54a1cdbf1697",
-    "461c076a-a181-e542-8923-3cdfe2d6859a"
+    "a2134761-c63a-5a55-d159-e81bd61c0f8e",
+    "a2134761-c63a-5a55-9f8b-b851a5926367"
    ],
-   "note": "Viral sinusitis (disorder): earlier episode added in 2024",
+   "note": "Acute bronchitis (disorder): earlier episode added in 1993",
    "variant": "",
    "copies": {
-    "461c076a-a181-e542-8923-3cdfe2d6859a": "461c076a-a181-e542-58c0-54a1cdbf1697"
+    "a2134761-c63a-5a55-9f8b-b851a5926367": "a2134761-c63a-5a55-d159-e81bd61c0f8e"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "recurring-illness",
+   "group": "trap",
+   "patient": "b7a7050d-06f0-00f6-c277-4d4e3d50bcb0",
+   "record_ids": [
+    "b7a7050d-06f0-00f6-53f7-3b5c66c84fd9",
+    "b7a7050d-06f0-00f6-bc0a-67537d39352d"
+   ],
+   "note": "Acute bronchitis (disorder): earlier episode added in 1969",
+   "variant": "",
+   "copies": {
+    "b7a7050d-06f0-00f6-bc0a-67537d39352d": "b7a7050d-06f0-00f6-53f7-3b5c66c84fd9"
+   },
+   "also_changed": []
+  },
+  {
+   "kind": "recurring-illness",
+   "group": "trap",
+   "patient": "c8ee62d3-c58d-d806-9ac1-4c6a752ad99e",
+   "record_ids": [
+    "c8ee62d3-c58d-d806-a93b-ffb8c3c30b84",
+    "c8ee62d3-c58d-d806-8a21-9a72587bc919"
+   ],
+   "note": "Viral sinusitis (disorder): earlier episode added in 2020",
+   "variant": "",
+   "copies": {
+    "c8ee62d3-c58d-d806-8a21-9a72587bc919": "c8ee62d3-c58d-d806-a93b-ffb8c3c30b84"
    },
    "also_changed": []
   },
@@ -6670,72 +6865,27 @@
    "patient": "dfc7572a-f352-1313-ff0a-9bc88843b676",
    "record_ids": [
     "dfc7572a-f352-1313-0886-6cc74c4bf239",
-    "dfc7572a-f352-1313-bd74-d71b7c929611"
+    "dfc7572a-f352-1313-8de8-1aa64fc3a9ba"
    ],
-   "note": "Acute bronchitis (disorder): earlier episode added in 2024",
+   "note": "Acute bronchitis (disorder): earlier episode added in 2023",
    "variant": "",
    "copies": {
-    "dfc7572a-f352-1313-bd74-d71b7c929611": "dfc7572a-f352-1313-0886-6cc74c4bf239"
+    "dfc7572a-f352-1313-8de8-1aa64fc3a9ba": "dfc7572a-f352-1313-0886-6cc74c4bf239"
    },
    "also_changed": []
   },
   {
    "kind": "recurring-illness",
    "group": "trap",
-   "patient": "1667db8c-565b-b395-bc92-588f3740b913",
+   "patient": "2ac6008b-3013-9f57-1a9a-ff37c61a0ff8",
    "record_ids": [
-    "1667db8c-565b-b395-bde2-28b55eeef036",
-    "1667db8c-565b-b395-a21e-3e5a47c10661"
+    "2ac6008b-3013-9f57-208a-a26125065e8a",
+    "2ac6008b-3013-9f57-9441-1c2d1b83e0f2"
    ],
-   "note": "Acute viral pharyngitis (disorder): earlier episode added in 2017",
+   "note": "Viral sinusitis (disorder): earlier episode added in 1986",
    "variant": "",
    "copies": {
-    "1667db8c-565b-b395-a21e-3e5a47c10661": "1667db8c-565b-b395-bde2-28b55eeef036"
-   },
-   "also_changed": []
-  },
-  {
-   "kind": "recurring-illness",
-   "group": "trap",
-   "patient": "4ee09f74-4373-b0f2-47c7-e3214f51e68b",
-   "record_ids": [
-    "4ee09f74-4373-b0f2-e38a-56b7d51047d6",
-    "4ee09f74-4373-b0f2-a851-5556e04f2402"
-   ],
-   "note": "Sprain (morphologic abnormality): earlier episode added in 2022",
-   "variant": "",
-   "copies": {
-    "4ee09f74-4373-b0f2-a851-5556e04f2402": "4ee09f74-4373-b0f2-e38a-56b7d51047d6"
-   },
-   "also_changed": []
-  },
-  {
-   "kind": "recurring-illness",
-   "group": "trap",
-   "patient": "35a5f9b6-98e8-5f60-7f4b-37faab7319fc",
-   "record_ids": [
-    "35a5f9b6-98e8-5f60-09f7-fd8ae76136e5",
-    "35a5f9b6-98e8-5f60-a2d5-272d52896da1"
-   ],
-   "note": "Acute bronchitis (disorder): earlier episode added in 2022",
-   "variant": "",
-   "copies": {
-    "35a5f9b6-98e8-5f60-a2d5-272d52896da1": "35a5f9b6-98e8-5f60-09f7-fd8ae76136e5"
-   },
-   "also_changed": []
-  },
-  {
-   "kind": "recurring-illness",
-   "group": "trap",
-   "patient": "ba7e1a44-5883-84db-4336-8b15cb722d38",
-   "record_ids": [
-    "ba7e1a44-5883-84db-df4c-71889696f39d",
-    "ba7e1a44-5883-84db-b567-ea1997ddcb3a"
-   ],
-   "note": "Viral sinusitis (disorder): earlier episode added in 2022",
-   "variant": "",
-   "copies": {
-    "ba7e1a44-5883-84db-b567-ea1997ddcb3a": "ba7e1a44-5883-84db-df4c-71889696f39d"
+    "2ac6008b-3013-9f57-9441-1c2d1b83e0f2": "2ac6008b-3013-9f57-208a-a26125065e8a"
    },
    "also_changed": []
   },

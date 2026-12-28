@@ -209,8 +209,8 @@ error_types:
 
   - id: duplicate-problem
     family: identity-timing
-    title: Same active problem listed twice
-    example: Diabetes added to the list at two visits.
+    title: Same active problem on the problem list twice
+    example: Two active problem list entries for diabetes.
     severity: low
     needs: patient
     source: problem-list-2020

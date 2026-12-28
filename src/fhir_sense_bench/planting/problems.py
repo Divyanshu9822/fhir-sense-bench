@@ -23,6 +23,10 @@ from fhir_sense_bench.planting.vocabulary import (
 )
 
 SHORT_ILLNESSES = ("sinusitis", "pharyngitis", "bronchitis", "otitis", "sprain")
+CATEGORIES = {
+    "problem-list-item": {"code": "problem-list-item", "display": "Problem List Item"},
+    "encounter-diagnosis": {"code": "encounter-diagnosis", "display": "Encounter Diagnosis"},
+}
 CONDITION_DATES = ("onsetDateTime", "abatementDateTime", "recordedDate")
 
 
@@ -80,19 +84,12 @@ def active_but_resolved(chart: Chart, rng: Random) -> Change | None:
 
 @error("duplicate-problem")
 def duplicate_problem(chart: Chart, rng: Random) -> Change | None:
-    visits = chart.of("Encounter")
-    condition = _pick(chart, rng, lambda c: _is_lasting_disease(c) and _later(visits, c))
-    if not condition:
-        return None
-    visit = rng.choice(_later(visits, condition))
-    copy = chart.add_copy(condition, rng)
-    copy["encounter"] = {"reference": reference(visit)}
-    copy["recordedDate"] = visit["period"]["start"]
-    return Change(
-        (condition["id"], copy["id"]),
-        f"{text_of(condition)}: listed again on {copy['recordedDate'][:10]}",
-        copies={copy["id"]: condition["id"]},
-    )
+    return _repeat_at_later_visit(chart, rng, "problem-list-item", "on the problem list twice")
+
+
+@trap("diagnosis-at-each-visit")
+def diagnosis_at_each_visit(chart: Chart, rng: Random) -> Change | None:
+    return _repeat_at_later_visit(chart, rng, "encounter-diagnosis", "diagnosed at two visits")
 
 
 @trap("recurring-illness")
@@ -115,6 +112,24 @@ def recurring_illness(chart: Chart, rng: Random) -> Change | None:
         (condition["id"], earlier["id"]),
         f"{text_of(condition)}: earlier episode added in {earlier['onsetDateTime'][:4]}",
         copies={earlier["id"]: condition["id"]},
+    )
+
+
+def _repeat_at_later_visit(chart: Chart, rng: Random, category: str, note: str) -> Change | None:
+    visits = chart.of("Encounter")
+    condition = _pick(chart, rng, lambda c: _is_lasting_disease(c) and _later(visits, c))
+    if not condition:
+        return None
+    visit = rng.choice(_later(visits, condition))
+    copy = chart.add_copy(condition, rng)
+    copy["encounter"] = {"reference": reference(visit)}
+    copy["recordedDate"] = visit["period"]["start"]
+    for record in (condition, copy):
+        record["category"][0]["coding"][0].update(CATEGORIES[category])
+    return Change(
+        (condition["id"], copy["id"]),
+        f"{text_of(condition)}: {note}, again on {copy['recordedDate'][:10]}",
+        copies={copy["id"]: condition["id"]},
     )
 
 

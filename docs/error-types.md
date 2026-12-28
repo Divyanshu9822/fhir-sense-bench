@@ -45,7 +45,7 @@
 | Error | Example | Severity | Needs to see | Source |
 |---|---|---|---|---|
 | Same result stored twice under different ids<br>`duplicate-result` | One platelet count, same moment, two records. | medium | One patient's records | [kahn-2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5051581) |
-| Same active problem listed twice<br>`duplicate-problem` | Diabetes added to the list at two visits. | low | One patient's records | [problem-list-2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7481031) |
+| Same active problem on the problem list twice<br>`duplicate-problem` | Two active problem list entries for diabetes. | low | One patient's records | [problem-list-2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7481031) |
 | One person registered as two patients<br>`duplicate-patient` | Same name, birth date, address and phone. | high | All patients | [patient-matching-2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4832129) |
 | Result issued before the sample was taken<br>`issued-before-collected` | Issued in 2018, collected in 2019. | medium | One record | [rule-based-dq-2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6692115) |
 | Event dated before the patient was born<br>`event-before-birth` | Potassium result in 1973, born in 1976. | medium | One patient's records | [rule-based-dq-2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6692115) |

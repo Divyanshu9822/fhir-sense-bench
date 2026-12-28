@@ -121,3 +121,8 @@ traps:
     looks_like: [far-future-date]
     title: Order with a start date a few months ahead
     example: A yearly injection due next spring.
+
+  - id: diagnosis-at-each-visit
+    looks_like: [duplicate-problem]
+    title: Same diagnosis written at two visits
+    example: Hypertension as the visit diagnosis in March and again in June.

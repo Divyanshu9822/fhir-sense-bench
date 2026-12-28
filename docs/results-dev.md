@@ -63,7 +63,7 @@ The brackets hold the 95% range.
 | Error | Cumulus data metrics | fhir-sense | HL7 validator |
 | --- | --- | --- | --- |
 | Same result stored twice under different ids | No check | No check | No check |
-| Same active problem listed twice | No check | No check | No check |
+| Same active problem on the problem list twice | No check | No check | No check |
 | One person registered as two patients | No check | 10 of 10 | No check |
 | Result issued before the sample was taken | No check | No check | No check |
 | Event dated before the patient was born | 10 of 10 | No check | No check |
@@ -77,10 +77,10 @@ Lower is better.
 | Believable record | Cumulus data metrics | fhir-sense | HL7 validator |
 | --- | --- | --- | --- |
 | Prenatal scan stored in the baby's record | 10 of 10 | 0 of 10 | 0 of 10 |
-| All traps | 10 of 240, 4% (2% to 7%) | 0 of 240, 0% (0% to 2%) | 0 of 240, 0% (0% to 2%) |
-| Untouched records | 0 of 46,471 | 0 of 46,471 | 0 of 46,471 |
+| All traps | 10 of 250, 4% (2% to 7%) | 0 of 250, 0% (0% to 2%) | 0 of 250, 0% (0% to 2%) |
+| Untouched records | 0 of 46,461 | 0 of 46,461 | 10 of 46,461 |
 
-No tool flagged the other 23 kinds.
+No tool flagged the other 24 kinds.
 
 ## Tools
 

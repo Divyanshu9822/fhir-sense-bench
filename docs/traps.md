@@ -30,3 +30,4 @@ These look wrong but are fine. Flagging one is a false alarm.
 | Same short illness in different years<br>`recurring-illness` | Ear infection in 2021 and again in 2023, both resolved. | `duplicate-problem` |
 | Prenatal scan stored in the baby's record<br>`prenatal-record` | Fetal ultrasound dated four months before birth. | `event-before-birth` |
 | Order with a start date a few months ahead<br>`planned-order` | A yearly injection due next spring. | `far-future-date` |
+| Same diagnosis written at two visits<br>`diagnosis-at-each-visit` | Hypertension as the visit diagnosis in March and again in June. | `duplicate-problem` |
