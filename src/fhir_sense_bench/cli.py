@@ -9,7 +9,7 @@ from fhir_sense_bench.docs import render_error_types, render_traps
 from fhir_sense_bench.findings import write_findings
 from fhir_sense_bench.population import choose_patients, load_population
 from fhir_sense_bench.report import load_results, render_results
-from fhir_sense_bench.runners import cumulus, hl7_validator
+from fhir_sense_bench.runners import cumulus, fhir_sense, hl7_validator
 from fhir_sense_bench.spec import SpecError, load_spec
 
 COPIES = ("clean", "changed")
@@ -30,7 +30,8 @@ def _run(args: argparse.Namespace) -> int:
         if args.tool == "hl7-validator":
             found = hl7_validator.run(data, work, args.program, args.workers, args.heap)
         else:
-            found = cumulus.run(data, work, args.program)
+            runner = {"cumulus": cumulus, "fhir-sense": fhir_sense}[args.tool]
+            found = runner.run(data, work, args.program)
         count = write_findings(
             found, args.results / args.data.name / args.tool / f"{copy}.jsonl.gz"
         )
@@ -97,7 +98,7 @@ def _parser() -> argparse.ArgumentParser:
     build.add_argument("--per-group", type=int, default=32)
     build.add_argument("--max-results", type=int, default=300)
     run = commands.add_parser("run", help="run a tool on both copies of a data set")
-    run.add_argument("tool", choices=["hl7-validator", "cumulus"])
+    run.add_argument("tool", choices=["hl7-validator", "cumulus", "fhir-sense"])
     run.add_argument("data", type=Path)
     run.add_argument("--program", type=Path, required=True, help="path to the jar or command")
     run.add_argument("--work", type=Path, default=Path("work"))
