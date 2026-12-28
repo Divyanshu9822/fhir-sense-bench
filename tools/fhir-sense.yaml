@@ -1,0 +1,20 @@
+name: fhir-sense
+version: 0.1.0
+url: https://github.com/Divyanshu9822/fhir-sense
+purpose: Finds valid records that make no sense. Written by the author of this benchmark.
+command: fhir-sense check DIR --json OUT
+# Which of its rules count as naming the right problem.
+explains:
+  bmi-mismatch: ["^bmi-mismatch$"]
+  dose-text-mismatch: ["^dose-text-mismatch$"]
+  drug-active-and-stopped: ["^order-active-and-ended$"]
+  drug-code-text-mismatch: ["^drug-name-mismatch$"]
+  duplicate-patient: ["^duplicate-patient$"]
+  height-weight-swapped: ["^height-weight-swapped$"]
+  lab-tenfold-high: ["^lab-tenfold$"]
+  lab-tenfold-low: ["^lab-tenfold$"]
+  no-known-allergy-conflict: ["^no-known-allergy-conflict$"]
+  pounds-as-kilograms: ["^weight-in-pounds$"]
+  sex-condition-conflict: ["^condition-sex-conflict$"]
+  unit-wrong-scale: ["^lab-unit-scale$"]
+  weight-digit-error: ["^weight-decimal$"]

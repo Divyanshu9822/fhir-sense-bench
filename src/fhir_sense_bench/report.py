@@ -40,6 +40,7 @@ def render_results(split: str, spec: Spec, results: list[Result]) -> str:
         "**Found** means the tool reported the planted problem and named it correctly.",
         "**Noticed** means it complained about the record for another reason.",
         "",
+        *_split_note(split),
         "## By severity",
         "",
         *_table(
@@ -77,6 +78,16 @@ def render_results(split: str, spec: Spec, results: list[Result]) -> str:
     return "\n".join(lines)
 
 
+def _split_note(split: str) -> list[str]:
+    if split != "dev":
+        return []
+    return [
+        "The author could see this data while writing fhir-sense, so its scores here show what it",
+        "covers, not how good it is. The other two tools had no such advantage.",
+        "",
+    ]
+
+
 def _false_alarms(spec: Spec, results: list[Result], names: list[str]) -> list[str]:
     flagged_traps = [
         [trap.title, *(_count(result.score.traps[trap.id]) for result in results)]
@@ -93,7 +104,7 @@ def _false_alarms(spec: Spec, results: list[Result], names: list[str]) -> list[s
         "",
         *_table(["Believable record", *names], [*flagged_traps, all_traps, untouched]),
         "",
-        f"No tool flagged the other {quiet} traps.",
+        f"No tool flagged the other {quiet} kinds.",
         "",
     ]
 

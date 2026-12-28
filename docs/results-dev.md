@@ -5,13 +5,16 @@
 **Found** means the tool reported the planted problem and named it correctly.
 **Noticed** means it complained about the record for another reason.
 
+The author could see this data while writing fhir-sense, so its scores here show what it
+covers, not how good it is. The other two tools had no such advantage.
+
 ## By severity
 
-| Severity | Cumulus data metrics | HL7 validator |
-| --- | --- | --- |
-| High | 10 of 140, 7% (4% to 13%) | 13 of 140, 9% (6% to 15%) |
-| Medium | 30 of 80, 38% (28% to 48%) | 20 of 80, 25% (17% to 35%) |
-| Low | 0 of 30, 0% (0% to 11%) | 10 of 30, 33% (19% to 51%) |
+| Severity | Cumulus data metrics | fhir-sense | HL7 validator |
+| --- | --- | --- | --- |
+| High | 10 of 140, 7% (4% to 13%) | 109 of 140, 78% (70% to 84%) | 13 of 140, 9% (6% to 15%) |
+| Medium | 30 of 80, 38% (28% to 48%) | 20 of 80, 25% (17% to 35%) | 20 of 80, 25% (17% to 35%) |
+| Low | 0 of 30, 0% (0% to 11%) | 0 of 30, 0% (0% to 11%) | 10 of 30, 33% (19% to 51%) |
 
 The brackets hold the 95% range.
 
@@ -19,65 +22,65 @@ The brackets hold the 95% range.
 
 ### Codes and their text
 
-| Error | Cumulus data metrics | HL7 validator |
-| --- | --- | --- |
-| Drug code and drug text name different medicines | No check | No check |
-| Lab code and lab text name different tests | No check | 3 of 10 |
-| Allergy recorded as text without a code | 10 of 10 | 10 of 10 |
+| Error | Cumulus data metrics | fhir-sense | HL7 validator |
+| --- | --- | --- | --- |
+| Drug code and drug text name different medicines | No check | 10 of 10 | No check |
+| Lab code and lab text name different tests | No check | No check | 3 of 10 |
+| Allergy recorded as text without a code | 10 of 10 | No check | 10 of 10 |
 
 ### Units and scale
 
-| Error | Cumulus data metrics | HL7 validator |
-| --- | --- | --- |
-| Numeric result without a unit | No check | 10 of 10 |
-| Unit measures a different kind of quantity than the test | No check | 10 of 10 |
-| Right kind of unit, wrong scale | No check | No check |
-| Weight in pounds labelled kg | No check | No check |
+| Error | Cumulus data metrics | fhir-sense | HL7 validator |
+| --- | --- | --- | --- |
+| Numeric result without a unit | No check | No check | 10 of 10 |
+| Unit measures a different kind of quantity than the test | No check | No check | 10 of 10 |
+| Right kind of unit, wrong scale | No check | 9 of 10 | No check |
+| Weight in pounds labelled kg | No check | 10 of 10 | No check |
 
 ### The patient's own history
 
-| Error | Cumulus data metrics | HL7 validator |
-| --- | --- | --- |
-| Lab result ten times too high | No check | No check |
-| Lab result ten times too low | No check | No check |
-| Weight with a misplaced decimal point | No check | No check |
-| Adult height changes by more than 20 cm between visits | No check | No check |
+| Error | Cumulus data metrics | fhir-sense | HL7 validator |
+| --- | --- | --- | --- |
+| Lab result ten times too high | No check | 10 of 10 | No check |
+| Lab result ten times too low | No check | 10 of 10 | No check |
+| Weight with a misplaced decimal point | No check | 10 of 10 | No check |
+| Adult height changes by more than 20 cm between visits | No check | No check, 6 noticed | No check |
 
 ### Contradictions between facts
 
-| Error | Cumulus data metrics | HL7 validator |
-| --- | --- | --- |
-| Height and weight entered in each other's place | No check | No check |
-| BMI does not follow from height and weight | No check | No check |
-| Dose field and dose text disagree | No check | No check, 10 noticed |
-| Same prescription both active and stopped | No check | No check |
-| "No known allergy" beside a real allergy | No check | No check |
-| Condition does not fit the recorded sex | No check | No check |
-| Problem marked active with an end date | No check | 10 of 10 |
+| Error | Cumulus data metrics | fhir-sense | HL7 validator |
+| --- | --- | --- | --- |
+| Height and weight entered in each other's place | No check | 10 of 10 | No check |
+| BMI does not follow from height and weight | No check | 10 of 10 | No check |
+| Dose field and dose text disagree | No check | 10 of 10 | No check, 10 noticed |
+| Same prescription both active and stopped | No check | 10 of 10 | No check |
+| "No known allergy" beside a real allergy | No check | 10 of 10 | No check |
+| Condition does not fit the recorded sex | No check | 10 of 10 | No check |
+| Problem marked active with an end date | No check | No check | 10 of 10 |
 
 ### Duplicates and timing
 
-| Error | Cumulus data metrics | HL7 validator |
-| --- | --- | --- |
-| Same result stored twice under different ids | No check | No check |
-| Same active problem listed twice | No check | No check |
-| One person registered as two patients | No check | No check |
-| Result issued before the sample was taken | No check | No check |
-| Event dated before the patient was born | 10 of 10 | No check |
-| Prescription written after the patient died | 10 of 10 | No check |
-| Result dated far in the future | 10 of 10 | No check |
+| Error | Cumulus data metrics | fhir-sense | HL7 validator |
+| --- | --- | --- | --- |
+| Same result stored twice under different ids | No check | No check | No check |
+| Same active problem listed twice | No check | No check | No check |
+| One person registered as two patients | No check | 10 of 10 | No check |
+| Result issued before the sample was taken | No check | No check | No check |
+| Event dated before the patient was born | 10 of 10 | No check | No check |
+| Prescription written after the patient died | 10 of 10 | No check | No check |
+| Result dated far in the future | 10 of 10 | No check | No check |
 
 ## False alarms
 
 Lower is better.
 
-| Believable record | Cumulus data metrics | HL7 validator |
-| --- | --- | --- |
-| Prenatal scan stored in the baby's record | 10 of 10 | 0 of 10 |
-| All traps | 10 of 240, 4% (2% to 7%) | 0 of 240, 0% (0% to 2%) |
-| Untouched records | 0 of 46,471 | 0 of 46,471 |
+| Believable record | Cumulus data metrics | fhir-sense | HL7 validator |
+| --- | --- | --- | --- |
+| Prenatal scan stored in the baby's record | 10 of 10 | 0 of 10 | 0 of 10 |
+| All traps | 10 of 240, 4% (2% to 7%) | 0 of 240, 0% (0% to 2%) | 0 of 240, 0% (0% to 2%) |
+| Untouched records | 0 of 46,471 | 0 of 46,471 | 0 of 46,471 |
 
-No tool flagged the other 23 traps.
+No tool flagged the other 23 kinds.
 
 ## Tools
 
@@ -85,6 +88,12 @@ No tool flagged the other 23 traps.
 
 ```
 cumulus-library build --db-type duckdb --load-ndjson-dir DIR --target data_metrics
+```
+
+**[fhir-sense](https://github.com/Divyanshu9822/fhir-sense)**, 0.1.0. Finds valid records that make no sense. Written by the author of this benchmark.
+
+```
+fhir-sense check DIR --json OUT
 ```
 
 **[HL7 validator](https://github.com/hapifhir/org.hl7.fhir.core)**, 7.0.11 with US Core 7.0.0. The official check that a record follows the FHIR rules.
