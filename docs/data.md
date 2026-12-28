@@ -5,7 +5,7 @@ Every patient is fictional, made by [Synthea](https://github.com/synthetichealth
 ## What is in each split
 
 ```
-data/dev/           also data/test/ and data/sealed/
+data/dev/           and the same for test, sealed, test-2, follow-up and sealed-2
   clean/            records before any change
   changed/          the same records with errors and traps planted
   answer-key.json   what was changed, where, and why
@@ -13,7 +13,7 @@ data/dev/           also data/test/ and data/sealed/
 
 Records are stored as NDJSON, one file per resource type, the same layout a FHIR bulk export uses.
 
-| | Dev | Test | Sealed |
+| Round 1 | Dev | Test | Sealed |
 |---|---|---|---|
 | Patients | 198 | 228 | the same 228 |
 | Records | 48,505 | 56,858 | 56,900 |
@@ -21,7 +21,17 @@ Records are stored as NDJSON, one file per resource type, the same layout a FHIR
 | Errors planted | 250 | 250 | 80 |
 | Traps planted | 250 | 250 | 80 |
 
-There are ten of every kind. The sealed set also holds 15 ordinary results, such as two matching blood groups, so that a rare test on its own gives nothing away.
+| Round 2 | Test-2 | Follow-up | Sealed-2 |
+|---|---|---|---|
+| Patients | 240 | the same 240 | 320 |
+| Records | 61,727 | 61,768 | 103,256 |
+| Kinds of errors | 25 | 10 | 8 |
+| Errors planted | 250 | 100 | 80 |
+| Traps planted | 250 | 100 | 80 |
+
+All round 2 patients are new. Follow-up holds the eight kinds from the first sealed set and two [added later](../spec/follow-up/error_types.yaml).
+
+There are ten of every kind. The first sealed set also holds 15 ordinary results, such as two matching blood groups, so that a rare test on its own gives nothing away. The second holds 20 correct orders for the same reason.
 
 The steps for each sealed kind are in [`spec/sealed/error_types.yaml`](../spec/sealed/error_types.yaml). One of its traps, blood pressure with the lower number listed first, is how Synthea writes every blood pressure anyway, so it tests very little.
 
@@ -54,7 +64,12 @@ uv run fhir-sense-bench build work/synthea/fhir data/dev --seed 101
 
 scripts/generate-patients.sh synthea-with-dependencies.jar 202 700 work/synthea-test
 uv run fhir-sense-bench build work/synthea-test/fhir data/test --seed 202 --patients 200 --per-group 40
-uv run fhir-sense-bench build work/synthea-test/fhir data/sealed --seed 202 --patients 200 --per-group 40 --sealed
+uv run fhir-sense-bench build work/synthea-test/fhir data/sealed --seed 202 --patients 200 --per-group 40 --plan sealed
+
+scripts/generate-patients.sh synthea-with-dependencies.jar 303 700 work/synthea-2
+uv run fhir-sense-bench build work/synthea-2/fhir data/test-2 --seed 303 --patients 200 --per-group 40
+uv run fhir-sense-bench build work/synthea-2/fhir data/follow-up --seed 303 --patients 200 --per-group 40 --plan follow-up
+uv run fhir-sense-bench build work/synthea-2/fhir data/sealed-2 --seed 303 --patients 320 --per-group 40 --max-results 800 --plan sealed-2
 ```
 
 The same seed gives the same files.
