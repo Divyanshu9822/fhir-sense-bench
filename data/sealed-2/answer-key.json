@@ -10,7 +10,10 @@
    ],
    "note": "glucose 95, then 135 coded 1558-6",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "c71e723e-0281-2c57-9451-048dfea6bea0": "c71e723e-0281-2c57-3afd-7243a66284fc",
+    "c71e723e-0281-2c57-90ab-5282cf7ca127": "c71e723e-0281-2c57-3afd-7243a66284fc"
+   },
    "also_changed": [
     "c71e723e-0281-2c57-9451-048dfea6bea0",
     "c71e723e-0281-2c57-b794-5aa3c5df1ba1",
@@ -26,7 +29,10 @@
    ],
    "note": "glucose 86, then 132 coded 1558-6",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "a6b4540e-4787-5ac0-96ac-e5405800773b": "a6b4540e-4787-5ac0-77f8-32eaa22db5ff",
+    "a6b4540e-4787-5ac0-b745-aa758ff8ca0f": "a6b4540e-4787-5ac0-77f8-32eaa22db5ff"
+   },
    "also_changed": [
     "a6b4540e-4787-5ac0-96ac-e5405800773b",
     "a6b4540e-4787-5ac0-87c0-9058668fac03",
@@ -42,7 +48,10 @@
    ],
    "note": "glucose 83, then 138 coded 1558-6",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "6ed14b9a-92d0-f630-b5b1-c392ed2bf958": "6ed14b9a-92d0-f630-5dd4-175feb15c757",
+    "6ed14b9a-92d0-f630-9d22-7c5cf60aa9e9": "6ed14b9a-92d0-f630-5dd4-175feb15c757"
+   },
    "also_changed": [
     "6ed14b9a-92d0-f630-b5b1-c392ed2bf958",
     "6ed14b9a-92d0-f630-bd84-caad01338560",
@@ -58,7 +67,10 @@
    ],
    "note": "glucose 84, then 134 coded 1558-6",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "638a5ea4-dac7-06f4-816d-125ff9365512": "638a5ea4-dac7-06f4-0163-ec3ceafa18c3",
+    "638a5ea4-dac7-06f4-9365-3329adb882ab": "638a5ea4-dac7-06f4-0163-ec3ceafa18c3"
+   },
    "also_changed": [
     "638a5ea4-dac7-06f4-816d-125ff9365512",
     "638a5ea4-dac7-06f4-ae43-2eadf34eb5d3",
@@ -74,7 +86,10 @@
    ],
    "note": "glucose 89, then 132 coded 1558-6",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "c4296c6b-274d-f864-9759-1dea67019bdd": "c4296c6b-274d-f864-f9db-2c806e6961ba",
+    "c4296c6b-274d-f864-b331-50a2536eeb0d": "c4296c6b-274d-f864-f9db-2c806e6961ba"
+   },
    "also_changed": [
     "c4296c6b-274d-f864-9759-1dea67019bdd",
     "c4296c6b-274d-f864-a6b2-8fd7cabc2a3c",
@@ -90,7 +105,10 @@
    ],
    "note": "glucose 93, then 132 coded 1558-6",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "56e7df47-710c-c260-96cf-1eb96d19f85f": "56e7df47-710c-c260-eea1-6d92dc3c35ff",
+    "56e7df47-710c-c260-a802-b5bebaab637d": "56e7df47-710c-c260-eea1-6d92dc3c35ff"
+   },
    "also_changed": [
     "56e7df47-710c-c260-96cf-1eb96d19f85f",
     "56e7df47-710c-c260-bf6f-dc5f2041fc73",
@@ -106,7 +124,10 @@
    ],
    "note": "glucose 83, then 131 coded 1558-6",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "c11a9377-a64f-02f6-9158-2faf65dd6c17": "c11a9377-a64f-02f6-44d2-896f181fad3e",
+    "c11a9377-a64f-02f6-9118-a9cf4208a94d": "c11a9377-a64f-02f6-44d2-896f181fad3e"
+   },
    "also_changed": [
     "c11a9377-a64f-02f6-9158-2faf65dd6c17",
     "c11a9377-a64f-02f6-9142-eab171aa9e7d",
@@ -122,7 +143,10 @@
    ],
    "note": "glucose 87, then 135 coded 1558-6",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "4a0d359b-ab96-cee1-b982-1d22f29f9c33": "4a0d359b-ab96-cee1-53e2-c2f47bbe5359",
+    "4a0d359b-ab96-cee1-aca9-fe369e19b9c3": "4a0d359b-ab96-cee1-53e2-c2f47bbe5359"
+   },
    "also_changed": [
     "4a0d359b-ab96-cee1-b982-1d22f29f9c33",
     "4a0d359b-ab96-cee1-835b-f365430dc2a9",
@@ -138,7 +162,10 @@
    ],
    "note": "glucose 89, then 138 coded 1558-6",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "8f0d3240-6a80-13f1-9a9b-6d80e69e49f0": "8f0d3240-6a80-13f1-81e0-d2186a3e833b",
+    "8f0d3240-6a80-13f1-9403-148de783a968": "8f0d3240-6a80-13f1-81e0-d2186a3e833b"
+   },
    "also_changed": [
     "8f0d3240-6a80-13f1-9a9b-6d80e69e49f0",
     "8f0d3240-6a80-13f1-95bd-62bd3ec8aefe",
@@ -154,7 +181,10 @@
    ],
    "note": "glucose 91, then 132 coded 1558-6",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "36594326-3e11-7444-9a06-13f48c76551d": "36594326-3e11-7444-4bd8-7b25feab37e7",
+    "36594326-3e11-7444-89ac-2666791754e4": "36594326-3e11-7444-4bd8-7b25feab37e7"
+   },
    "also_changed": [
     "36594326-3e11-7444-9a06-13f48c76551d",
     "36594326-3e11-7444-bcbd-6ba98ac4c5c8",
@@ -589,7 +619,9 @@
    ],
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "5f5089b1-3547-12f3-a518-acc5465894f7": "5f5089b1-3547-12f3-ef87-a6d3e48b8cf6"
+   },
    "also_changed": []
   },
   {
@@ -601,7 +633,9 @@
    ],
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "c7838b77-a8e9-d767-b808-f796a9119fe0": "c7838b77-a8e9-d767-6ba8-f192d6b4fd98"
+   },
    "also_changed": []
   },
   {
@@ -613,7 +647,9 @@
    ],
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "2138f990-be63-0057-bfdf-5f09aa1ff412": "2138f990-be63-0057-6f29-aa041247cdcb"
+   },
    "also_changed": []
   },
   {
@@ -625,7 +661,9 @@
    ],
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "bcf63b29-5dd5-71cc-9bb0-2dc13943a55c": "bcf63b29-5dd5-71cc-5e41-b59d8e2c7a03"
+   },
    "also_changed": []
   },
   {
@@ -637,7 +675,9 @@
    ],
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "ea893011-edf0-93b8-889c-b738a32fd2a3": "ea893011-edf0-93b8-d8d4-1c79a0e63c2a"
+   },
    "also_changed": []
   },
   {
@@ -649,7 +689,9 @@
    ],
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "30373e9d-e93e-f0a8-b3f5-7654c8eb77f9": "30373e9d-e93e-f0a8-90c3-c38053b10e03"
+   },
    "also_changed": []
   },
   {
@@ -661,7 +703,9 @@
    ],
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "35ac7f26-854f-ef7c-95b5-8750b289e10e": "35ac7f26-854f-ef7c-4d36-1399e6f8f475"
+   },
    "also_changed": []
   },
   {
@@ -673,7 +717,9 @@
    ],
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "10bd5f7a-36d7-73ba-bcbd-19e47c4c01b0": "10bd5f7a-36d7-73ba-cf57-2d01f2bbdcd7"
+   },
    "also_changed": []
   },
   {
@@ -685,7 +731,9 @@
    ],
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "949036a7-c9ca-b2d8-9743-7bd323459eb3": "949036a7-c9ca-b2d8-e491-b3559d5f95d8"
+   },
    "also_changed": []
   },
   {
@@ -697,7 +745,9 @@
    ],
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "9d2db05e-375c-a2b2-a82b-58ee1ecda2f4": "9d2db05e-375c-a2b2-ec7e-796dafaa25bc"
+   },
    "also_changed": []
   },
   {
@@ -1028,7 +1078,9 @@
    ],
    "note": "type 2 active, type 1 active",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "33b51923-4974-ce6e-8c7e-2f2318cc0dd7": "33b51923-4974-ce6e-5f59-9bb17a2ac517"
+   },
    "also_changed": []
   },
   {
@@ -1041,7 +1093,10 @@
    ],
    "note": "type 2 active, type 1 active",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "4a10133e-3d9e-d74d-9d6d-907d7c4b14b6": "4a10133e-3d9e-d74d-932b-a69489f21079",
+    "4a10133e-3d9e-d74d-a23e-fb312245ebe6": "4a10133e-3d9e-d74d-cb96-15ed738a91ae"
+   },
    "also_changed": [
     "4a10133e-3d9e-d74d-9d6d-907d7c4b14b6"
    ]
@@ -1056,7 +1111,10 @@
    ],
    "note": "type 2 active, type 1 active",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "360b1ab5-de3c-f9e8-bbae-49b29b3fc799": "360b1ab5-de3c-f9e8-c21e-cf6c9a009e99",
+    "360b1ab5-de3c-f9e8-b8b3-59557b733bf1": "360b1ab5-de3c-f9e8-8c77-bef7c106f829"
+   },
    "also_changed": [
     "360b1ab5-de3c-f9e8-bbae-49b29b3fc799"
    ]
@@ -1071,7 +1129,10 @@
    ],
    "note": "type 2 active, type 1 active",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "6fb3efbe-2f7e-6a53-a9a2-6c398893990a": "6fb3efbe-2f7e-6a53-5970-069a2fd431e8",
+    "6fb3efbe-2f7e-6a53-8afd-5d09a83ec629": "6fb3efbe-2f7e-6a53-30da-82097085423f"
+   },
    "also_changed": [
     "6fb3efbe-2f7e-6a53-a9a2-6c398893990a"
    ]
@@ -1086,7 +1147,9 @@
    ],
    "note": "type 2 active, type 1 active",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "cf79ac3a-84eb-46ab-bf55-8305f1f6ffe2": "cf79ac3a-84eb-46ab-af3d-55982799418b"
+   },
    "also_changed": []
   },
   {
@@ -1099,7 +1162,10 @@
    ],
    "note": "type 2 active, type 1 active",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "5f6de80d-b14e-e97e-92ea-280db6874f90": "5f6de80d-b14e-e97e-fa4f-091459b4c2dc",
+    "5f6de80d-b14e-e97e-9227-23177d9f6e19": "5f6de80d-b14e-e97e-3c1d-91bbbbffc9c8"
+   },
    "also_changed": [
     "5f6de80d-b14e-e97e-92ea-280db6874f90"
    ]
@@ -1114,7 +1180,10 @@
    ],
    "note": "type 2 active, type 1 active",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "e35b32ca-d145-d543-8686-586d1582ef89": "e35b32ca-d145-d543-3ab3-4d07faf56efb",
+    "e35b32ca-d145-d543-8cf6-1f20e1289243": "e35b32ca-d145-d543-f244-375e8b9fe756"
+   },
    "also_changed": [
     "e35b32ca-d145-d543-8686-586d1582ef89"
    ]
@@ -1129,7 +1198,9 @@
    ],
    "note": "type 2 active, type 1 active",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "537ece35-b3c8-a41e-93b0-cc3e1daa779d": "537ece35-b3c8-a41e-b993-e47f67585fd8"
+   },
    "also_changed": []
   },
   {
@@ -1142,7 +1213,9 @@
    ],
    "note": "type 2 active, type 1 active",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "141bf9a9-2efe-eb46-a4d8-f46c4e383768": "141bf9a9-2efe-eb46-c9f3-cdf2c71ba5cd"
+   },
    "also_changed": []
   },
   {
@@ -1155,7 +1228,9 @@
    ],
    "note": "type 2 active, type 1 active",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "a46f6ebc-66f3-ba9d-967f-d0ff4e535ea8": "a46f6ebc-66f3-ba9d-7cc2-24351f124d97"
+   },
    "also_changed": []
   },
   {
@@ -1167,7 +1242,10 @@
    ],
    "note": "methotrexate 15 mg once daily",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "628f4872-a778-1373-b198-d3a6d5d3ec2d": "628f4872-a778-1373-334e-e426ae9b0f2a",
+    "628f4872-a778-1373-a41e-cacf4f6673d5": "628f4872-a778-1373-7e77-21d28e56d65b"
+   },
    "also_changed": [
     "628f4872-a778-1373-b198-d3a6d5d3ec2d"
    ]
@@ -1181,7 +1259,10 @@
    ],
    "note": "methotrexate 15 mg once daily",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "20f6d8e6-6cd1-731a-9832-43524b46e01d": "20f6d8e6-6cd1-731a-00d0-3f2af0e973b9",
+    "20f6d8e6-6cd1-731a-9fa9-224ce804e3c4": "20f6d8e6-6cd1-731a-9dca-d447d623067f"
+   },
    "also_changed": [
     "20f6d8e6-6cd1-731a-9832-43524b46e01d"
    ]
@@ -1195,7 +1276,10 @@
    ],
    "note": "methotrexate 15 mg once daily",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "5bb2e329-cf0a-52ef-bc92-81137bb221bf": "5bb2e329-cf0a-52ef-ad60-8a9aac658e7f",
+    "5bb2e329-cf0a-52ef-8ab3-de8e16877664": "5bb2e329-cf0a-52ef-4141-1013ec57e39a"
+   },
    "also_changed": [
     "5bb2e329-cf0a-52ef-bc92-81137bb221bf"
    ]
@@ -1209,7 +1293,10 @@
    ],
    "note": "methotrexate 15 mg once daily",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "b0abbde1-b01e-91b6-946e-2a263914b025": "b0abbde1-b01e-91b6-481f-b0248aedfbe7",
+    "b0abbde1-b01e-91b6-8190-d72d342026fe": "b0abbde1-b01e-91b6-8101-c3788ffa320e"
+   },
    "also_changed": [
     "b0abbde1-b01e-91b6-946e-2a263914b025"
    ]
@@ -1223,7 +1310,10 @@
    ],
    "note": "methotrexate 15 mg once daily",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "64455fd5-3727-1c50-833f-cafa0cd184f6": "64455fd5-3727-1c50-acc0-48d24106d45c",
+    "64455fd5-3727-1c50-887d-f421ca22a1d0": "64455fd5-3727-1c50-3894-71644871ff4c"
+   },
    "also_changed": [
     "64455fd5-3727-1c50-833f-cafa0cd184f6"
    ]
@@ -1237,7 +1327,10 @@
    ],
    "note": "methotrexate 15 mg once daily",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "9a955931-9b52-a885-86dd-8ddda97f20ae": "9a955931-9b52-a885-5e37-8c4b9122dec4",
+    "9a955931-9b52-a885-b351-aba6ecb3552c": "9a955931-9b52-a885-7b35-79aa1c2aaf33"
+   },
    "also_changed": [
     "9a955931-9b52-a885-86dd-8ddda97f20ae"
    ]
@@ -1251,7 +1344,10 @@
    ],
    "note": "methotrexate 15 mg once daily",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "038a4a9e-905b-8ab6-8bd7-1cb0dc6a67f4": "038a4a9e-905b-8ab6-ed5e-1e5a3f2b10f5",
+    "038a4a9e-905b-8ab6-805d-0bc75d70c1b5": "038a4a9e-905b-8ab6-aa55-2936dd77646a"
+   },
    "also_changed": [
     "038a4a9e-905b-8ab6-8bd7-1cb0dc6a67f4"
    ]
@@ -1265,7 +1361,10 @@
    ],
    "note": "methotrexate 15 mg once daily",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "2a874ecc-f5bf-cc04-8729-786b2511ebff": "2a874ecc-f5bf-cc04-3940-5813c6d40e38",
+    "2a874ecc-f5bf-cc04-b969-6b5e1a29c06e": "2a874ecc-f5bf-cc04-dab9-7d72903a622d"
+   },
    "also_changed": [
     "2a874ecc-f5bf-cc04-8729-786b2511ebff"
    ]
@@ -1279,7 +1378,10 @@
    ],
    "note": "methotrexate 15 mg once daily",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "2b54a2a1-7ad3-6044-b091-81c894afb6da": "2b54a2a1-7ad3-6044-1e49-efea3e1e561a",
+    "2b54a2a1-7ad3-6044-97b2-f94445e67620": "2b54a2a1-7ad3-6044-affb-09e917b625ef"
+   },
    "also_changed": [
     "2b54a2a1-7ad3-6044-b091-81c894afb6da"
    ]
@@ -1293,7 +1395,10 @@
    ],
    "note": "methotrexate 15 mg once daily",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "f6e47689-c57f-716d-b386-5fedfd90b781": "f6e47689-c57f-716d-ec11-44a34999f975",
+    "f6e47689-c57f-716d-b78c-08fe58979a77": "f6e47689-c57f-716d-1086-5690b2792d34"
+   },
    "also_changed": [
     "f6e47689-c57f-716d-b386-5fedfd90b781"
    ]
@@ -1307,7 +1412,9 @@
    ],
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "115362af-b27b-9fec-894e-0e8735279ab0": "115362af-b27b-9fec-0fe0-f6ca7e8f2de3"
+   },
    "also_changed": []
   },
   {
@@ -1319,7 +1426,9 @@
    ],
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "c3fec866-435e-7411-b794-79a418b60364": "c3fec866-435e-7411-79be-b2f46c4f9fff"
+   },
    "also_changed": []
   },
   {
@@ -1331,7 +1440,9 @@
    ],
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "1d2b57a9-230a-3363-a100-7fcdff10f402": "1d2b57a9-230a-3363-9ec6-931d35a53245"
+   },
    "also_changed": []
   },
   {
@@ -1343,7 +1454,9 @@
    ],
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "f1fa5b55-35ee-bdd7-852d-b6c6d3c1952e": "f1fa5b55-35ee-bdd7-1ce2-0583f2d03d63"
+   },
    "also_changed": []
   },
   {
@@ -1355,7 +1468,9 @@
    ],
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "ad545c89-1f38-30cb-adad-c370d46a218c": "ad545c89-1f38-30cb-0aa1-1c30758f8a10"
+   },
    "also_changed": []
   },
   {
@@ -1367,7 +1482,9 @@
    ],
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "9fe7fea8-f0c9-ba6d-986d-3f8830057422": "9fe7fea8-f0c9-ba6d-ee6e-6a7e9213c963"
+   },
    "also_changed": []
   },
   {
@@ -1379,7 +1496,9 @@
    ],
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "49a42ef0-bf35-e520-b3b5-ade019ef744e": "49a42ef0-bf35-e520-b9a5-80ea6f0d0d31"
+   },
    "also_changed": []
   },
   {
@@ -1391,7 +1510,9 @@
    ],
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "16ad501c-1395-b8d0-83f4-9e29942013ba": "16ad501c-1395-b8d0-a6c5-097df56f6fa0"
+   },
    "also_changed": []
   },
   {
@@ -1403,7 +1524,9 @@
    ],
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "d57ba3df-f561-49ed-9483-a290792d6ce3": "d57ba3df-f561-49ed-f101-1b9357e7e52b"
+   },
    "also_changed": []
   },
   {
@@ -1415,7 +1538,9 @@
    ],
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "83bbea76-d373-fee6-82ff-6a5ea2aa20b5": "83bbea76-d373-fee6-6c08-ff3d6f24484c"
+   },
    "also_changed": []
   },
   {
@@ -1427,7 +1552,10 @@
    ],
    "note": "methotrexate 15 mg once weekly",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "017a99e7-8fb0-b790-a57b-461a9135034f": "017a99e7-8fb0-b790-8fba-369b335dd18d",
+    "017a99e7-8fb0-b790-b90c-522727ad2fd5": "017a99e7-8fb0-b790-5937-0fd87f2d10e7"
+   },
    "also_changed": [
     "017a99e7-8fb0-b790-a57b-461a9135034f"
    ]
@@ -1441,7 +1569,10 @@
    ],
    "note": "methotrexate 15 mg once weekly",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "fb210477-8d2a-4090-8163-dfa23263fbf5": "fb210477-8d2a-4090-796b-0d2dc299264a",
+    "fb210477-8d2a-4090-8c9a-14379a993e0d": "fb210477-8d2a-4090-13df-71bdab139db0"
+   },
    "also_changed": [
     "fb210477-8d2a-4090-8163-dfa23263fbf5"
    ]
@@ -1455,7 +1586,10 @@
    ],
    "note": "methotrexate 15 mg once weekly",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "cfa7438c-da8d-45a8-ae3a-051e98f4b57c": "cfa7438c-da8d-45a8-7978-1458a1cc665c",
+    "cfa7438c-da8d-45a8-9f7c-abacb335c79c": "cfa7438c-da8d-45a8-4bb3-e484cfb94389"
+   },
    "also_changed": [
     "cfa7438c-da8d-45a8-ae3a-051e98f4b57c"
    ]
@@ -1469,7 +1603,10 @@
    ],
    "note": "methotrexate 15 mg once weekly",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "194c0fb6-eab5-ea4a-a001-e0dd5a64ea82": "194c0fb6-eab5-ea4a-2b95-d1558e3e45a0",
+    "194c0fb6-eab5-ea4a-b2af-cf7f0b15232a": "194c0fb6-eab5-ea4a-afbc-f2409993f75d"
+   },
    "also_changed": [
     "194c0fb6-eab5-ea4a-a001-e0dd5a64ea82"
    ]
@@ -1483,7 +1620,10 @@
    ],
    "note": "methotrexate 15 mg once weekly",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "868fe354-7294-c4cf-899d-726c97625352": "868fe354-7294-c4cf-48e7-62928851d351",
+    "868fe354-7294-c4cf-872f-5638e578e634": "868fe354-7294-c4cf-9292-aac16bd6fe16"
+   },
    "also_changed": [
     "868fe354-7294-c4cf-899d-726c97625352"
    ]
@@ -1497,7 +1637,10 @@
    ],
    "note": "methotrexate 15 mg once weekly",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "023f4f5c-2034-51b9-aff2-8df7b4c169f0": "023f4f5c-2034-51b9-2c73-c10c7addcc7f",
+    "023f4f5c-2034-51b9-8f97-1727fba28af1": "023f4f5c-2034-51b9-a500-96dc33409852"
+   },
    "also_changed": [
     "023f4f5c-2034-51b9-aff2-8df7b4c169f0"
    ]
@@ -1511,7 +1654,10 @@
    ],
    "note": "methotrexate 15 mg once weekly",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "e96732ee-38f8-ded5-a84a-7187a3109d4e": "e96732ee-38f8-ded5-4912-16d09809afc4",
+    "e96732ee-38f8-ded5-bdfa-902b7e92c8d8": "e96732ee-38f8-ded5-a281-45b608e9aa23"
+   },
    "also_changed": [
     "e96732ee-38f8-ded5-a84a-7187a3109d4e"
    ]
@@ -1525,7 +1671,10 @@
    ],
    "note": "methotrexate 15 mg once weekly",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "53328fb9-f210-6129-a732-970e56efe97d": "53328fb9-f210-6129-bc36-d879cc056081",
+    "53328fb9-f210-6129-a075-a1657c70655a": "53328fb9-f210-6129-c386-251a69992bfd"
+   },
    "also_changed": [
     "53328fb9-f210-6129-a732-970e56efe97d"
    ]
@@ -1539,7 +1688,10 @@
    ],
    "note": "methotrexate 15 mg once weekly",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "b4320f06-4582-99dc-a571-352029d1240f": "b4320f06-4582-99dc-dd88-b9710f78c9fd",
+    "b4320f06-4582-99dc-8181-3b511d5eb77d": "b4320f06-4582-99dc-e263-28c7f2a42cd8"
+   },
    "also_changed": [
     "b4320f06-4582-99dc-a571-352029d1240f"
    ]
@@ -1553,7 +1705,10 @@
    ],
    "note": "methotrexate 15 mg once weekly",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "c9f12d18-8cb2-68d1-b095-ee55a821612b": "c9f12d18-8cb2-68d1-7003-98b992da5bd3",
+    "c9f12d18-8cb2-68d1-811c-e8f62294dc68": "c9f12d18-8cb2-68d1-a54f-d6f8fccff6bb"
+   },
    "also_changed": [
     "c9f12d18-8cb2-68d1-b095-ee55a821612b"
    ]
@@ -1567,7 +1722,10 @@
    ],
    "note": "glucose 88, then 133 coded 1518-0",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "8521e816-0898-31a3-9002-26b3a97c48b8": "8521e816-0898-31a3-92eb-05a0bcabfad6",
+    "8521e816-0898-31a3-bea3-e1237bf85559": "8521e816-0898-31a3-92eb-05a0bcabfad6"
+   },
    "also_changed": [
     "8521e816-0898-31a3-9002-26b3a97c48b8",
     "8521e816-0898-31a3-a8b3-cf2815b913f8",
@@ -1583,7 +1741,10 @@
    ],
    "note": "glucose 83, then 130 coded 1518-0",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "537ecabd-d224-1aef-ba7f-5b734fe52b7a": "537ecabd-d224-1aef-297c-e02d43706db9",
+    "537ecabd-d224-1aef-b306-d8161a71bee3": "537ecabd-d224-1aef-297c-e02d43706db9"
+   },
    "also_changed": [
     "537ecabd-d224-1aef-ba7f-5b734fe52b7a",
     "537ecabd-d224-1aef-9983-6b3fed982bd0",
@@ -1599,7 +1760,10 @@
    ],
    "note": "glucose 82, then 131 coded 1518-0",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "458e0497-a21a-90b2-a6ca-268bafabac1c": "458e0497-a21a-90b2-8f01-48ae2a06e800",
+    "458e0497-a21a-90b2-9b5b-2b29dd909605": "458e0497-a21a-90b2-8f01-48ae2a06e800"
+   },
    "also_changed": [
     "458e0497-a21a-90b2-a6ca-268bafabac1c",
     "458e0497-a21a-90b2-9b8e-21e7d39e7f3e",
@@ -1615,7 +1779,10 @@
    ],
    "note": "glucose 86, then 135 coded 1518-0",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "91d37b45-5b76-a647-8011-46387df334c5": "91d37b45-5b76-a647-c149-c2465dcba175",
+    "91d37b45-5b76-a647-9575-9dd39d2ae1b0": "91d37b45-5b76-a647-c149-c2465dcba175"
+   },
    "also_changed": [
     "91d37b45-5b76-a647-8011-46387df334c5",
     "91d37b45-5b76-a647-88d6-d2f5c97d350b",
@@ -1631,7 +1798,10 @@
    ],
    "note": "glucose 95, then 131 coded 1518-0",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "730039ec-cff4-a27b-9455-2b742cb0904a": "730039ec-cff4-a27b-e880-1ce05d7f9027",
+    "730039ec-cff4-a27b-bac4-f8315c89c088": "730039ec-cff4-a27b-e880-1ce05d7f9027"
+   },
    "also_changed": [
     "730039ec-cff4-a27b-9455-2b742cb0904a",
     "730039ec-cff4-a27b-a90c-d840e6dddfcb",
@@ -1647,7 +1817,10 @@
    ],
    "note": "glucose 93, then 138 coded 1518-0",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "3adefb40-0d75-07c5-a4a5-c54a61bb61b8": "3adefb40-0d75-07c5-b881-4b2f91d2af0b",
+    "3adefb40-0d75-07c5-b855-e54536255417": "3adefb40-0d75-07c5-b881-4b2f91d2af0b"
+   },
    "also_changed": [
     "3adefb40-0d75-07c5-a4a5-c54a61bb61b8",
     "3adefb40-0d75-07c5-af7d-c272c495a523",
@@ -1663,7 +1836,10 @@
    ],
    "note": "glucose 83, then 138 coded 1518-0",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "ad3f780b-352f-f9df-968b-d7b7398fcab3": "ad3f780b-352f-f9df-5075-2e34dc287365",
+    "ad3f780b-352f-f9df-b58c-1720e0792657": "ad3f780b-352f-f9df-5075-2e34dc287365"
+   },
    "also_changed": [
     "ad3f780b-352f-f9df-968b-d7b7398fcab3",
     "ad3f780b-352f-f9df-a3f4-8db634f0def2",
@@ -1679,7 +1855,10 @@
    ],
    "note": "glucose 94, then 137 coded 1518-0",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "4d679db8-8c83-b23e-b6db-20c98b2946cd": "4d679db8-8c83-b23e-72db-3afdc150c0d8",
+    "4d679db8-8c83-b23e-8e82-2bc678100803": "4d679db8-8c83-b23e-72db-3afdc150c0d8"
+   },
    "also_changed": [
     "4d679db8-8c83-b23e-b6db-20c98b2946cd",
     "4d679db8-8c83-b23e-ba90-290271de5917",
@@ -1695,7 +1874,10 @@
    ],
    "note": "glucose 88, then 129 coded 1518-0",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "bcd59e81-42b3-b3cb-912c-ccc1e6d08ba7": "bcd59e81-42b3-b3cb-2c30-c572d6e1ab6b",
+    "bcd59e81-42b3-b3cb-b533-fe0eb81120e3": "bcd59e81-42b3-b3cb-2c30-c572d6e1ab6b"
+   },
    "also_changed": [
     "bcd59e81-42b3-b3cb-912c-ccc1e6d08ba7",
     "bcd59e81-42b3-b3cb-a1c5-16117cf438ab",
@@ -1711,7 +1893,10 @@
    ],
    "note": "glucose 89, then 129 coded 1518-0",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "02813ee2-9ddd-6290-8af3-379cc7f690e5": "02813ee2-9ddd-6290-08cc-955fdf8ec16e",
+    "02813ee2-9ddd-6290-94e8-4935bfe26bd7": "02813ee2-9ddd-6290-08cc-955fdf8ec16e"
+   },
    "also_changed": [
     "02813ee2-9ddd-6290-8af3-379cc7f690e5",
     "02813ee2-9ddd-6290-8cf9-d02d58f94d1f",
@@ -2115,7 +2300,10 @@
    ],
    "note": "hydroxyzine for anxiety",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "1bec2454-3c24-e060-9bce-25f70fcc451f": "1bec2454-3c24-e060-b08c-fd0e562c9d53",
+    "1bec2454-3c24-e060-be54-ff83caab82c0": "1bec2454-3c24-e060-4956-12f5b90354e7"
+   },
    "also_changed": [
     "1bec2454-3c24-e060-9bce-25f70fcc451f"
    ]
@@ -2129,7 +2317,10 @@
    ],
    "note": "hydroxyzine for anxiety",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "5faf2e65-eba4-fdfb-aba0-6b1c747ed54a": "5faf2e65-eba4-fdfb-6877-98f16df9404c",
+    "5faf2e65-eba4-fdfb-babc-4a628c3f3f80": "5faf2e65-eba4-fdfb-7ed9-fafc28f6f5bc"
+   },
    "also_changed": [
     "5faf2e65-eba4-fdfb-aba0-6b1c747ed54a"
    ]
@@ -2143,7 +2334,10 @@
    ],
    "note": "hydroxyzine for anxiety",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "9b80df1d-5113-1c5f-b9de-f31f28dc72aa": "9b80df1d-5113-1c5f-a110-bd91ba1d7bb6",
+    "9b80df1d-5113-1c5f-abf7-3c45887354f8": "9b80df1d-5113-1c5f-1b13-eddd52e6d2fb"
+   },
    "also_changed": [
     "9b80df1d-5113-1c5f-b9de-f31f28dc72aa"
    ]
@@ -2157,7 +2351,10 @@
    ],
    "note": "hydroxyzine for anxiety",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "eaf9b8d2-c530-a66d-8181-9eef68defc41": "eaf9b8d2-c530-a66d-c7fd-353b97dc7985",
+    "eaf9b8d2-c530-a66d-86cf-0eda3bff32f8": "eaf9b8d2-c530-a66d-eea2-b45afdecb1e2"
+   },
    "also_changed": [
     "eaf9b8d2-c530-a66d-8181-9eef68defc41"
    ]
@@ -2171,7 +2368,10 @@
    ],
    "note": "hydroxyzine for anxiety",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "bfff6c53-b564-f687-a74e-67e5b5f2f1ca": "bfff6c53-b564-f687-b0ac-dedab5770280",
+    "bfff6c53-b564-f687-9814-5ed1c4996c87": "bfff6c53-b564-f687-d105-729075faf00b"
+   },
    "also_changed": [
     "bfff6c53-b564-f687-a74e-67e5b5f2f1ca"
    ]
@@ -2185,7 +2385,10 @@
    ],
    "note": "hydroxyzine for anxiety",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "a2f7e091-3331-a1db-8aa8-0b2899376556": "a2f7e091-3331-a1db-4d2b-b4d0d04286ec",
+    "a2f7e091-3331-a1db-80ce-8ba59aaf3229": "a2f7e091-3331-a1db-dfdd-04a6ae896ecb"
+   },
    "also_changed": [
     "a2f7e091-3331-a1db-8aa8-0b2899376556"
    ]
@@ -2199,7 +2402,10 @@
    ],
    "note": "hydroxyzine for anxiety",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "10864a32-18f2-dd54-b7d7-86a2b68a1594": "10864a32-18f2-dd54-2010-4e50134419bc",
+    "10864a32-18f2-dd54-bbd4-563e33f0c640": "10864a32-18f2-dd54-8831-7b8cc749494e"
+   },
    "also_changed": [
     "10864a32-18f2-dd54-b7d7-86a2b68a1594"
    ]
@@ -2213,7 +2419,10 @@
    ],
    "note": "hydroxyzine for anxiety",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "adb1f66f-a64a-a9a6-acc9-4b439a1e3660": "adb1f66f-a64a-a9a6-ccf2-3762e63f5350",
+    "adb1f66f-a64a-a9a6-8dc1-0a374a7c10e9": "adb1f66f-a64a-a9a6-c6e7-cf9862502e79"
+   },
    "also_changed": [
     "adb1f66f-a64a-a9a6-acc9-4b439a1e3660"
    ]
@@ -2227,7 +2436,10 @@
    ],
    "note": "hydroxyzine for anxiety",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "4ce70687-9255-f70d-9e8d-895e081eb80f": "4ce70687-9255-f70d-f080-0569f029340b",
+    "4ce70687-9255-f70d-bf88-19ce77701d14": "4ce70687-9255-f70d-29ef-0eac755bd1b1"
+   },
    "also_changed": [
     "4ce70687-9255-f70d-9e8d-895e081eb80f"
    ]
@@ -2241,7 +2453,10 @@
    ],
    "note": "hydroxyzine for anxiety",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "d55a13b2-db02-2499-806d-7a0ee2cf4b58": "d55a13b2-db02-2499-c21b-578371789aa8",
+    "d55a13b2-db02-2499-b4e3-65981917901d": "d55a13b2-db02-2499-5f17-193777237881"
+   },
    "also_changed": [
     "d55a13b2-db02-2499-806d-7a0ee2cf4b58"
    ]
@@ -2255,7 +2470,9 @@
    ],
    "note": "potassium 4.2 from an outside lab",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "d5f3244d-1a7f-52ed-8283-116335390f50": "d5f3244d-1a7f-52ed-55c1-d14e58acbbdd"
+   },
    "also_changed": []
   },
   {
@@ -2267,7 +2484,9 @@
    ],
    "note": "potassium 4.86 from an outside lab",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "7ff06bf6-414e-458f-8112-bef8b47fa7f4": "7ff06bf6-414e-458f-603f-945532aa4b04"
+   },
    "also_changed": []
   },
   {
@@ -2279,7 +2498,9 @@
    ],
    "note": "potassium 4.2 from an outside lab",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "a67af5ca-113d-7140-8307-fea3c5c475d8": "a67af5ca-113d-7140-fee5-ca2eab13e979"
+   },
    "also_changed": []
   },
   {
@@ -2291,7 +2512,9 @@
    ],
    "note": "potassium 4.2 from an outside lab",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "5bfdb5e9-e070-6dad-b264-8bfc5dd79c70": "5bfdb5e9-e070-6dad-34d0-5f7a5ed2f116"
+   },
    "also_changed": []
   },
   {
@@ -2303,7 +2526,9 @@
    ],
    "note": "potassium 4.2 from an outside lab",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "fb607826-78fd-9384-93b2-ffa6173112c3": "fb607826-78fd-9384-e58e-ec255171c3e6"
+   },
    "also_changed": []
   },
   {
@@ -2315,7 +2540,9 @@
    ],
    "note": "potassium 4.2 from an outside lab",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "30d2cd4f-277d-74ea-9f55-052b282ff35a": "30d2cd4f-277d-74ea-6b19-09b7f984f3a7"
+   },
    "also_changed": []
   },
   {
@@ -2327,7 +2554,9 @@
    ],
    "note": "potassium 4.2 from an outside lab",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "a6e137be-42a3-e6ed-897e-573318aa2b38": "a6e137be-42a3-e6ed-fa19-f81cafbf211c"
+   },
    "also_changed": []
   },
   {
@@ -2339,7 +2568,9 @@
    ],
    "note": "potassium 4.2 from an outside lab",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "8867097c-f55d-f893-b8f1-7910cc59e7c5": "8867097c-f55d-f893-1952-ab5b1cc82f76"
+   },
    "also_changed": []
   },
   {
@@ -2351,7 +2582,9 @@
    ],
    "note": "potassium 4.41 from an outside lab",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "d69a68de-7b6a-782c-bba5-d55635043141": "d69a68de-7b6a-782c-af75-2a14c1f4ddfe"
+   },
    "also_changed": []
   },
   {
@@ -2363,7 +2596,9 @@
    ],
    "note": "potassium 4.2 from an outside lab",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "e53cc6ed-77cb-09bd-872a-085c3f98cf40": "e53cc6ed-77cb-09bd-27f6-4ebed11ee3d9"
+   },
    "also_changed": []
   },
   {
@@ -2576,7 +2811,9 @@
    ],
    "note": "type 2 active, type 1 refuted",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "d4d52e5e-e178-cd95-b397-1061dfab8f46": "d4d52e5e-e178-cd95-6209-9f1bc08ef7f5"
+   },
    "also_changed": []
   },
   {
@@ -2589,7 +2826,9 @@
    ],
    "note": "type 2 active, type 1 refuted",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "fdcc14bd-cbf3-f03d-8f70-5f656c8b046b": "fdcc14bd-cbf3-f03d-b718-5d560738c677"
+   },
    "also_changed": []
   },
   {
@@ -2602,7 +2841,10 @@
    ],
    "note": "type 2 active, type 1 refuted",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "6558b5aa-3900-230d-acad-956db63e3552": "6558b5aa-3900-230d-f2fe-68c7dc57cd13",
+    "6558b5aa-3900-230d-afd1-776f5a63b58b": "6558b5aa-3900-230d-e288-a4d31e848d7c"
+   },
    "also_changed": [
     "6558b5aa-3900-230d-acad-956db63e3552"
    ]
@@ -2617,7 +2859,10 @@
    ],
    "note": "type 2 active, type 1 refuted",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "54aa337b-2e2a-e61b-bc0c-4c122331f33f": "54aa337b-2e2a-e61b-7222-7b29b5c953e2",
+    "54aa337b-2e2a-e61b-99a5-774620f28b18": "54aa337b-2e2a-e61b-c30a-05505779dcb3"
+   },
    "also_changed": [
     "54aa337b-2e2a-e61b-bc0c-4c122331f33f"
    ]
@@ -2632,7 +2877,10 @@
    ],
    "note": "type 2 active, type 1 refuted",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "a744c4c9-0868-4de5-befd-49efc093319a": "a744c4c9-0868-4de5-f4c5-fdaf148b599a",
+    "a744c4c9-0868-4de5-8ace-2c149783c4c0": "a744c4c9-0868-4de5-8a05-98d31a902976"
+   },
    "also_changed": [
     "a744c4c9-0868-4de5-befd-49efc093319a"
    ]
@@ -2647,7 +2895,9 @@
    ],
    "note": "type 2 active, type 1 refuted",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "0eede710-94e9-a0aa-b03d-e04f6628e673": "0eede710-94e9-a0aa-cdf3-e2e99eb3fe45"
+   },
    "also_changed": []
   },
   {
@@ -2660,7 +2910,9 @@
    ],
    "note": "type 2 active, type 1 refuted",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "b3e43f50-4964-2010-8a5a-3e3eca5a310d": "b3e43f50-4964-2010-dea5-c8174b06d071"
+   },
    "also_changed": []
   },
   {
@@ -2673,7 +2925,9 @@
    ],
    "note": "type 2 active, type 1 refuted",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "88ff6d9e-7e54-c146-9320-3e72bfc9e7d5": "88ff6d9e-7e54-c146-d2f2-776f41c7323d"
+   },
    "also_changed": []
   },
   {
@@ -2686,7 +2940,9 @@
    ],
    "note": "type 2 active, type 1 refuted",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "b83401ba-24f5-8fd1-b642-7eaba9445dbb": "b83401ba-24f5-8fd1-2afb-bd27947bbb5a"
+   },
    "also_changed": []
   },
   {
@@ -2699,7 +2955,10 @@
    ],
    "note": "type 2 active, type 1 refuted",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "3984239d-47d7-6288-969b-1f2b3aac01b9": "3984239d-47d7-6288-12b0-642ef37f9123",
+    "3984239d-47d7-6288-be4f-24c10f7107bf": "3984239d-47d7-6288-91fc-88634c283c86"
+   },
    "also_changed": [
     "3984239d-47d7-6288-969b-1f2b3aac01b9"
    ]
@@ -2713,7 +2972,10 @@
    ],
    "note": "methotrexate 15 mg once every 7 days",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "d7f7cb2d-a0fe-198b-97ac-efea316feacf": "d7f7cb2d-a0fe-198b-14d8-be61736af5f1",
+    "d7f7cb2d-a0fe-198b-ad7c-0d70daef1d01": "d7f7cb2d-a0fe-198b-0d3a-135c13129e1a"
+   },
    "also_changed": [
     "d7f7cb2d-a0fe-198b-97ac-efea316feacf"
    ]
@@ -2727,7 +2989,10 @@
    ],
    "note": "methotrexate 15 mg once every 7 days",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "828e1731-2823-66aa-a5aa-d4f65e94e8da": "828e1731-2823-66aa-22f1-4ec0b1a45dd4",
+    "828e1731-2823-66aa-b9cb-2e2afe8f1276": "828e1731-2823-66aa-5aa0-7226f3474546"
+   },
    "also_changed": [
     "828e1731-2823-66aa-a5aa-d4f65e94e8da"
    ]
@@ -2741,7 +3006,10 @@
    ],
    "note": "methotrexate 15 mg once every 7 days",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "8d8865ba-5cb7-ff28-9042-5fa5954793ea": "8d8865ba-5cb7-ff28-ccd5-56622af32e20",
+    "8d8865ba-5cb7-ff28-840f-662ac8f7c69a": "8d8865ba-5cb7-ff28-7b41-517e7b3168b4"
+   },
    "also_changed": [
     "8d8865ba-5cb7-ff28-9042-5fa5954793ea"
    ]
@@ -2755,7 +3023,10 @@
    ],
    "note": "methotrexate 15 mg once every 7 days",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "81d82915-d30d-15c9-b430-533673295740": "81d82915-d30d-15c9-3dbc-543884f1c06e",
+    "81d82915-d30d-15c9-834f-19532d6c3517": "81d82915-d30d-15c9-60fb-ebb754f3ebea"
+   },
    "also_changed": [
     "81d82915-d30d-15c9-b430-533673295740"
    ]
@@ -2769,7 +3040,10 @@
    ],
    "note": "methotrexate 15 mg once every 7 days",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "adacfb02-93c9-5c83-94cc-1c9836d7e6ef": "adacfb02-93c9-5c83-a427-32b5d743e189",
+    "adacfb02-93c9-5c83-83b7-9e1dca4369ef": "adacfb02-93c9-5c83-04ef-251b84e2d1ca"
+   },
    "also_changed": [
     "adacfb02-93c9-5c83-94cc-1c9836d7e6ef"
    ]
@@ -2783,7 +3057,10 @@
    ],
    "note": "methotrexate 15 mg once every 7 days",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "13515093-8c1a-16be-bba5-66cfc153f6a3": "13515093-8c1a-16be-ab74-88a1ba77d3eb",
+    "13515093-8c1a-16be-989d-512c08009d84": "13515093-8c1a-16be-7650-403fdde78014"
+   },
    "also_changed": [
     "13515093-8c1a-16be-bba5-66cfc153f6a3"
    ]
@@ -2797,7 +3074,10 @@
    ],
    "note": "methotrexate 15 mg once every 7 days",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "e6b1de7f-ee40-47f5-9ca8-6c274f21a707": "e6b1de7f-ee40-47f5-f30f-cc2c809d15d5",
+    "e6b1de7f-ee40-47f5-bc22-1ea6fed59fb6": "e6b1de7f-ee40-47f5-fbe5-a860ea85ce58"
+   },
    "also_changed": [
     "e6b1de7f-ee40-47f5-9ca8-6c274f21a707"
    ]
@@ -2811,7 +3091,10 @@
    ],
    "note": "methotrexate 15 mg once every 7 days",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "54a7893b-e719-d725-a818-d78bf240027d": "54a7893b-e719-d725-851a-7aaa91da0433",
+    "54a7893b-e719-d725-bb5a-6dabf6c9e435": "54a7893b-e719-d725-2b43-71902e6ad9f4"
+   },
    "also_changed": [
     "54a7893b-e719-d725-a818-d78bf240027d"
    ]
@@ -2825,7 +3108,10 @@
    ],
    "note": "methotrexate 15 mg once every 7 days",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "c261bc71-87a4-ab8f-8e7c-8df522b306e8": "c261bc71-87a4-ab8f-76e2-48aa5128b250",
+    "c261bc71-87a4-ab8f-a32b-516f9aa93519": "c261bc71-87a4-ab8f-8def-3c33b1b1f8ef"
+   },
    "also_changed": [
     "c261bc71-87a4-ab8f-8e7c-8df522b306e8"
    ]
@@ -2839,7 +3125,10 @@
    ],
    "note": "methotrexate 15 mg once every 7 days",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "c46d9dfc-62f4-9286-b50b-48827a878c89": "c46d9dfc-62f4-9286-c618-b2888541963b",
+    "c46d9dfc-62f4-9286-8fb7-78845f4dfc61": "c46d9dfc-62f4-9286-c327-aaa4e5d25635"
+   },
    "also_changed": [
     "c46d9dfc-62f4-9286-b50b-48827a878c89"
    ]

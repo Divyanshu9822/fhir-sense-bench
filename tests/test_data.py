@@ -216,3 +216,10 @@ def test_nobody_gets_two_changes_in_the_second_sealed_set():
     key = json.loads((ROOT / "data" / "sealed-2" / "answer-key.json").read_text())
     patients = Counter(change["patient"] for change in key["changes"])
     assert max(patients.values()) == 1
+
+
+def test_added_orders_name_the_record_they_copy(changes, clean, changed):
+    copies = {new: old for change in changes for new, old in change["copies"].items()}
+    for record_id, record in changed.items():
+        if record["resourceType"] == "MedicationRequest" and record_id not in clean:
+            assert record_id in copies

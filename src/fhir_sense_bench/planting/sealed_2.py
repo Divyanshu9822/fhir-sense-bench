@@ -4,6 +4,7 @@ import itertools
 import re
 from collections.abc import Callable
 from copy import deepcopy
+from dataclasses import replace
 from datetime import datetime, timedelta
 from random import Random
 
@@ -79,9 +80,12 @@ def second_sealed_plan(charts: list[Chart]) -> list[PlannedChange]:
     def planned(
         kind: str, group: str, plant: Callable[..., Change | None], *options
     ) -> PlannedChange:
-        return PlannedChange(
-            kind, group, _once(lambda chart, rng: plant(models, chart, rng, *options))
-        )
+        def planter(chart: Chart, rng: Random) -> Change | None:
+            models.copies = {}
+            change = plant(models, chart, rng, *options)
+            return change and replace(change, copies=models.copies)
+
+        return PlannedChange(kind, group, _once(planter))
 
     return [
         planned("two-diabetes-types", "error", _two_diabetes_types, False),
@@ -113,6 +117,7 @@ class _Models:
     """Existing records to copy, so that added ones have the same shape as the others."""
 
     def __init__(self, charts: list[Chart]):
+        self.copies: dict[str, str] = {}
         everything = [record for chart in charts for record in chart.records]
         self._by_type = {
             "Condition": _first(everything, "Condition", "encounter"),
@@ -126,8 +131,10 @@ class _Models:
         self, chart: Chart, rng: Random, kind: str, name: tuple, visit: Record | None
     ) -> Record:
         own = next((r for r in chart.of(kind) if self._same_shape(r)), None)
-        record = deepcopy(own or self._by_type[kind])
+        model = own or self._by_type[kind]
+        record = deepcopy(model)
         record["id"] = new_id(chart.patient["id"], rng)
+        self.copies[record["id"]] = self.copies.get(model["id"], model["id"])
         record["subject"] = {"reference": reference(chart.patient)}
         record.pop("encounter", None)
         if visit:
