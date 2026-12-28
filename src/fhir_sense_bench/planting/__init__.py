@@ -6,12 +6,15 @@ from fhir_sense_bench.planting import (
     medications,
     problems,
 )
+from fhir_sense_bench.planting.follow_up import FOLLOW_UP_PLAN
 from fhir_sense_bench.planting.registry import ERRORS, TRAPS, Change, PlannedChange, Planter
 from fhir_sense_bench.planting.sealed import SEALED_PLAN
 
+PLANS = {"sealed": SEALED_PLAN, "follow-up": FOLLOW_UP_PLAN}
+
 __all__ = [
     "ERRORS",
-    "SEALED_PLAN",
+    "PLANS",
     "TRAPS",
     "Change",
     "PlannedChange",

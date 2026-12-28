@@ -61,8 +61,23 @@ def load_spec(folder: Path) -> Spec:
     return spec
 
 
-def load_sealed_spec(folder: Path) -> Spec:
-    """The sealed file keeps each trap beside its error and holds the planting steps too."""
+def load_all_specs(folder: Path) -> dict[str, Spec]:
+    """The kinds of mistakes in each data set. Sets not named here hold the open kinds."""
+    sealed, added = (load_planted_spec(folder / name) for name in ("sealed", "follow-up"))
+    return {"open": load_spec(folder), "sealed": sealed, "follow-up": _join(sealed, added)}
+
+
+def _join(first: Spec, second: Spec) -> Spec:
+    return Spec(
+        first.families | second.families,
+        first.sources | second.sources,
+        first.error_types | second.error_types,
+        first.traps | second.traps,
+    )
+
+
+def load_planted_spec(folder: Path) -> Spec:
+    """These files keep each trap beside its error and hold the planting steps too."""
     content = _read(folder / "error_types.yaml")
     items = content["error_types"]
     traps = [(item["id"], item.pop("trap")) for item in items]

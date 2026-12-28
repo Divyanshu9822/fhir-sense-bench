@@ -7,11 +7,11 @@ from fhir_sense_bench.build import open_plan, plant_all
 from fhir_sense_bench.dataset import write_key, write_records
 from fhir_sense_bench.docs import render_error_types, render_traps
 from fhir_sense_bench.findings import write_findings
-from fhir_sense_bench.planting import SEALED_PLAN
+from fhir_sense_bench.planting import PLANS
 from fhir_sense_bench.population import choose_patients, load_population
 from fhir_sense_bench.report import load_results, render_results
 from fhir_sense_bench.runners import cumulus, fhir_sense, hl7_validator
-from fhir_sense_bench.spec import SpecError, load_sealed_spec, load_spec
+from fhir_sense_bench.spec import SpecError, load_all_specs
 
 COPIES = ("clean", "changed")
 
@@ -26,16 +26,15 @@ def main() -> int:
 
 
 def _run(args: argparse.Namespace) -> int:
+    name = args.name or args.tool
     for copy in COPIES:
-        data, work = args.data / copy, args.work / args.data.name / args.tool / copy
+        data, work = args.data / copy, args.work / args.data.name / name / copy
         if args.tool == "hl7-validator":
             found = hl7_validator.run(data, work, args.program, args.workers, args.heap)
         else:
             runner = {"cumulus": cumulus, "fhir-sense": fhir_sense}[args.tool]
             found = runner.run(data, work, args.program)
-        count = write_findings(
-            found, args.results / args.data.name / args.tool / f"{copy}.jsonl.gz"
-        )
+        count = write_findings(found, args.results / args.data.name / name / f"{copy}.jsonl.gz")
         print(f"{args.tool}, {copy} copy: {count} findings.", flush=True)
     return 0
 
@@ -46,7 +45,7 @@ def _build(args: argparse.Namespace) -> int:
         load_population(args.synthea), args.patients, args.per_group, args.max_results, rng
     )
     write_records(charts, args.out / "clean")
-    changes = plant_all(SEALED_PLAN if args.sealed else open_plan(), charts, args.per_type, rng)
+    changes = plant_all(PLANS[args.plan] if args.plan else open_plan(), charts, args.per_type, rng)
     total = write_records(charts, args.out / "changed")
     write_key(changes, total, args.out)
     print(f"{len(charts)} patients, {total} records, {len(changes)} planted changes.")
@@ -55,12 +54,12 @@ def _build(args: argparse.Namespace) -> int:
 
 def _check_spec(args: argparse.Namespace) -> int:
     try:
-        spec = load_spec(args.spec)
-        sealed = load_sealed_spec(args.spec / "sealed")
+        specs = load_all_specs(args.spec)
     except SpecError as error:
         print(f"Spec problem: {error}", file=sys.stderr)
         return 1
 
+    spec = specs["open"]
     pages = {
         args.docs / "error-types.md": render_error_types(spec),
         args.docs / "traps.md": render_traps(spec),
@@ -68,7 +67,7 @@ def _check_spec(args: argparse.Namespace) -> int:
     for split in sorted(path.name for path in args.results.iterdir()):
         results = load_results(split, args.tools, args.results, args.data_sets)
         pages[args.docs / f"results-{split}.md"] = render_results(
-            split, sealed if split == "sealed" else spec, results
+            split, specs.get(split, spec), results
         )
     if args.command == "docs":
         for path, content in pages.items():
@@ -97,7 +96,7 @@ def _parser() -> argparse.ArgumentParser:
     build.add_argument("synthea", type=Path, help="folder with Synthea bulk NDJSON files")
     build.add_argument("out", type=Path)
     build.add_argument("--seed", type=int, required=True)
-    build.add_argument("--sealed", action="store_true", help="plant the sealed types")
+    build.add_argument("--plan", choices=PLANS, help="plant these kinds instead of the open ones")
     build.add_argument("--per-type", type=int, default=10)
     build.add_argument("--patients", type=int, default=150)
     build.add_argument("--per-group", type=int, default=32)
@@ -106,6 +105,7 @@ def _parser() -> argparse.ArgumentParser:
     run.add_argument("tool", choices=["hl7-validator", "cumulus", "fhir-sense"])
     run.add_argument("data", type=Path)
     run.add_argument("--program", type=Path, required=True, help="path to the jar or command")
+    run.add_argument("--name", help="folder for the results, if not the tool")
     run.add_argument("--work", type=Path, default=Path("work"))
     run.add_argument("--workers", type=int, default=3)
     run.add_argument("--heap", default="2500m", help="memory for each validator process")

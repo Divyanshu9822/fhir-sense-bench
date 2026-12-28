@@ -8,13 +8,13 @@ import pytest
 
 from fhir_sense_bench.dataset import read_records
 from fhir_sense_bench.fhir import code_of, moment, text_of, value_of
-from fhir_sense_bench.spec import load_sealed_spec, load_spec
+from fhir_sense_bench.spec import load_all_specs, load_spec
 
 ROOT = Path(__file__).parents[1]
 WEIGHT_PERCENTILES = {"77606-2", "59576-9"}
 
 
-@pytest.fixture(scope="module", params=["dev", "test", "sealed"])
+@pytest.fixture(scope="module", params=["dev", "test", "sealed", "test-2", "follow-up"])
 def folder(request):
     return ROOT / "data" / request.param
 
@@ -43,8 +43,8 @@ def planted(changes, changed):
 
 
 def test_every_type_is_planted_ten_times(changes, folder):
-    sealed = folder.name == "sealed"
-    spec = load_sealed_spec(ROOT / "spec" / "sealed") if sealed else load_spec(ROOT / "spec")
+    specs = load_all_specs(ROOT / "spec")
+    spec = specs.get(folder.name, specs["open"])
     planted = Counter((c["group"], c["kind"]) for c in changes if c["group"] != "ordinary")
     expected = [("error", kind) for kind in spec.error_types]
     expected += [("trap", kind) for kind in spec.traps]
@@ -184,3 +184,13 @@ def test_sealed_parts_and_totals(changes, changed):
 def test_sealed_child_weights(changes, changed):
     for weights in _only(changes, changed, "child-weight-carried-forward", "error"):
         assert len({value_of(weight) for weight in weights}) == 1
+
+
+def test_units_wrong_throughout(changes, clean, changed):
+    for group, factor in (("error", 1), ("trap", 10)):
+        for results in _only(changes, changed, "unit-wrong-throughout", group):
+            assert len(results) >= 4
+            for result in results:
+                before = clean[result["id"]]
+                assert value_of(result) == pytest.approx(value_of(before) * factor, rel=0.01)
+                assert result["valueQuantity"]["code"] != before["valueQuantity"]["code"]

@@ -1,0 +1,48 @@
+version: 1
+
+# Added after fhir-sense 0.1.0 missed these on a vendor test system. Not a blind test.
+sources:
+  lab-exchange-2011:
+    title: Semantic interoperability of laboratory data exchanged using LOINC codes
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3243154
+  n3c-units-2022:
+    title: Harmonizing units and values in a nationally pooled EHR dataset
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9196692
+
+families:
+  codes: Codes and their text
+  units: Units and scale
+  history: The patient's own history
+  contradictions: Contradictions between facts
+  identity-timing: Duplicates and timing
+
+error_types:
+  - id: unit-wrong-throughout
+    family: units
+    title: Every result of a test has the same wrong scale
+    example: All six calcium results of a patient are about 9.4 g/dL instead of mg/dL.
+    severity: high
+    needs: patient
+    source: n3c-units-2022
+    plant: >-
+      Pick a "[Mass/volume]" lab test with at least four results in the same unit, mg/dL or g/dL.
+      Swap one unit for the other in every result and keep the numbers.
+    trap:
+      title: Every result of a test in another correct unit
+      example: All six calcium results are about 94 mg/L.
+      plant: Pick the same way. Convert every result to mg/L or g/L.
+
+  - id: mass-unit-on-moles-test
+    family: units
+    title: Unit of mass on a test measured in moles
+    example: Sodium 140 g/dL.
+    severity: high
+    needs: code-table
+    source: lab-exchange-2011
+    plant: >-
+      Pick a "[Moles/volume]" lab result in mmol/L. Change the unit to mg/dL or g/dL and keep
+      the number.
+    trap:
+      title: Sodium, potassium or chloride in milliequivalents
+      example: Sodium 140 meq/L, which equals 140 mmol/L.
+      plant: Pick such a result in mmol/L and change the unit to meq/L.
