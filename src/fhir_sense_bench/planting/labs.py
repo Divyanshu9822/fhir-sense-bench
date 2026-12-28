@@ -27,7 +27,7 @@ GLUCOSE_CODES = {"2345-7", "2339-0"}
 
 @error("unit-missing")
 def unit_missing(chart: Chart, rng: Random) -> Change | None:
-    lab = _pick(chart, rng)
+    lab = pick_lab(chart, rng)
     if not lab:
         return None
     for name in ("unit", "code", "system"):
@@ -37,19 +37,19 @@ def unit_missing(chart: Chart, rng: Random) -> Change | None:
 
 @error("unit-wrong-kind")
 def unit_wrong_kind(chart: Chart, rng: Random) -> Change | None:
-    lab = _pick(chart, rng, units={"mg/dL"}, name_part="[Mass/volume]")
+    lab = pick_lab(chart, rng, units={"mg/dL"}, name_part="[Mass/volume]")
     return lab and _relabel(lab, "mmol/L")
 
 
 @error("unit-wrong-scale")
 def unit_wrong_scale(chart: Chart, rng: Random) -> Change | None:
-    lab = _pick(chart, rng, units={"mg/dL", "g/dL"}, name_part="[Mass/volume]")
+    lab = pick_lab(chart, rng, units={"mg/dL", "g/dL"}, name_part="[Mass/volume]")
     return lab and _relabel(lab, "g/dL" if lab["valueQuantity"]["code"] == "mg/dL" else "mg/dL")
 
 
 def _tenfold(factor: float) -> Planter:
     def plant(chart: Chart, rng: Random) -> Change | None:
-        lab = _pick(chart, rng, codes=TIGHTLY_CONTROLLED, at_least=4)
+        lab = pick_lab(chart, rng, codes=TIGHTLY_CONTROLLED, at_least=4)
         return lab and _set_value(lab, value_of(lab) * factor)
 
     return plant
@@ -61,19 +61,19 @@ error("lab-tenfold-low")(_tenfold(0.1))
 
 @trap("severe-but-real-lab")
 def severe_lab(chart: Chart, rng: Random) -> Change | None:
-    lab = _pick(chart, rng, codes=SEVERE_RESULTS)
+    lab = pick_lab(chart, rng, codes=SEVERE_RESULTS)
     return lab and _set_value(lab, SEVERE_RESULTS[code_of(lab)])
 
 
 @trap("acute-tenfold-rise")
 def acute_rise(chart: Chart, rng: Random) -> Change | None:
-    lab = _pick(chart, rng, codes={"1742-6", "1920-8"})
+    lab = pick_lab(chart, rng, codes={"1742-6", "1920-8"})
     return lab and _set_value(lab, rng.choice([900, 1600, 2400]))
 
 
 @trap("lab-short-name")
 def lab_short_name(chart: Chart, rng: Random) -> Change | None:
-    lab = _pick(chart, rng, codes=LAB_SHORT_NAMES)
+    lab = pick_lab(chart, rng, codes=LAB_SHORT_NAMES)
     if not lab:
         return None
     before = text_of(lab)
@@ -83,7 +83,7 @@ def lab_short_name(chart: Chart, rng: Random) -> Change | None:
 
 @trap("glucose-by-moles")
 def glucose_by_moles(chart: Chart, rng: Random) -> Change | None:
-    lab = _pick(chart, rng, codes=GLUCOSE_CODES)
+    lab = pick_lab(chart, rng, codes=GLUCOSE_CODES)
     if not lab:
         return None
     before = value_of(lab)
@@ -94,7 +94,7 @@ def glucose_by_moles(chart: Chart, rng: Random) -> Change | None:
 
 @trap("hemoglobin-per-litre")
 def hemoglobin_per_litre(chart: Chart, rng: Random) -> Change | None:
-    lab = _pick(chart, rng, codes={"718-7"})
+    lab = pick_lab(chart, rng, codes={"718-7"})
     if not lab:
         return None
     before = value_of(lab)
@@ -104,7 +104,7 @@ def hemoglobin_per_litre(chart: Chart, rng: Random) -> Change | None:
 
 @trap("unitless-test")
 def unitless_test(chart: Chart, rng: Random) -> Change | None:
-    model = _pick(chart, rng)
+    model = pick_lab(chart, rng)
     if not model:
         return None
     inr = chart.add_copy(model, rng)
@@ -115,7 +115,7 @@ def unitless_test(chart: Chart, rng: Random) -> Change | None:
     return Change((inr["id"],), "INR 1.1 added", copies={inr["id"]: model["id"]})
 
 
-def _pick(
+def pick_lab(
     chart: Chart,
     rng: Random,
     codes: Collection[str] | None = None,

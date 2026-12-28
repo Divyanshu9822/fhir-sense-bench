@@ -10,6 +10,21 @@ from fhir_sense_bench.tools import Tool, load_tool
 
 NOTICE = "<!-- Generated from results/ by `fhir-sense-bench docs`. -->"
 
+NOTES = {
+    "dev": [
+        "The author could see this data while writing fhir-sense, so its scores here show what it",
+        "covers, not how good it is. The other two tools had no such advantage.",
+    ],
+    "test": [
+        "New patients with the same kinds of mistakes as the dev data. They were generated after",
+        "the rules of fhir-sense 0.1.0 were finished, and no rule was changed after seeing them.",
+    ],
+    "sealed": [
+        "Eight kinds of mistakes that the author of fhir-sense had not read until its rules were",
+        "finished. They are described in [the sealed file](../spec/sealed/error_types.yaml).",
+    ],
+}
+
 
 @dataclass(frozen=True)
 class Result:
@@ -40,7 +55,8 @@ def render_results(split: str, spec: Spec, results: list[Result]) -> str:
         "**Found** means the tool reported the planted problem and named it correctly.",
         "**Noticed** means it complained about the record for another reason.",
         "",
-        *_split_note(split),
+        *NOTES[split],
+        "",
         "## By severity",
         "",
         *_table(
@@ -76,16 +92,6 @@ def render_results(split: str, spec: Spec, results: list[Result]) -> str:
             "",
         ]
     return "\n".join(lines)
-
-
-def _split_note(split: str) -> list[str]:
-    if split != "dev":
-        return []
-    return [
-        "The author could see this data while writing fhir-sense, so its scores here show what it",
-        "covers, not how good it is. The other two tools had no such advantage.",
-        "",
-    ]
 
 
 def _false_alarms(spec: Spec, results: list[Result], names: list[str]) -> list[str]:

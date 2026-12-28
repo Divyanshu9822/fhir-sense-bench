@@ -77,6 +77,9 @@ class Chart:
         self.records.append(copy)
         return copy
 
+    def new_id(self, rng: Random) -> str:
+        return new_id(self.patient["id"], rng)
+
     def age_at(self, timestamp: str) -> float:
         return (moment(timestamp).date() - birth_date(self.patient)).days / 365.25
 

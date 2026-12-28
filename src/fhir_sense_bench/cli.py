@@ -3,14 +3,15 @@ import sys
 from pathlib import Path
 from random import Random
 
-from fhir_sense_bench.build import plant_all
+from fhir_sense_bench.build import open_plan, plant_all
 from fhir_sense_bench.dataset import write_key, write_records
 from fhir_sense_bench.docs import render_error_types, render_traps
 from fhir_sense_bench.findings import write_findings
+from fhir_sense_bench.planting import SEALED_PLAN
 from fhir_sense_bench.population import choose_patients, load_population
 from fhir_sense_bench.report import load_results, render_results
 from fhir_sense_bench.runners import cumulus, fhir_sense, hl7_validator
-from fhir_sense_bench.spec import SpecError, load_spec
+from fhir_sense_bench.spec import SpecError, load_sealed_spec, load_spec
 
 COPIES = ("clean", "changed")
 
@@ -26,7 +27,7 @@ def main() -> int:
 
 def _run(args: argparse.Namespace) -> int:
     for copy in COPIES:
-        data, work = args.data / copy, args.work / args.tool / copy
+        data, work = args.data / copy, args.work / args.data.name / args.tool / copy
         if args.tool == "hl7-validator":
             found = hl7_validator.run(data, work, args.program, args.workers, args.heap)
         else:
@@ -45,7 +46,7 @@ def _build(args: argparse.Namespace) -> int:
         load_population(args.synthea), args.patients, args.per_group, args.max_results, rng
     )
     write_records(charts, args.out / "clean")
-    changes = plant_all(charts, args.per_type, rng)
+    changes = plant_all(SEALED_PLAN if args.sealed else open_plan(), charts, args.per_type, rng)
     total = write_records(charts, args.out / "changed")
     write_key(changes, total, args.out)
     print(f"{len(charts)} patients, {total} records, {len(changes)} planted changes.")
@@ -55,6 +56,7 @@ def _build(args: argparse.Namespace) -> int:
 def _check_spec(args: argparse.Namespace) -> int:
     try:
         spec = load_spec(args.spec)
+        sealed = load_sealed_spec(args.spec / "sealed")
     except SpecError as error:
         print(f"Spec problem: {error}", file=sys.stderr)
         return 1
@@ -65,7 +67,9 @@ def _check_spec(args: argparse.Namespace) -> int:
     }
     for split in sorted(path.name for path in args.results.iterdir()):
         results = load_results(split, args.tools, args.results, args.data_sets)
-        pages[args.docs / f"results-{split}.md"] = render_results(split, spec, results)
+        pages[args.docs / f"results-{split}.md"] = render_results(
+            split, sealed if split == "sealed" else spec, results
+        )
     if args.command == "docs":
         for path, content in pages.items():
             path.write_text(content, encoding="utf-8")
@@ -93,6 +97,7 @@ def _parser() -> argparse.ArgumentParser:
     build.add_argument("synthea", type=Path, help="folder with Synthea bulk NDJSON files")
     build.add_argument("out", type=Path)
     build.add_argument("--seed", type=int, required=True)
+    build.add_argument("--sealed", action="store_true", help="plant the sealed types")
     build.add_argument("--per-type", type=int, default=10)
     build.add_argument("--patients", type=int, default=150)
     build.add_argument("--per-group", type=int, default=32)

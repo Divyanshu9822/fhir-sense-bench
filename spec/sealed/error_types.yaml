@@ -1,0 +1,214 @@
+version: 1
+
+# PMC articles were read as full text through the Europe PMC service; the urls are the matching PMC pages.
+sources:
+  hypertension-ehr-2024:
+    title: "Using electronic health record data for chronic disease surveillance: the example of hypertension"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11805500
+  lab2clean-2024:
+    title: "lab2clean: automated cleaning of retrospective clinical laboratory results data"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11370074
+  wrong-blood-2017:
+    title: "Educational case: wrong blood in tube"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5560506
+  pcornet-growth-2022:
+    title: Cleaning of anthropometric data from PCORnet electronic health records
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9629892
+  oig-stroke-2020:
+    title: HHS OIG report A-07-17-01176, incorrect acute stroke diagnosis codes
+    url: https://www.oig.hhs.gov/documents/audit/8837/A-07-17-01176-Complete%20Report.pdf
+  ncpdp-liquid-dosing-2021:
+    title: NCPDP recommendations for standardizing dosing in metric units (mL) for oral liquid medications
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7970405
+  hospital-spells-2019:
+    title: Transfer coding and overlapping episodes in Welsh hospital inpatient data
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6884917
+
+families:
+  codes: Codes and their text
+  units: Units and scale
+  history: The patient's own history
+  contradictions: Contradictions between facts
+  identity-timing: Duplicates and timing
+
+error_types:
+  - id: final-without-result
+    family: codes
+    title: Result marked final but its text says the value is still to come
+    example: Potassium, status final, value "Result to follow".
+    severity: medium
+    needs: record
+    source: lab2clean-2024
+    plant: |
+      1. Pick a laboratory Observation with status "final" and a valueQuantity (for example LOINC 2823-3).
+      2. Delete valueQuantity, and interpretation and referenceRange if present.
+      3. Set valueString to one of "Result to follow", "Pending", "Awaiting result".
+      4. Keep status "final", the code, the dates and the id. Do not add dataAbsentReason.
+      5. Skip Observations that another planted error already uses.
+    trap:
+      title: Unfinished result that says so in its status
+      example: Potassium, status registered, value "Result to follow".
+      plant: |
+        Do steps 1 to 3 on a different Observation, then set status to "registered" and remove issued.
+
+  - id: old-stroke-coded-as-new
+    family: codes
+    title: Past stroke recorded with the new-stroke code at a routine visit
+    example: Stroke treated in hospital in 2012, coded as a new stroke at a 2015 office check-up.
+    severity: high
+    needs: patient
+    source: oig-stroke-2020
+    plant: |
+      1. Pick a patient with a Condition SNOMED CT 230690007 (Cerebrovascular accident) linked to an
+         emergency or inpatient Encounter. If none exists, add that Condition to an existing one.
+      2. Find a routine ambulatory Encounter (class AMB, a check-up or follow-up) at least 12 months later,
+         with no emergency or inpatient Encounter within 60 days on either side.
+      3. Add a second Condition with a new id: code 230690007 with its normal display and text,
+         verificationStatus confirmed, clinicalStatus active, encounter set to the routine visit,
+         onsetDateTime and recordedDate set to that visit's start.
+      4. Set the first Condition to clinicalStatus resolved with an abatementDateTime 30 days after onset,
+         so that the two are not duplicate active problems.
+      The correct entry would have been 275526006 (History of cerebrovascular accident).
+    trap:
+      title: A real second stroke
+      example: Stroke in 2012 and another in 2015, each with its own hospital stay.
+      plant: |
+        Do steps 1, 3 and 4 on another patient, but link the second Condition to an emergency or inpatient
+        Encounter that starts on the same day as its onset. Add such an Encounter if none exists.
+
+  - id: teaspoons-for-millilitres
+    family: units
+    title: Liquid medicine dose in teaspoons where millilitres were meant
+    example: A 12 kg child is prescribed 3.5 teaspoons of amoxicillin 80 mg/mL instead of 3.5 mL.
+    severity: high
+    needs: code-table
+    source: ncpdp-liquid-dosing-2021
+    plant: |
+      1. Pick a child aged 1 to 5 with a body weight (LOINC 29463-7) from the last 6 months.
+      2. Use an existing MedicationRequest or add one: RxNorm 308189
+         (amoxicillin 80 MG/ML Oral Suspension), authoredOn within that period, status and encounter
+         taken from the chosen visit.
+      3. Work out the right volume: weight in kg x 22.5 mg / 80 mg per mL, rounded to 0.5 mL.
+      4. In dosageInstruction[0].doseAndRate[0].doseQuantity put that same number with unit "teaspoon",
+         system http://unitsofmeasure.org, code "[tsp_us]". Set timing to twice a day.
+      5. Set dosageInstruction[0].text to match the field, for example "Give 3.5 teaspoons twice a day",
+         so that text and field agree. The dose is now about five times too large for the child's weight.
+    trap:
+      title: Teaspoon dose that is right for the child
+      example: A 17 kg child is prescribed 1 teaspoon, which is the correct 5 mL.
+      plant: |
+        Pick another child weighing 16 to 20 kg. Do step 2, then set the dose to 1 with unit "teaspoon",
+        code "[tsp_us]", twice a day, and the text "Give 1 teaspoon twice a day" (about 400 mg a dose).
+
+  - id: blood-group-changed
+    family: history
+    title: Blood group differs from the patient's earlier result
+    example: A positive in March, O positive in September, with no transplant.
+    severity: high
+    needs: patient
+    source: wrong-blood-2017
+    plant: |
+      1. Pick a patient with two Encounters at least 3 months apart and no stem cell or bone marrow transplant.
+      2. Add a final laboratory Observation to each: LOINC 882-1 (ABO and Rh group [Type] in Blood),
+         effectiveDateTime and issued inside the Encounter.
+      3. Give the earlier one valueCodeableConcept SNOMED CT 278149003 (Blood group A Rh(D) positive).
+      4. Give the later one SNOMED CT 278147001 (Blood group O Rh(D) positive).
+      5. Make code, display and text agree in each. Add no note about the difference.
+      6. Also give a similar number of clean patients two matching blood group results, so that the test
+         being present is not a clue.
+    trap:
+      title: Blood group changed by a stem cell transplant
+      example: A positive, then a transplant, then O positive a year later.
+      plant: |
+        Do steps 1 to 5 on another patient with the results at least 12 months apart, and add a completed
+        Procedure SNOMED CT 23719005 (Transplantation of bone marrow) at least 6 months before the later result.
+
+  - id: child-weight-carried-forward
+    family: history
+    title: Child's weight copied from an earlier visit instead of measured
+    example: Exactly 8.7 kg at 6, 9, 12 and 15 months.
+    severity: medium
+    needs: patient
+    source: pcornet-growth-2022
+    plant: |
+      1. Pick a child with at least four body weights (LOINC 29463-7) at separate visits before age 3,
+         spanning at least 9 months, where the real weights rise by at least 1 kg.
+      2. Copy the first valueQuantity.value, with every decimal, into the next three weights.
+      3. Keep the ids, dates, encounters and units, and leave the heights as they are.
+      4. At the changed visits, recalculate BMI (LOINC 39156-5) from the copied weight, and remove any
+         weight-for-length or BMI percentile Observation, so that no other error is created.
+    trap:
+      title: Steady weight in an adult, or a child weighed twice in one week
+      example: An adult at 72.0 kg on four yearly visits.
+      plant: |
+        Pick an adult with four yearly weights within 2 kg of each other. Set all four to the same value
+        rounded to a whole kilogram and recalculate BMI. For the child version, add one repeat weight
+        3 days after a visit, in a new follow-up Encounter, with the same value.
+
+  - id: diastolic-above-systolic
+    family: contradictions
+    title: Lower blood pressure number is higher than the upper one
+    example: Systolic 78, diastolic 124.
+    severity: high
+    needs: record
+    source: hypertension-ehr-2024
+    plant: |
+      1. Pick a blood pressure Observation (LOINC 85354-9) with components 8480-6 (systolic) and
+         8462-4 (diastolic), where systolic is at least 20 mmHg above diastolic.
+      2. Swap the two valueQuantity.value numbers. Keep the codes, text and units in place.
+      3. Remove interpretation if present. Update any DiagnosticReport text that repeats the numbers.
+    trap:
+      title: Components listed in the other order
+      example: Diastolic 78 listed first, systolic 124 second.
+      plant: |
+        On another blood pressure Observation, reverse the order of the component array so that 8462-4 comes
+        first. Each number stays with its own code.
+
+  - id: part-larger-than-total
+    family: contradictions
+    title: One part of a lab panel is larger than its total
+    example: Total cholesterol 162 mg/dL and HDL cholesterol 181 mg/dL from the same sample.
+    severity: medium
+    needs: patient
+    source: lab2clean-2024
+    plant: |
+      Use either pair, in equal numbers.
+      Cholesterol:
+      1. Pick a lipid panel with LOINC 2093-3 (total) and 2085-9 (HDL) at the same effectiveDateTime, both in
+         mg/dL, with a total between 120 and 170.
+      2. Set HDL to the total plus 10 to 20. Leave the other results unchanged.
+      Bilirubin:
+      1. Pick a visit with a laboratory panel. Add final Observations LOINC 1975-2 (total) and
+         1968-7 (direct) with the same effectiveDateTime, encounter and unit mg/dL.
+      2. Set total to 0.8 and direct to 1.3.
+      3. Give a similar number of clean patients a normal pair, such as 0.8 and 0.2.
+    trap:
+      title: Part and total from different days
+      example: Direct bilirubin 2.4 during hepatitis, total bilirubin 0.9 two months later.
+      plant: |
+        On another patient add total 3.6 and direct 2.4 at one visit, then total 0.9 and direct 0.2 at a visit
+        at least 60 days later. Each pair is sound; only a comparison across dates looks wrong.
+
+  - id: overlapping-hospital-stays
+    family: identity-timing
+    title: Patient admitted to two hospitals at the same time
+    example: In hospital A from 3 to 12 May and in hospital B from 6 to 15 May.
+    severity: medium
+    needs: patient
+    source: hospital-spells-2019
+    plant: |
+      1. Pick a patient with an inpatient Encounter (class IMP, status finished). Extend its period.end so that
+         the stay lasts at least 6 days, if needed, without touching a later Encounter.
+      2. Add a second finished Encounter, class IMP, with a new id, a different serviceProvider and
+         location, and a different reason.
+      3. Start it at least 2 days after the first stay starts and at least 2 days before it ends. End it at least
+         2 days after the first stay ends.
+      4. Leave partOf empty and add no transfer details in hospitalization.
+      5. Add one Condition linked to the second Encounter, with onset on its first day.
+    trap:
+      title: Transfer from one hospital to another
+      example: Leaves hospital A at 14:00 on 8 May and enters hospital B at 15:30.
+      plant: |
+        Do steps 1, 2 and 5 on another patient, but start the second stay 1 to 3 hours after the first one ends
+        on the same day. Set hospitalization.dischargeDisposition on the first stay to "other-hcf" and
+        hospitalization.admitSource on the second to "hosp-trans".

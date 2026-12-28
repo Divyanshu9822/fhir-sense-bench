@@ -61,6 +61,23 @@ def load_spec(folder: Path) -> Spec:
     return spec
 
 
+def load_sealed_spec(folder: Path) -> Spec:
+    """The sealed file keeps each trap beside its error and holds the planting steps too."""
+    content = _read(folder / "error_types.yaml")
+    items = content["error_types"]
+    traps = [(item["id"], item.pop("trap")) for item in items]
+    for item in items:
+        del item["plant"]
+    spec = Spec(
+        families=content["families"],
+        sources={key: Source(id=key, **value) for key, value in content["sources"].items()},
+        error_types=_index(ErrorType(**item) for item in items),
+        traps=_index(Trap(name, (name,), t["title"], t["example"]) for name, t in traps),
+    )
+    _check_references(spec)
+    return spec
+
+
 def _read(path: Path) -> dict[str, Any]:
     return yaml.safe_load(path.read_text(encoding="utf-8"))
 

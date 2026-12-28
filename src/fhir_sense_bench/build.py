@@ -3,7 +3,7 @@ from dataclasses import dataclass
 from random import Random
 
 from fhir_sense_bench.chart import Chart
-from fhir_sense_bench.planting import ERRORS, TRAPS, Change, Planter
+from fhir_sense_bench.planting import ERRORS, TRAPS, Change, PlannedChange
 
 # These need a chart nobody else has changed, or facts that few patients have.
 FIRST = (
@@ -29,13 +29,6 @@ class NotEnoughPatients(RuntimeError):
 
 
 @dataclass(frozen=True)
-class PlannedChange:
-    kind: str
-    group: str
-    planter: Planter
-
-
-@dataclass(frozen=True)
 class PlantedChange:
     kind: str
     group: str
@@ -43,11 +36,17 @@ class PlantedChange:
     change: Change
 
 
-def plant_all(charts: list[Chart], per_type: int, rng: Random) -> list[PlantedChange]:
-    return [planted for planned in _plan() for planted in _plant(planned, charts, per_type, rng)]
+def plant_all(
+    plan: list[PlannedChange], charts: list[Chart], per_type: int, rng: Random
+) -> list[PlantedChange]:
+    return [
+        planted
+        for planned in plan
+        for planted in _plant(planned, charts, round(per_type * planned.share), rng)
+    ]
 
 
-def _plan() -> list[PlannedChange]:
+def open_plan() -> list[PlannedChange]:
     planned = [
         *(PlannedChange(kind, "error", planter) for kind, planter in ERRORS.items()),
         *(PlannedChange(kind, "trap", planter) for kind, planter in TRAPS.items()),

@@ -16,6 +16,15 @@ class Change:
 
 Planter = Callable[[Chart, Random], Change | None]
 
+
+@dataclass(frozen=True)
+class PlannedChange:
+    kind: str
+    group: str
+    planter: Planter
+    share: float = 1
+
+
 ERRORS: dict[str, Planter] = {}
 TRAPS: dict[str, Planter] = {}
 
