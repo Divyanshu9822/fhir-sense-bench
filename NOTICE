@@ -1,0 +1,36 @@
+fhir-sense-bench
+Copyright 2026 Divyanshu Prasad
+
+The code is under the Apache License 2.0. The material below belongs to others and
+keeps its own terms. None of its owners has reviewed or endorsed this project.
+
+HL7, FHIR and the FHIR [FLAME DESIGN] are the registered trademarks of Health Level
+Seven International and their use does not constitute endorsement by HL7.
+
+Synthea
+  The fictional patients in data/ were made with Synthea, copyright The MITRE
+  Corporation, Apache License 2.0. This project changed the records afterwards.
+
+LOINC
+  This material contains content from LOINC (http://loinc.org). LOINC is copyright
+  Regenstrief Institute, Inc. and the Logical Observation Identifiers Names and
+  Codes (LOINC) Committee and is available at no cost under the license at
+  http://loinc.org/license. LOINC is a registered United States trademark of
+  Regenstrief Institute, Inc.
+
+SNOMED CT
+  This material includes content from SNOMED CT, which is copyright 2002+
+  International Health Terminology Standards Development Organisation (IHTSDO,
+  trading as SNOMED International). The Apache license of this project does not
+  cover it. Using SNOMED CT requires an affiliate license, which is free in member
+  countries. See https://www.snomed.org/get-snomed
+
+RxNorm
+  This product uses publicly available data courtesy of the U.S. National Library of
+  Medicine (NLM), National Institutes of Health, Department of Health and Human
+  Services; NLM is not responsible for the product and does not endorse or recommend
+  this or any other product.
+
+HL7 FHIR validator and Cumulus Library data metrics
+  Neither tool is included here. Both are under the Apache License 2.0. The files in
+  results/ hold what they reported about the fictional patients.

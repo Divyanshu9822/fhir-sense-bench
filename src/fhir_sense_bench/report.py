@@ -25,6 +25,12 @@ NOTES = {
     ],
 }
 
+COMPARISON = [
+    "The tools do different jobs, and only fhir-sense was written to find these mistakes. A low",
+    "number for another tool is not a fault in it. The author of fhir-sense ran all of them, and",
+    "the makers of the others have not reviewed the results.",
+]
+
 
 @dataclass(frozen=True)
 class Result:
@@ -56,6 +62,8 @@ def render_results(split: str, spec: Spec, results: list[Result]) -> str:
         "**Noticed** means it complained about the record for another reason.",
         "",
         *NOTES[split],
+        "",
+        *COMPARISON,
         "",
         "## By severity",
         "",

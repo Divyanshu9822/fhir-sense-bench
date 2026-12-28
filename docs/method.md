@@ -35,9 +35,10 @@ Each percentage comes with a 95% range, because 18 out of 20 is not as certain a
 The same author wrote this benchmark and one of the tools it tests. To limit the bias:
 
 - The spec and scoring were fixed before the checker was built. A rough trial of a few rules came earlier, to see whether the idea was workable, so the open error types are not a blind test.
-- The sealed error types were written separately, and the rule author has not read them. Their fingerprint is in `spec/sealed.sha256`, so any later change would show.
-- The rules are tuned on the dev data only. The test data has new patients, and the sealed data has unseen error types.
+- The sealed error types were written separately. The rule author opened them only after the rules of fhir-sense 0.1.0 were finished (commit `57e4dbc`). Their fingerprint in `spec/sealed/sealed.sha256` was committed before the first rule, so a later change would show.
+- The rules were tuned on the dev data only, and were not changed after the test and sealed data were scored.
 - What counts as the right reason is written down for each tool in `tools/`, so anyone can disagree with it.
+- The other tools ran with the versions and commands listed on each results page, and otherwise with their defaults. Their makers were not involved.
 - Every tool's misses and false alarms are published, including ours.
 
 ## Limits
@@ -45,4 +46,7 @@ The same author wrote this benchmark and one of the tools it tests. To limit the
 - Fictional patients are tidier than real ones. Results show what a tool can detect, not how it performs in a hospital.
 - The mistakes are planted evenly. Their numbers say nothing about how common they are.
 - The dev data was open while its rules were written, so dev scores show what a tool covers, not how good it is.
-- The traps have not been reviewed by a clinician.
+- The test data has new patients, but the same code planted its mistakes. It shows that the rules work on other people, not on mistakes made in another way.
+- Now that the sealed kinds are public, they can't be used for a blind test again.
+- No clinician has reviewed the mistakes, the traps or the severity levels.
+- The sources show that a kind of mistake happens. Their authors have not reviewed this benchmark, and the examples here are made up.

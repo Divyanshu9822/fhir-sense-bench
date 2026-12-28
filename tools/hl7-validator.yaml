@@ -1,7 +1,7 @@
 name: HL7 validator
 version: 7.0.11 with US Core 7.0.0
 url: https://github.com/hapifhir/org.hl7.fhir.core
-purpose: The official check that a record follows the FHIR rules.
+purpose: Checks that a record follows the HL7 FHIR standard and US Core.
 command: java -jar validator_cli.jar FILES -version 4.0.1 -ig hl7.fhir.us.core#7.0.0 -output OUT
 # Which of its rules count as naming the right problem.
 explains:
