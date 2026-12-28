@@ -7,7 +7,7 @@ from fhir_sense_bench.build import open_plan, plant_all
 from fhir_sense_bench.dataset import write_key, write_records
 from fhir_sense_bench.docs import render_error_types, render_traps
 from fhir_sense_bench.findings import write_findings
-from fhir_sense_bench.planting import PLANS
+from fhir_sense_bench.planting import PLANS, RESERVED
 from fhir_sense_bench.population import choose_patients, load_population
 from fhir_sense_bench.report import load_results, render_results
 from fhir_sense_bench.runners import cumulus, fhir_sense, hl7_validator
@@ -42,10 +42,17 @@ def _run(args: argparse.Namespace) -> int:
 def _build(args: argparse.Namespace) -> int:
     rng = Random(args.seed)
     charts = choose_patients(
-        load_population(args.synthea), args.patients, args.per_group, args.max_results, rng
+        load_population(args.synthea),
+        args.patients,
+        args.per_group,
+        args.max_results,
+        rng,
+        RESERVED.get(args.plan),
     )
     write_records(charts, args.out / "clean")
-    changes = plant_all(PLANS[args.plan] if args.plan else open_plan(), charts, args.per_type, rng)
+    changes = plant_all(
+        PLANS[args.plan](charts) if args.plan else open_plan(), charts, args.per_type, rng
+    )
     total = write_records(charts, args.out / "changed")
     write_key(changes, total, args.out)
     print(f"{len(charts)} patients, {total} records, {len(changes)} planted changes.")

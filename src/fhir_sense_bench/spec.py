@@ -64,7 +64,12 @@ def load_spec(folder: Path) -> Spec:
 def load_all_specs(folder: Path) -> dict[str, Spec]:
     """The kinds of mistakes in each data set. Sets not named here hold the open kinds."""
     sealed, added = (load_planted_spec(folder / name) for name in ("sealed", "follow-up"))
-    return {"open": load_spec(folder), "sealed": sealed, "follow-up": _join(sealed, added)}
+    return {
+        "open": load_spec(folder),
+        "sealed": sealed,
+        "follow-up": _join(sealed, added),
+        "sealed-2": load_planted_spec(folder / "sealed-2"),
+    }
 
 
 def _join(first: Spec, second: Spec) -> Spec:

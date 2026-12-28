@@ -32,13 +32,13 @@ def load_population(folder: Path) -> list[Chart]:
 
 
 def choose_patients(
-    charts: list[Chart], size: int, per_group: int, max_results: int, rng: Random
+    charts: list[Chart], size: int, per_group: int, max_results: int, rng: Random, groups=None
 ) -> list[Chart]:
     """Pick patients at random, after reserving some who have the rarer facts the plan needs."""
     pool = [chart for chart in charts if len(chart.of("Observation")) <= max_results]
     rng.shuffle(pool)
     chosen: dict[str, Chart] = {}
-    for belongs in GROUPS:
+    for belongs in groups or GROUPS:
         for chart in [c for c in pool if belongs(c)][:per_group]:
             chosen.setdefault(chart.patient["id"], chart)
     for chart in pool:

@@ -14,7 +14,7 @@ ROOT = Path(__file__).parents[1]
 WEIGHT_PERCENTILES = {"77606-2", "59576-9"}
 
 
-@pytest.fixture(scope="module", params=["dev", "test", "sealed", "test-2", "follow-up"])
+@pytest.fixture(scope="module", params=["dev", "test", "sealed", "test-2", "follow-up", "sealed-2"])
 def folder(request):
     return ROOT / "data" / request.param
 
@@ -194,3 +194,25 @@ def test_units_wrong_throughout(changes, clean, changed):
                 before = clean[result["id"]]
                 assert value_of(result) == pytest.approx(value_of(before) * factor, rel=0.01)
                 assert result["valueQuantity"]["code"] != before["valueQuantity"]["code"]
+
+
+def test_wrong_charts_hold_another_patients_visit(changes, changed):
+    for (result,) in _only(changes, changed, "result-in-wrong-chart", "error"):
+        visit = changed[result["encounter"]["reference"].split("/")[1]]
+        assert visit["subject"] != result["subject"]
+
+
+def test_swapped_dates_swap_back_to_the_visit(changes, changed):
+    for results in _only(changes, changed, "day-month-swapped", "error"):
+        for result in results:
+            taken = result["effectiveDateTime"][:10]
+            visit = changed[result["encounter"]["reference"].split("/")[1]]
+            assert taken != visit["period"]["start"][:10]
+            year, day, month = taken.split("-")
+            assert visit["period"]["start"][:10] == f"{year}-{month}-{day}"
+
+
+def test_nobody_gets_two_changes_in_the_second_sealed_set():
+    key = json.loads((ROOT / "data" / "sealed-2" / "answer-key.json").read_text())
+    patients = Counter(change["patient"] for change in key["changes"])
+    assert max(patients.values()) == 1

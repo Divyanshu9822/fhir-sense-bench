@@ -23,6 +23,20 @@ NOTES = {
         "Eight kinds of mistakes that the author of fhir-sense had not read until its rules were",
         "finished. They are described in [the sealed file](../spec/sealed/error_types.yaml).",
     ],
+    "test-2": [
+        "More new patients with the 25 open kinds of mistakes. They were generated separately, and",
+        "the rules of fhir-sense 0.2.0 were not changed after seeing them.",
+    ],
+    "follow-up": [
+        "The eight kinds from the first sealed set and two new ones, planted in new patients.",
+        "fhir-sense 0.2.0 has rules written for seven of these ten, so this is not a blind test.",
+        "It shows whether those rules work on other people and other lab tests.",
+    ],
+    "sealed-2": [
+        "Eight kinds of mistakes that the author of fhir-sense had not read until the rules of",
+        "0.2.0 were finished. They are described in",
+        "[the sealed file](../spec/sealed-2/error_types.yaml).",
+    ],
 }
 
 COMPARISON = [

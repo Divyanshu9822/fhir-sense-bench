@@ -1,0 +1,259 @@
+version: 1
+
+# PMC articles were read as full text through the Europe PMC service; the urls are the matching PMC pages.
+# SNOMED CT and LOINC codes were checked on tx.fhir.org, RxNorm codes on RxNav.
+#
+# Rules for every kind:
+#   - Never use the same patient for two planted errors or traps.
+#   - "Add" means a new resource with a new id, a subject, and an encounter unless a step says otherwise.
+#   - Code systems: http://snomed.info/sct, http://loinc.org, http://www.nlm.nih.gov/research/umls/rxnorm.
+#   - Give each new code the display shown here, and the same words in code.text unless a step says otherwise.
+#   - All dates of new resources lie after birth, before death, and not after the last date in the dataset.
+sources:
+  indication-alerts-2014:
+    title: Indication alerts intercept drug name confusion errors during computerized entry of medication orders
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4098994
+  diabetes-type-ehr-2013:
+    title: Automated detection and classification of type 1 versus type 2 diabetes using electronic health record data
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3609529
+  methotrexate-safety-2023:
+    title: "Implementation status of safety measures to prevent errors with non-oncologic methotrexate: surveys in community and hospital pharmacies"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10250446
+  smoking-ehr-2022:
+    title: Inaccuracies in electronic health records smoking data and a potential approach to address resulting underestimation in determining lung cancer screening eligibility
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9006678
+  drug-challenge-2022:
+    title: Reconciling allergy information in the electronic health record after a drug challenge using natural language processing
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9234873
+  psnet-ecg:
+    title: AHRQ PSNet case, right electrocardiogram, wrong patient
+    url: https://psnet.ahrq.gov/web-mm/right-electrocardiogram-wrong-patient
+  nccid-pipeline-2023:
+    title: A pipeline to further enhance quality, integrity and reusability of the NCCID clinical data
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10374610
+
+families:
+  codes: Codes and their text
+  units: Units and scale
+  history: The patient's own history
+  contradictions: Contradictions between facts
+  identity-timing: Duplicates and timing
+
+error_types:
+  - id: look-alike-drug-wrong-reason
+    family: codes
+    title: Look-alike medicine chosen, so the drug does not fit the reason for the order
+    example: Hydroxyzine ordered for high blood pressure, where hydralazine was meant.
+    severity: high
+    needs: code-table
+    source: indication-alerts-2014
+    plant: |
+      1. Pick a patient aged 40 or older with an active Condition SNOMED CT 59621000 (Essential hypertension)
+         and no Condition for anxiety, itching, hives, eczema or allergy.
+      2. Add a MedicationRequest at an ambulatory Encounter after the hypertension onset: status active,
+         intent order, authoredOn equal to the visit start, medicationCodeableConcept RxNorm 995258
+         (hydroxyzine hydrochloride 25 MG Oral Tablet), with the same words in text.
+      3. Set reasonCode[0] to SNOMED CT 59621000 (Essential hypertension) and reasonReference[0] to the
+         Condition from step 1.
+      4. Set dosageInstruction[0]: text "Take 1 tablet by mouth four times daily", timing.repeat frequency 4,
+         period 1, periodUnit "d", doseAndRate[0].doseQuantity value 1, unit "tablet",
+         system http://unitsofmeasure.org, code "{tbl}".
+      5. Give the same number of other patients with hypertension the correct order: the same steps with
+         RxNorm 905225 (hydralazine hydrochloride 25 MG Oral Tablet).
+      Code and text of the drug agree. The error is only that the drug does not treat the stated reason.
+    trap:
+      title: The same medicine ordered for a reason it does treat
+      example: A patient with high blood pressure also has anxiety, and hydroxyzine is ordered for the anxiety.
+      plant: |
+        Pick another patient with active essential hypertension. Add an active, confirmed Condition SNOMED CT
+        197480006 (Anxiety disorder) at an ambulatory Encounter, with onset at the visit start. Do steps 2 and 4
+        at that same visit, but set reasonCode[0] to 197480006 and reasonReference[0] to the anxiety Condition.
+
+  - id: after-drink-glucose-coded-fasting
+    family: codes
+    title: Glucose taken two hours after a sugar drink stored as a fasting glucose
+    example: A glucose tolerance test gives 88 before the drink and 134 two hours after, both coded as fasting.
+    severity: medium
+    needs: patient
+    source: diabetes-type-ehr-2013
+    plant: |
+      1. Pick an adult without any diabetes, prediabetes or pregnancy Condition. Pick an ambulatory Encounter
+         with no glucose result on the same day.
+      2. If the Encounter is shorter than 2 hours 30 minutes, extend period.end to that length. Skip the
+         Encounter if this would touch another one or pass the patient's death. Call its start T.
+      3. Add a completed Procedure SNOMED CT 113076002 (Glucose tolerance test), performedPeriod from T plus
+         10 minutes to T plus 2 hours 10 minutes.
+      4. Add a final laboratory Observation LOINC 1558-6 (Fasting glucose [Mass/volume] in Serum or Plasma),
+         effectiveDateTime T plus 10 minutes, a value from 82 to 95, unit mg/dL,
+         system http://unitsofmeasure.org, code "mg/dL".
+      5. Add a second final laboratory Observation, effectiveDateTime T plus 2 hours 10 minutes, a value from
+         128 to 138, the same unit. Give it the same LOINC 1558-6, display and text as the first.
+      6. Set issued on both to T plus 2 hours 20 minutes. Add no interpretation, referenceRange or note.
+      The correct code for the second is 1518-0 (Glucose [Mass/volume] in Serum or Plasma --2 hours post 75 g
+      glucose PO). The value is normal after the drink but would mean diabetes if it were truly fasting.
+    trap:
+      title: Glucose tolerance test with the right code on each sample
+      example: 88 coded as fasting, then 134 coded as two hours after 75 g glucose.
+      plant: |
+        Do steps 1 to 6 on another patient, but give the second Observation LOINC 1518-0 with the display
+        "Glucose [Mass/volume] in Serum or Plasma --2 hours post 75 g glucose PO" and the same words in text.
+
+  - id: weekly-drug-ordered-daily
+    family: units
+    title: Once-a-week medicine ordered with a period of one day
+    example: Methotrexate 15 mg for rheumatoid arthritis, every day instead of every week.
+    severity: high
+    needs: code-table
+    source: methotrexate-safety-2023
+    plant: |
+      1. Pick an adult with no cancer Condition and no pregnancy. Use an ambulatory Encounter.
+      2. If the patient has no active Condition SNOMED CT 69896004 (Rheumatoid arthritis), add one at that
+         visit: clinicalStatus active, verificationStatus confirmed, onsetDateTime equal to the visit start.
+      3. Add a MedicationRequest: status active, intent order, authoredOn equal to the visit start,
+         medicationCodeableConcept RxNorm 105585 (methotrexate 2.5 MG Oral Tablet), reasonReference[0] to the
+         Condition from step 2.
+      4. Set dosageInstruction[0].doseAndRate[0].doseQuantity to value 6, unit "tablet",
+         system http://unitsofmeasure.org, code "{tbl}" (6 tablets are 15 mg).
+      5. Set timing.repeat to frequency 1, period 1, periodUnit "d", and dosageInstruction[0].text to
+         "Take 6 tablets by mouth once daily", so that text and field agree.
+      6. Give the same number of other patients the correct order: the same steps with periodUnit "wk" and
+         text "Take 6 tablets by mouth once weekly".
+    trap:
+      title: Weekly dose written as once every seven days
+      example: Methotrexate 15 mg, period 7 and unit day, which is once a week.
+      plant: |
+        Do steps 1 to 4 on another patient. Set timing.repeat to frequency 1, period 7, periodUnit "d", and the
+        text to "Take 6 tablets by mouth once every 7 days".
+
+  - id: smoker-became-never-smoker
+    family: history
+    title: Patient recorded as never having smoked after years as a smoker
+    example: Smokes daily in 2017 and 2018, ex-smoker in 2019, never smoked in 2021.
+    severity: medium
+    needs: patient
+    source: smoking-ehr-2022
+    plant: |
+      1. Pick a patient aged 25 or older at the first of at least three final Observations LOINC 72166-2
+         (Tobacco smoking status) on different days, and with no Condition about smoking or tobacco.
+      2. Sort all of these Observations by effectiveDateTime. Replace valueCodeableConcept (code, display and
+         text) in every one of them:
+         - the last one: SNOMED CT 266919005 (Never smoked tobacco)
+         - the one before the last: SNOMED CT 8517006 (Ex-smoker)
+         - all earlier ones: SNOMED CT 449868002 (Smokes tobacco daily)
+      3. Keep the ids, dates, encounters and status. Add no note.
+    trap:
+      title: Never smoker who started and later stopped
+      example: Never smoked in 2016, smokes daily in 2018, ex-smoker in 2021.
+      plant: |
+        Do step 1 on another patient. In date order set the first Observation to 266919005 (Never smoked
+        tobacco), the last to 8517006 (Ex-smoker), and all between them to 449868002 (Smokes tobacco daily).
+
+  - id: allergy-kept-after-negative-test
+    family: contradictions
+    title: Drug allergy still active after a supervised test showed that the drug is safe
+    example: Amoxicillin challenge negative in 2020, penicillin allergy still active and confirmed.
+    severity: medium
+    needs: patient
+    source: drug-challenge-2022
+    plant: |
+      1. Pick a patient with no AllergyIntolerance at all, neither a real allergy nor a "no known allergy"
+         entry, no asthma Condition and no order for a penicillin. Pick two ambulatory Encounters at least
+         6 months apart.
+      2. Add an AllergyIntolerance with encounter and recordedDate from the first visit: code SNOMED CT
+         91936005 (Allergy to penicillin), type allergy, category medication, criticality low, clinicalStatus
+         active, verificationStatus confirmed. Add no reaction.
+      3. Add a completed Procedure at the second visit: code SNOMED CT 252569009 (Test for allergens), but
+         code.text "Oral amoxicillin challenge for penicillin allergy", performedDateTime equal to the visit
+         start, outcome SNOMED CT 260385009 (Negative) with outcome.text "Negative, amoxicillin tolerated
+         without reaction".
+      4. Leave the AllergyIntolerance as it is. Add no note to it.
+      The correct entry after the test would have clinicalStatus resolved.
+    trap:
+      title: Another drug allergy stays active after the negative penicillin test
+      example: Penicillin allergy resolved after the challenge, sulfonamide allergy still active.
+      plant: |
+        Do steps 1 to 3 on another patient, then set clinicalStatus of the penicillin entry to resolved. At the
+        first visit also add an AllergyIntolerance SNOMED CT 91939003 (Allergy to sulfonamide) with the same
+        other fields as in step 2, and leave it active.
+
+  - id: two-diabetes-types
+    family: contradictions
+    title: Type 1 and type 2 diabetes both active in one patient
+    example: Type 2 diabetes since 2014 on metformin, and type 1 diabetes added at a visit in 2019.
+    severity: high
+    needs: patient
+    source: diabetes-type-ehr-2013
+    plant: |
+      1. Pick a patient with one active, confirmed Condition SNOMED CT 44054006 (Type 2 diabetes mellitus) with
+         onset at age 40 or later, no other diabetes type, and no insulin order.
+      2. If there is no metformin order, add an active MedicationRequest at an ambulatory Encounter after the
+         onset: intent order, authoredOn equal to the visit start, RxNorm 861007 (metformin hydrochloride
+         500 MG Oral Tablet), text "Take 1 tablet by mouth twice daily", timing.repeat frequency 2, period 1,
+         periodUnit "d", doseQuantity value 1, unit "tablet", system http://unitsofmeasure.org, code "{tbl}".
+      3. Pick an ambulatory Encounter at least 12 months after the onset of type 2 diabetes. Add a Condition
+         SNOMED CT 46635009 (Type 1 diabetes mellitus): clinicalStatus active, verificationStatus confirmed,
+         category encounter-diagnosis, onsetDateTime and recordedDate equal to that visit's start.
+      4. Leave the type 2 Condition active. Add no insulin and no note.
+    trap:
+      title: Type 1 diabetes was considered and ruled out
+      example: Type 2 diabetes active, type 1 diabetes entry marked refuted.
+      plant: |
+        Do steps 1 to 3 on another patient, then set verificationStatus of the type 1 Condition to refuted and
+        its clinicalStatus to inactive. Do not add an abatement.
+
+  - id: result-in-wrong-chart
+    family: identity-timing
+    title: Lab result filed under one patient but taken at another patient's visit
+    example: A potassium result in Anna's chart points to a visit that belongs to Maria.
+    severity: high
+    needs: dataset
+    source: psnet-ecg
+    plant: |
+      1. Pick patients A and B of the same sex, with birth dates less than 5 years apart, both 18 or older.
+         B has a final Observation LOINC 2823-3 (Potassium [Moles/volume] in Serum or Plasma) or 6298-4
+         (Potassium [Moles/volume] in Blood), value 3.5 to 5.1 mmol/L, linked to an Encounter of B.
+      2. Check that A was alive on that date, has no Encounter on that day, and has no potassium result
+         within 7 days of it.
+      3. In this Observation change only subject.reference (and subject.display, if present) from B to A.
+         Leave encounter pointing to B's Encounter. Keep the id, code, value, dates and performer.
+      4. Remove the Observation from the result list of B's DiagnosticReport, if it is there. Leave no copy in
+         B's chart. If data is stored in one file or Bundle per patient, move the Observation to A's file and
+         keep the encounter reference pointing to the same Encounter as before.
+    trap:
+      title: Result from an outside lab with no visit linked
+      example: A potassium result from a day without any visit, with no encounter reference.
+      plant: |
+        On another adult add a final laboratory Observation LOINC 2823-3 (Potassium [Moles/volume] in Serum or
+        Plasma), subject that patient, on a day between two visits and at least 8 days from any other potassium
+        result. Set the value to the patient's last potassium, or 4.2 mmol/L if there is none. Leave encounter
+        out, set issued 1 day after effectiveDateTime, and performer[0].display to "Outside laboratory".
+
+  - id: day-month-swapped
+    family: identity-timing
+    title: Day and month swapped in the date of a result
+    example: Blood taken at a visit on 7 April 2019 (2019-04-07) is dated 4 July 2019 (2019-07-04).
+    severity: medium
+    needs: patient
+    source: nccid-pipeline-2023
+    plant: |
+      1. Pick an ambulatory Encounter that starts and ends on the same day, has at least three laboratory
+         Observations dated that day, and whose day of the month is 12 or less and differs from the month
+         number by at least 2.
+      2. Work out the swapped date: same year, day and month exchanged. Skip the Encounter if the swapped date is
+         before birth, after death, after the last date in the dataset, or within 7 days of another Encounter
+         of this patient.
+      3. For every laboratory Observation linked to the Encounter, exchange day and month in
+         effectiveDateTime. Keep the year, the time of day and the offset text unchanged. Skip the Encounter if
+         any of these Observations is dated on a different day than the Encounter.
+      4. Set issued of these Observations to the new effectiveDateTime plus 1 hour.
+      5. Do steps 3 and 4 also for the laboratory DiagnosticReport that lists them, if there is one.
+      6. Leave the Encounter, its other resources, the values, the ids and all references unchanged.
+    trap:
+      title: Blood drawn a few days after the visit that ordered it
+      example: Visit on 7 April, blood drawn on 12 April, with a note that says so.
+      plant: |
+        On another patient pick an ambulatory Encounter with laboratory Observations and no other Encounter in the
+        next 14 days. Move effectiveDateTime of all its laboratory Observations, and of the DiagnosticReport that
+        lists them, 5 days later. Skip the Encounter if this passes death or the last date in the dataset. Set
+        issued to the new effectiveDateTime plus 1 hour. Add to each Observation the note "Sample drawn
+        5 days after the visit, as ordered at the visit."
