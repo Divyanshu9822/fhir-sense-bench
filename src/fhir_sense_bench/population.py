@@ -1,12 +1,12 @@
 import json
-import re
 from collections import defaultdict
 from collections.abc import Callable
 from pathlib import Path
 from random import Random
 
 from fhir_sense_bench.chart import Chart
-from fhir_sense_bench.fhir import UCUM, Record, code_of, text_of
+from fhir_sense_bench.cleaning import clean, has_real_code
+from fhir_sense_bench.fhir import Record, code_of
 from fhir_sense_bench.planting.vocabulary import PREGNANCY, STRENGTHS
 
 RESOURCE_TYPES = (
@@ -17,8 +17,6 @@ RESOURCE_TYPES = (
     "MedicationRequest",
     "AllergyIntolerance",
 )
-TABLET = re.compile(r"\bTablet\b")
-OUTSIDE_LINKS = ("Practitioner", "Organization", "Location", "PractitionerRole")
 DATA_END = "2026-12-01"
 
 
@@ -27,8 +25,9 @@ def load_population(folder: Path) -> list[Chart]:
     for resource_type in RESOURCE_TYPES:
         with (folder / f"{resource_type}.ndjson").open(encoding="utf-8") as lines:
             for line in lines:
-                record = _add_tablet_unit(_drop_outside_links(json.loads(line)))
-                by_patient[_patient_id(record)].append(record)
+                record = json.loads(line)
+                if has_real_code(record):
+                    by_patient[_patient_id(record)].append(clean(record))
     return [Chart(records) for _, records in sorted(by_patient.items())]
 
 
@@ -103,25 +102,3 @@ def _patient_id(record: Record) -> str:
         return record["id"]
     link = record.get("subject") or record["patient"]
     return link["reference"].removeprefix("Patient/")
-
-
-def _add_tablet_unit(record: Record) -> Record:
-    """Synthea leaves dose units out. Without them, planted doses would be easy to spot."""
-    if record["resourceType"] == "MedicationRequest" and TABLET.search(text_of(record)):
-        for dosage in record.get("dosageInstruction", []):
-            for dose in dosage.get("doseAndRate", []):
-                if quantity := dose.get("doseQuantity"):
-                    quantity.update(unit="{tbl}", system=UCUM, code="{tbl}")
-    return record
-
-
-def _drop_outside_links(value):
-    """Keep only the display text of links to records that are not part of the data set."""
-    if isinstance(value, dict):
-        link = value.get("reference")
-        if isinstance(link, str) and link.startswith(OUTSIDE_LINKS):
-            value = {k: v for k, v in value.items() if k != "reference"}
-        return {k: _drop_outside_links(v) for k, v in value.items()}
-    if isinstance(value, list):
-        return [_drop_outside_links(item) for item in value]
-    return value
