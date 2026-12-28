@@ -1,0 +1,256 @@
+version: 1
+
+sources:
+  va-oig-2024:
+    title: VA OIG report 23-01450-114, pharmacy errors after a new EHR
+    url: https://www.oversight.gov/sites/default/files/oig-reports/VA/vaoig-23-01450-114.pdf
+  smart-ccda-2014:
+    title: Are Meaningful Use Stage 2 certified EHRs ready for interoperability?
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4215060
+  loinc-mismapping-2023:
+    title: Mis-mappings between a producer's quantitative test codes and LOINC codes
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9846663
+  allergy-free-text-2022:
+    title: "Improving allergy documentation: a system-wide patient safety initiative"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7704710
+  n3c-units-2022:
+    title: Harmonizing units and values in a nationally pooled EHR dataset
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9196692
+  lab-exchange-2011:
+    title: Semantic interoperability of laboratory data exchanged using LOINC codes
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3243154
+  pcornet-growth-2022:
+    title: Cleaning of anthropometric data from PCORnet electronic health records
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9629892
+  psnet-weight:
+    title: AHRQ PSNet case, a toddler's weight recorded in the wrong unit
+    url: https://psnet.ahrq.gov/web-mm/weighty-mistake
+  rule-based-dq-2019:
+    title: Rule-based data quality assessment and monitoring in healthcare facilities
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6692115
+  eprescription-text-2010:
+    title: Internal discrepancies in electronic prescriptions
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2995649
+  sex-conditions-2024:
+    title: Examination of sex incongruent conditions in All of Us
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11631140
+  decedents-2024:
+    title: Decedents not marked deceased in the electronic health record
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11521374
+  patient-matching-2016:
+    title: Why patient matching is a challenge
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4832129
+  problem-list-2020:
+    title: Outpatient problem list completeness and duplications
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7481031
+  kahn-2016:
+    title: A harmonized data quality assessment terminology and framework
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5051581
+
+families:
+  codes: Codes and their text
+  units: Units and scale
+  history: The patient's own history
+  contradictions: Contradictions between facts
+  identity-timing: Duplicates and timing
+
+error_types:
+  - id: drug-code-text-mismatch
+    family: codes
+    title: Drug code and drug text name different medicines
+    example: The code means amlodipine, the text says warfarin.
+    severity: high
+    needs: code-table
+    source: va-oig-2024
+
+  - id: lab-code-text-mismatch
+    family: codes
+    title: Lab code and lab text name different tests
+    example: The code means potassium, the text says albumin.
+    severity: high
+    needs: code-table
+    source: loinc-mismapping-2023
+
+  - id: allergy-text-only
+    family: codes
+    title: Allergy recorded as text without a code
+    example: "\"penicillin - rash\" with no code, so alerts cannot use it."
+    severity: medium
+    needs: record
+    source: allergy-free-text-2022
+
+  - id: unit-missing
+    family: units
+    title: Numeric result without a unit
+    example: Carbon dioxide 21.7, no unit.
+    severity: medium
+    needs: record
+    source: n3c-units-2022
+
+  - id: unit-wrong-kind
+    family: units
+    title: Unit measures a different kind of quantity than the test
+    example: Glucose by mass, 95 mmol/L.
+    severity: high
+    needs: code-table
+    source: lab-exchange-2011
+
+  - id: unit-wrong-scale
+    family: units
+    title: Right kind of unit, wrong scale
+    example: Hemoglobin 13.2 mg/dL instead of g/dL.
+    severity: high
+    needs: code-table
+    source: lab-exchange-2011
+
+  - id: pounds-as-kilograms
+    family: units
+    title: Weight in pounds labelled kg
+    example: A toddler of 25 lb recorded as 25 kg.
+    severity: high
+    needs: patient
+    source: psnet-weight
+
+  - id: lab-tenfold-high
+    family: history
+    title: Lab result ten times too high
+    example: Potassium 40.8 mmol/L after years near 4.
+    severity: high
+    needs: patient
+    source: rule-based-dq-2019
+
+  - id: lab-tenfold-low
+    family: history
+    title: Lab result ten times too low
+    example: Sodium 14 mmol/L after years near 140.
+    severity: high
+    needs: patient
+    source: rule-based-dq-2019
+
+  - id: weight-digit-error
+    family: history
+    title: Weight with a misplaced decimal point
+    example: Adult weight 9.56 kg, usually 95.6 kg.
+    severity: high
+    needs: patient
+    source: pcornet-growth-2022
+
+  - id: adult-height-jump
+    family: history
+    title: Adult height changes by more than 20 cm between visits
+    example: 168 cm, then 138 cm a year later.
+    severity: low
+    needs: patient
+    source: kahn-2016
+
+  - id: height-weight-swapped
+    family: contradictions
+    title: Height and weight entered in each other's place
+    example: Height 85 cm and weight 168 kg.
+    severity: high
+    needs: patient
+    source: pcornet-growth-2022
+
+  - id: bmi-mismatch
+    family: contradictions
+    title: BMI does not follow from height and weight
+    example: BMI 20.8 beside 184.5 cm and 102.5 kg.
+    severity: medium
+    needs: patient
+    source: kahn-2016
+
+  - id: dose-text-mismatch
+    family: contradictions
+    title: Dose field and dose text disagree
+    example: The field says 40 tablets, the text says 1.
+    severity: high
+    needs: record
+    source: eprescription-text-2010
+
+  - id: drug-active-and-stopped
+    family: contradictions
+    title: Same prescription both active and stopped
+    example: The same order date and strength, once active and once stopped.
+    severity: high
+    needs: patient
+    source: va-oig-2024
+
+  - id: no-known-allergy-conflict
+    family: contradictions
+    title: '"No known allergy" beside a real allergy'
+    example: Both entries are active.
+    severity: high
+    needs: patient
+    source: allergy-free-text-2022
+
+  - id: sex-condition-conflict
+    family: contradictions
+    title: Condition does not fit the recorded sex
+    example: Pregnancy in a patient whose birth sex is male.
+    severity: medium
+    needs: patient
+    source: sex-conditions-2024
+
+  - id: active-but-resolved
+    family: contradictions
+    title: Problem marked active with an end date
+    example: Active hypertension that ended in 2020.
+    severity: low
+    needs: record
+    source: smart-ccda-2014
+
+  - id: duplicate-result
+    family: identity-timing
+    title: Same result stored twice under different ids
+    example: One platelet count, same moment, two records.
+    severity: medium
+    needs: patient
+    source: kahn-2016
+
+  - id: duplicate-problem
+    family: identity-timing
+    title: Same active problem listed twice
+    example: Diabetes added to the list at two visits.
+    severity: low
+    needs: patient
+    source: problem-list-2020
+
+  - id: duplicate-patient
+    family: identity-timing
+    title: One person registered as two patients
+    example: Same name, birth date, address and phone.
+    severity: high
+    needs: dataset
+    source: patient-matching-2016
+
+  - id: issued-before-collected
+    family: identity-timing
+    title: Result issued before the sample was taken
+    example: Issued in 2018, collected in 2019.
+    severity: medium
+    needs: record
+    source: rule-based-dq-2019
+
+  - id: event-before-birth
+    family: identity-timing
+    title: Event dated before the patient was born
+    example: Potassium result in 1973, born in 1976.
+    severity: medium
+    needs: patient
+    source: rule-based-dq-2019
+
+  - id: order-after-death
+    family: identity-timing
+    title: Prescription written after the patient died
+    example: Prescribed in 2025, died in 2024.
+    severity: high
+    needs: patient
+    source: decedents-2024
+
+  - id: far-future-date
+    family: identity-timing
+    title: Result dated far in the future
+    example: A blood count from 2099.
+    severity: medium
+    needs: record
+    source: kahn-2016
