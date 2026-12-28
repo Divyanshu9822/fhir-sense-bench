@@ -36,6 +36,17 @@ def test_any_affected_record_is_enough_and_counts_once():
     assert score(KEY, findings, clean=[]).explained["bmi-mismatch"] == Rate(1, 1)
 
 
+def test_routine_complaint_on_a_copy_earns_nothing():
+    key = AnswerKey(
+        errors=(PlantedError("duplicate-result", frozenset({"original", "copy"})),),
+        traps=(),
+        total_records=2,
+        copies={"copy": "original"},
+    )
+    routine = [Finding("original", "no-narrative"), Finding("copy", "no-narrative")]
+    assert score(key, routine, clean=routine[:1]).flagged["duplicate-result"] == Rate(0, 1)
+
+
 def test_flagged_trap_is_a_false_alarm():
     result = score(KEY, [Finding("twin-b", "r1", "duplicate-patient")], clean=[])
     assert result.traps["twins"] == Rate(1, 1)

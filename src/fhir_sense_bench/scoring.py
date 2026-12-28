@@ -1,5 +1,5 @@
 from collections import Counter, defaultdict
-from collections.abc import Iterable
+from collections.abc import Iterable, Mapping
 from dataclasses import dataclass, field
 from math import sqrt
 
@@ -30,6 +30,7 @@ class AnswerKey:
     errors: tuple[PlantedError, ...]
     traps: tuple[PlantedTrap, ...]
     total_records: int
+    copies: Mapping[str, str] = field(default_factory=dict)
 
     @property
     def changed_records(self) -> frozenset[str]:
@@ -65,7 +66,7 @@ class Score:
 
 
 def score(key: AnswerKey, planted: Iterable[Finding], clean: Iterable[Finding]) -> Score:
-    new_findings = _new_findings(planted, clean)
+    new_findings = _new_findings(planted, clean, key.copies)
     flagged = new_findings.keys()
 
     def explains(error: PlantedError) -> bool:
@@ -85,11 +86,15 @@ def score(key: AnswerKey, planted: Iterable[Finding], clean: Iterable[Finding]) 
     )
 
 
-def _new_findings(planted: Iterable[Finding], clean: Iterable[Finding]) -> dict[str, list[Finding]]:
+def _new_findings(
+    planted: Iterable[Finding], clean: Iterable[Finding], copies: Mapping[str, str]
+) -> dict[str, list[Finding]]:
+    """A copied record is compared with its original, so routine complaints earn no credit."""
     already_reported = {(finding.record_id, finding.rule) for finding in clean}
     new = defaultdict(list)
     for finding in planted:
-        if (finding.record_id, finding.rule) not in already_reported:
+        original = copies.get(finding.record_id, finding.record_id)
+        if (original, finding.rule) not in already_reported:
             new[finding.record_id].append(finding)
     return dict(new)
 
