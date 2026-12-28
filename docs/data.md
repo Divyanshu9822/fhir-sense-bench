@@ -22,17 +22,6 @@ Records are stored as NDJSON, one file per resource type, the same layout a FHIR
 
 ## How a change is planted
 
-```mermaid
-flowchart LR
-    A[Synthea patients] --> B[Repair known<br>Synthea faults]
-    B --> C[Choose patients]
-    C --> D[Clean copy]
-    C --> E[Plant one change<br>on unused records]
-    E --> F{All types done?}
-    F -- no --> E
-    F -- yes --> G[Changed copy<br>and answer key]
-```
-
 - A record is never changed twice.
 - Changes are spread across patients as evenly as possible.
 - New records are copied from a real one in the same chart, so they do not stand out.

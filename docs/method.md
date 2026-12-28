@@ -1,7 +1,5 @@
 # How the benchmark works
 
-## The idea
-
 Every patient exists twice: once clean, once with known changes. A tool checks both copies, and only what it says about the changes counts.
 
 ```mermaid
@@ -34,18 +32,11 @@ Each percentage comes with a 95% range, because 18 out of 20 is not as certain a
 
 ## Keeping it fair
 
-The same author wrote this benchmark and one of the tools it tests. These rules limit the bias:
-
-```mermaid
-flowchart LR
-    A[Spec and scoring<br>written first] --> B[Dev split<br>open while writing rules]
-    B --> F[Rules frozen]
-    F --> C[Test split<br>new patients]
-    C --> D[Sealed split<br>unseen error types]
-```
+The same author wrote this benchmark and one of the tools it tests. To limit the bias:
 
 - The spec and scoring were fixed before the checker was built. A rough trial of a few rules came earlier, to see whether the idea was workable, so the open error types are not a blind test.
 - The sealed error types were written separately, and the rule author has not read them. Their fingerprint is in `spec/sealed.sha256`, so any later change would show.
+- The rules are tuned on the dev data only. The test data has new patients, and the sealed data has unseen error types.
 - What counts as the right reason is written down for each tool in `tools/`, so anyone can disagree with it.
 - Every tool's misses and false alarms are published, including ours.
 

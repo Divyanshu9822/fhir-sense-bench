@@ -37,7 +37,7 @@ flowchart LR
 |---|---|
 | Error types, traps and scoring | Ready |
 | Dev data and answer key | Ready |
-| [Results on the dev data](docs/results-dev.md) | HL7 validator and Cumulus |
+| [Results on the dev data](docs/results-dev.md) | HL7 validator, Cumulus and fhir-sense |
 | Test data and sealed error types | Planned |
 
 ## Test a tool
@@ -45,6 +45,7 @@ flowchart LR
 ```
 uv run fhir-sense-bench run hl7-validator data/dev --program validator_cli.jar
 uv run fhir-sense-bench run cumulus data/dev --program cumulus-library
+uv run fhir-sense-bench run fhir-sense data/dev --program fhir-sense
 uv run fhir-sense-bench docs
 ```
 
