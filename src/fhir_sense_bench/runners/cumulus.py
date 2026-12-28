@@ -35,16 +35,18 @@ def read_output(database: Path) -> Iterator[RawFinding]:
                 result = connection.execute(f'select * from "{table}"')
                 columns = [column[0] for column in result.description]
                 for values in result.fetchall():
-                    yield _finding(
-                        table.removeprefix(TABLE_PREFIX), dict(zip(columns, values, strict=True))
-                    )
+                    row = dict(zip(columns, values, strict=True))
+                    yield from _findings(table.removeprefix(TABLE_PREFIX), row)
 
 
-def _finding(rule: str, row: dict) -> RawFinding:
-    failed = sorted(name for name, value in row.items() if value is False)
-    fields = sorted(row.get("invalid_fields") or [])
-    return RawFinding(
-        record_id=RECORD_ID.search(str(row["id"]))[0],
-        rule=" ".join([rule, *failed, *fields]),
-        message=", ".join(f"{name}={value}" for name, value in row.items() if name != "id"),
-    )
+def _findings(check: str, row: dict) -> Iterator[RawFinding]:
+    """Some checks report several failed parts in one row. Each part is its own finding."""
+    failed = [name for name, value in row.items() if value is False and name != "valid"]
+    parts = sorted([*failed, *(row.get("invalid_fields") or [])])
+    message = ", ".join(f"{name}={value}" for name, value in row.items() if name != "id")
+    for part in parts or [""]:
+        yield RawFinding(
+            record_id=RECORD_ID.search(str(row["id"]))[0],
+            rule=f"{check} {part}".strip(),
+            message=message,
+        )
