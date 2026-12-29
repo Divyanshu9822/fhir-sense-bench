@@ -14,7 +14,7 @@ the makers of the others have not reviewed the results.
 
 ## By severity
 
-| Severity | Cumulus data metrics | fhir-sense | HL7 validator |
+| Severity | Cumulus data metrics | fhir-sense 0.1 | HL7 validator |
 | --- | --- | --- | --- |
 | High | 0 of 40, 0% (0% to 9%) | 0 of 40, 0% (0% to 9%) | 0 of 40, 0% (0% to 9%) |
 | Medium | 0 of 40, 0% (0% to 9%) | 0 of 40, 0% (0% to 9%) | 0 of 40, 0% (0% to 9%) |
@@ -25,34 +25,34 @@ The brackets hold the 95% range.
 
 ### Codes and their text
 
-| Error | Cumulus data metrics | fhir-sense | HL7 validator |
+| Error | Cumulus data metrics | fhir-sense 0.1 | HL7 validator |
 | --- | --- | --- | --- |
 | Result marked final but its text says the value is still to come | No check | No check | No check, 10 noticed |
 | Past stroke recorded with the new-stroke code at a routine visit | No check | No check | No check |
 
 ### Units and scale
 
-| Error | Cumulus data metrics | fhir-sense | HL7 validator |
+| Error | Cumulus data metrics | fhir-sense 0.1 | HL7 validator |
 | --- | --- | --- | --- |
 | Liquid medicine dose in teaspoons where millilitres were meant | No check | No check | No check |
 
 ### The patient's own history
 
-| Error | Cumulus data metrics | fhir-sense | HL7 validator |
+| Error | Cumulus data metrics | fhir-sense 0.1 | HL7 validator |
 | --- | --- | --- | --- |
 | Blood group differs from the patient's earlier result | No check | No check | No check |
 | Child's weight copied from an earlier visit instead of measured | No check | No check | No check |
 
 ### Contradictions between facts
 
-| Error | Cumulus data metrics | fhir-sense | HL7 validator |
+| Error | Cumulus data metrics | fhir-sense 0.1 | HL7 validator |
 | --- | --- | --- | --- |
 | Lower blood pressure number is higher than the upper one | No check | No check | No check |
 | One part of a lab panel is larger than its total | No check | No check | No check |
 
 ### Duplicates and timing
 
-| Error | Cumulus data metrics | fhir-sense | HL7 validator |
+| Error | Cumulus data metrics | fhir-sense 0.1 | HL7 validator |
 | --- | --- | --- | --- |
 | Patient admitted to two hospitals at the same time | No check | No check | No check |
 
@@ -60,7 +60,7 @@ The brackets hold the 95% range.
 
 Lower is better.
 
-| Believable record | Cumulus data metrics | fhir-sense | HL7 validator |
+| Believable record | Cumulus data metrics | fhir-sense 0.1 | HL7 validator |
 | --- | --- | --- | --- |
 | Unfinished result that says so in its status | 0 of 10 | 0 of 10 | 10 of 10 |
 | All traps | 0 of 80, 0% (0% to 5%) | 0 of 80, 0% (0% to 5%) | 10 of 80, 12% (7% to 22%) |
@@ -76,7 +76,7 @@ No tool flagged the other 7 kinds.
 cumulus-library build --db-type duckdb --load-ndjson-dir DIR --target data_metrics
 ```
 
-**[fhir-sense](https://github.com/Divyanshu9822/fhir-sense)**, 0.1.0. Finds valid records that make no sense. Written by the author of this benchmark.
+**[fhir-sense 0.1](https://github.com/Divyanshu9822/fhir-sense)**, 0.1.0. Finds valid records that make no sense. Written by the author of this benchmark.
 
 ```
 fhir-sense check DIR --as-of 2026-12-01 --json OUT

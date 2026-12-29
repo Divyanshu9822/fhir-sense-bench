@@ -14,7 +14,7 @@ the makers of the others have not reviewed the results.
 
 ## By severity
 
-| Severity | Cumulus data metrics | fhir-sense | HL7 validator |
+| Severity | Cumulus data metrics | fhir-sense 0.1 | HL7 validator |
 | --- | --- | --- | --- |
 | High | 10 of 140, 7% (4% to 13%) | 128 of 140, 91% (86% to 95%) | 13 of 140, 9% (6% to 15%) |
 | Medium | 30 of 80, 38% (28% to 48%) | 60 of 80, 75% (65% to 83%) | 18 of 80, 22% (15% to 33%) |
@@ -26,7 +26,7 @@ The brackets hold the 95% range.
 
 ### Codes and their text
 
-| Error | Cumulus data metrics | fhir-sense | HL7 validator |
+| Error | Cumulus data metrics | fhir-sense 0.1 | HL7 validator |
 | --- | --- | --- | --- |
 | Drug code and drug text name different medicines | No check | 10 of 10 | No check |
 | Lab code and lab text name different tests | No check | 8 of 10 | 3 of 10 |
@@ -34,7 +34,7 @@ The brackets hold the 95% range.
 
 ### Units and scale
 
-| Error | Cumulus data metrics | fhir-sense | HL7 validator |
+| Error | Cumulus data metrics | fhir-sense 0.1 | HL7 validator |
 | --- | --- | --- | --- |
 | Numeric result without a unit | No check | No check | 8 of 10 |
 | Unit measures a different kind of quantity than the test | No check | No check | 10 of 10 |
@@ -43,7 +43,7 @@ The brackets hold the 95% range.
 
 ### The patient's own history
 
-| Error | Cumulus data metrics | fhir-sense | HL7 validator |
+| Error | Cumulus data metrics | fhir-sense 0.1 | HL7 validator |
 | --- | --- | --- | --- |
 | Lab result ten times too high | No check | 10 of 10 | No check |
 | Lab result ten times too low | No check | 10 of 10 | No check |
@@ -52,7 +52,7 @@ The brackets hold the 95% range.
 
 ### Contradictions between facts
 
-| Error | Cumulus data metrics | fhir-sense | HL7 validator |
+| Error | Cumulus data metrics | fhir-sense 0.1 | HL7 validator |
 | --- | --- | --- | --- |
 | Height and weight entered in each other's place | No check | 10 of 10 | No check |
 | BMI does not follow from height and weight | No check | 10 of 10 | No check |
@@ -64,7 +64,7 @@ The brackets hold the 95% range.
 
 ### Duplicates and timing
 
-| Error | Cumulus data metrics | fhir-sense | HL7 validator |
+| Error | Cumulus data metrics | fhir-sense 0.1 | HL7 validator |
 | --- | --- | --- | --- |
 | Same result stored twice under different ids | No check | 10 of 10 | No check |
 | Same active problem on the problem list twice | No check | 10 of 10 | No check, 10 noticed |
@@ -78,7 +78,7 @@ The brackets hold the 95% range.
 
 Lower is better.
 
-| Believable record | Cumulus data metrics | fhir-sense | HL7 validator |
+| Believable record | Cumulus data metrics | fhir-sense 0.1 | HL7 validator |
 | --- | --- | --- | --- |
 | Prenatal scan stored in the baby's record | 10 of 10 | 0 of 10 | 0 of 10 |
 | All traps | 10 of 250, 4% (2% to 7%) | 0 of 250, 0% (0% to 2%) | 0 of 250, 0% (0% to 2%) |
@@ -94,7 +94,7 @@ No tool flagged the other 24 kinds.
 cumulus-library build --db-type duckdb --load-ndjson-dir DIR --target data_metrics
 ```
 
-**[fhir-sense](https://github.com/Divyanshu9822/fhir-sense)**, 0.1.0. Finds valid records that make no sense. Written by the author of this benchmark.
+**[fhir-sense 0.1](https://github.com/Divyanshu9822/fhir-sense)**, 0.1.0. Finds valid records that make no sense. Written by the author of this benchmark.
 
 ```
 fhir-sense check DIR --as-of 2026-12-01 --json OUT

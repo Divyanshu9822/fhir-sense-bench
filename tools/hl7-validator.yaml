@@ -11,3 +11,4 @@ explains:
   lab-code-text-mismatch: ["either the code or the unit is wrong"]
   unit-missing: ["requires units"]
   unit-wrong-kind: ["either the code or the unit is wrong"]
+  mass-unit-on-moles-test: ["either the code or the unit is wrong"]

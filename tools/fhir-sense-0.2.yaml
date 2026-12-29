@@ -1,0 +1,36 @@
+name: fhir-sense 0.2
+version: 0.2.0
+url: https://github.com/Divyanshu9822/fhir-sense
+purpose: Finds valid records that make no sense. Written by the author of this benchmark.
+command: fhir-sense check DIR --as-of 2026-12-01 --json OUT
+# Which of its rules count as naming the right problem.
+explains:
+  adult-height-jump: ["^adult-height-jump$"]
+  bmi-mismatch: ["^bmi-mismatch$"]
+  dose-text-mismatch: ["^dose-text-mismatch$"]
+  drug-active-and-stopped: ["^order-active-and-ended$"]
+  drug-code-text-mismatch: ["^drug-name-mismatch$"]
+  duplicate-patient: ["^duplicate-patient$"]
+  duplicate-problem: ["^duplicate-problem$"]
+  duplicate-result: ["^duplicate-result$"]
+  event-before-birth: ["^event-before-birth$"]
+  far-future-date: ["^future-date$"]
+  height-weight-swapped: ["^height-weight-swapped$"]
+  issued-before-collected: ["^issued-before-collected$"]
+  lab-code-text-mismatch: ["^lab-name-mismatch$"]
+  lab-tenfold-high: ["^lab-tenfold$"]
+  lab-tenfold-low: ["^lab-tenfold$"]
+  no-known-allergy-conflict: ["^no-known-allergy-conflict$"]
+  order-after-death: ["^order-after-death$"]
+  pounds-as-kilograms: ["^weight-in-pounds$"]
+  sex-condition-conflict: ["^condition-sex-conflict$"]
+  unit-wrong-scale: ["^lab-unit-scale$"]
+  weight-digit-error: ["^weight-decimal$"]
+  blood-group-changed: ["^blood-group-changed$"]
+  diastolic-above-systolic: ["^diastolic-above-systolic$"]
+  final-without-result: ["^final-without-result$"]
+  mass-unit-on-moles-test: ["^lab-unit-kind$"]
+  overlapping-hospital-stays: ["^overlapping-hospital-stays$"]
+  part-larger-than-total: ["^part-larger-than-total$"]
+  unit-wrong-kind: ["^lab-unit-kind$"]
+  unit-wrong-throughout: ["^lab-unit-scale$"]

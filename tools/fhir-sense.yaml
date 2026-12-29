@@ -1,4 +1,4 @@
-name: fhir-sense
+name: fhir-sense 0.1
 version: 0.1.0
 url: https://github.com/Divyanshu9822/fhir-sense
 purpose: Finds valid records that make no sense. Written by the author of this benchmark.
@@ -26,3 +26,4 @@ explains:
   sex-condition-conflict: ["^condition-sex-conflict$"]
   unit-wrong-scale: ["^lab-unit-scale$"]
   weight-digit-error: ["^weight-decimal$"]
+  unit-wrong-throughout: ["^lab-unit-scale$"]
