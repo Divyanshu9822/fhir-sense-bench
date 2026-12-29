@@ -119,6 +119,10 @@ class _Models:
     def __init__(self, charts: list[Chart]):
         self.copies: dict[str, str] = {}
         everything = [record for chart in charts for record in chart.records]
+        self.any_allergy = next(r for r in everything if r["resourceType"] == "AllergyIntolerance")
+        self.tablet_order = next(
+            r for r in everything if r["resourceType"] == "MedicationRequest" and _has_tablets(r)
+        )
         self._by_type = {
             "Condition": _first(everything, "Condition", "encounter"),
             "MedicationRequest": _first(everything, "MedicationRequest", "encounter"),
@@ -177,10 +181,11 @@ class _Models:
         repeat: dict,
     ) -> Record:
         added = self.add(chart, rng, "MedicationRequest", drug, visit)
+        self.copies[added["id"]] = self.tablet_order["id"]
         for field in ("reasonReference", "reasonCode", "dispenseRequest", "note"):
             added.pop(field, None)
         added |= {"status": "active", "intent": "order", "authoredOn": visit["period"]["start"]}
-        dose = {"value": tablets, "unit": "tablet", "system": UCUM, "code": "{tbl}"}
+        dose = {"value": tablets, "unit": "{tbl}", "system": UCUM, "code": "{tbl}"}
         added["dosageInstruction"] = [
             {"text": text, "timing": {"repeat": repeat}, "doseAndRate": [{"doseQuantity": dose}]}
         ]
@@ -316,7 +321,7 @@ def _negative_test(models, chart, rng, is_resolved) -> Change | None:
     ):
         return None
     first, second = rng.choice(pairs)
-    entry = _allergy(chart, rng, PENICILLIN, first, "resolved" if is_resolved else "active")
+    entry = _allergy(models, chart, rng, PENICILLIN, first, "resolved" if is_resolved else "active")
     test = _procedure(chart, rng, ALLERGY_TEST, second)
     test["code"]["text"] = "Oral amoxicillin challenge for penicillin allergy"
     test["performedDateTime"] = second["period"]["start"]
@@ -324,7 +329,7 @@ def _negative_test(models, chart, rng, is_resolved) -> Change | None:
     test["outcome"]["text"] = "Negative, amoxicillin tolerated without reaction"
     records = [entry]
     if is_resolved:
-        records.append(_allergy(chart, rng, SULFONAMIDE, first, "active"))
+        records.append(_allergy(models, chart, rng, SULFONAMIDE, first, "active"))
     return Change(
         tuple(r["id"] for r in records),
         f"penicillin allergy {'resolved' if is_resolved else 'still active'} after a negative test",
@@ -527,7 +532,9 @@ def _labs_of(chart: Chart, visit: Record) -> list[Record]:
     ]
 
 
-def _allergy(chart: Chart, rng: Random, name: tuple, visit: Record, status: str) -> Record:
+def _allergy(
+    models: _Models, chart: Chart, rng: Random, name: tuple, visit: Record, status: str
+) -> Record:
     entry = {
         "resourceType": "AllergyIntolerance",
         "id": chart.new_id(rng),
@@ -542,6 +549,7 @@ def _allergy(chart: Chart, rng: Random, name: tuple, visit: Record, status: str)
         "recordedDate": visit["period"]["start"],
     }
     chart.records.append(entry)
+    models.copies[entry["id"]] = models.any_allergy["id"]
     return entry
 
 
@@ -556,6 +564,14 @@ def _procedure(chart: Chart, rng: Random, name: tuple, visit: Record) -> Record:
     }
     chart.records.append(procedure)
     return procedure
+
+
+def _has_tablets(order: Record) -> bool:
+    return any(
+        dose.get("doseQuantity", {}).get("code") == "{tbl}"
+        for dosage in order.get("dosageInstruction", [])
+        for dose in dosage.get("doseAndRate", [])
+    )
 
 
 def _first(records: list[Record], kind: str, field: str) -> Record:

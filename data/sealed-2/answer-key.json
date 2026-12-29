@@ -200,7 +200,9 @@
    ],
    "note": "penicillin allergy still active after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "621f1da1-7f61-0eb4-90b9-c238c18e713b": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "621f1da1-7f61-0eb4-917f-a459b99e1ae3"
    ]
@@ -214,7 +216,9 @@
    ],
    "note": "penicillin allergy still active after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "ebb041f1-2411-fa94-a48e-76d42c956545": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "ebb041f1-2411-fa94-adc4-170bd10e964e"
    ]
@@ -228,7 +232,9 @@
    ],
    "note": "penicillin allergy still active after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "15da9599-7129-d513-9260-bbaf618acb3e": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "15da9599-7129-d513-aba0-c4d619b9de9e"
    ]
@@ -242,7 +248,9 @@
    ],
    "note": "penicillin allergy still active after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "77fc71d5-1368-034a-8f4a-6b4cff754104": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "77fc71d5-1368-034a-bd9c-cfa2550128ee"
    ]
@@ -256,7 +264,9 @@
    ],
    "note": "penicillin allergy still active after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "d8073da8-7a9f-c3c5-bf09-5125c08a9834": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "d8073da8-7a9f-c3c5-92f4-ad5881baf6c9"
    ]
@@ -270,7 +280,9 @@
    ],
    "note": "penicillin allergy still active after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "e3f7a1e5-febf-0d63-b382-d55fe38ad940": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "e3f7a1e5-febf-0d63-bf07-335b4088e7d1"
    ]
@@ -284,7 +296,9 @@
    ],
    "note": "penicillin allergy still active after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "db6ff674-6d68-afe9-b37c-fc89ae8dd304": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "db6ff674-6d68-afe9-a514-d494e0736ad3"
    ]
@@ -298,7 +312,9 @@
    ],
    "note": "penicillin allergy still active after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "1e6560c0-6259-24fd-be83-45af50c6f215": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "1e6560c0-6259-24fd-a4ee-525d58dcc71a"
    ]
@@ -312,7 +328,9 @@
    ],
    "note": "penicillin allergy still active after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "ad6de608-5cf4-d539-bcd3-cfffa516bc4c": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "ad6de608-5cf4-d539-ad3c-1774015a899c"
    ]
@@ -326,7 +344,9 @@
    ],
    "note": "penicillin allergy still active after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "6bf3da67-9cc5-3ec3-8ad6-fa7d73827430": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "6bf3da67-9cc5-3ec3-ba89-ea7c23ee6237"
    ]
@@ -620,7 +640,7 @@
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "5f5089b1-3547-12f3-a518-acc5465894f7": "5f5089b1-3547-12f3-ef87-a6d3e48b8cf6"
+    "5f5089b1-3547-12f3-a518-acc5465894f7": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -634,7 +654,7 @@
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "c7838b77-a8e9-d767-b808-f796a9119fe0": "c7838b77-a8e9-d767-6ba8-f192d6b4fd98"
+    "c7838b77-a8e9-d767-b808-f796a9119fe0": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -648,7 +668,7 @@
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "2138f990-be63-0057-bfdf-5f09aa1ff412": "2138f990-be63-0057-6f29-aa041247cdcb"
+    "2138f990-be63-0057-bfdf-5f09aa1ff412": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -662,7 +682,7 @@
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "bcf63b29-5dd5-71cc-9bb0-2dc13943a55c": "bcf63b29-5dd5-71cc-5e41-b59d8e2c7a03"
+    "bcf63b29-5dd5-71cc-9bb0-2dc13943a55c": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -676,7 +696,7 @@
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "ea893011-edf0-93b8-889c-b738a32fd2a3": "ea893011-edf0-93b8-d8d4-1c79a0e63c2a"
+    "ea893011-edf0-93b8-889c-b738a32fd2a3": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -690,7 +710,7 @@
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "30373e9d-e93e-f0a8-b3f5-7654c8eb77f9": "30373e9d-e93e-f0a8-90c3-c38053b10e03"
+    "30373e9d-e93e-f0a8-b3f5-7654c8eb77f9": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -704,7 +724,7 @@
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "35ac7f26-854f-ef7c-95b5-8750b289e10e": "35ac7f26-854f-ef7c-4d36-1399e6f8f475"
+    "35ac7f26-854f-ef7c-95b5-8750b289e10e": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -718,7 +738,7 @@
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "10bd5f7a-36d7-73ba-bcbd-19e47c4c01b0": "10bd5f7a-36d7-73ba-cf57-2d01f2bbdcd7"
+    "10bd5f7a-36d7-73ba-bcbd-19e47c4c01b0": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -732,7 +752,7 @@
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "949036a7-c9ca-b2d8-9743-7bd323459eb3": "949036a7-c9ca-b2d8-e491-b3559d5f95d8"
+    "949036a7-c9ca-b2d8-9743-7bd323459eb3": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -746,7 +766,7 @@
    "note": "hydroxyzine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "9d2db05e-375c-a2b2-a82b-58ee1ecda2f4": "9d2db05e-375c-a2b2-ec7e-796dafaa25bc"
+    "9d2db05e-375c-a2b2-a82b-58ee1ecda2f4": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -1094,7 +1114,7 @@
    "note": "type 2 active, type 1 active",
    "variant": "",
    "copies": {
-    "4a10133e-3d9e-d74d-9d6d-907d7c4b14b6": "4a10133e-3d9e-d74d-932b-a69489f21079",
+    "4a10133e-3d9e-d74d-9d6d-907d7c4b14b6": "0087a359-e933-9d9e-dd84-6851da9367bb",
     "4a10133e-3d9e-d74d-a23e-fb312245ebe6": "4a10133e-3d9e-d74d-cb96-15ed738a91ae"
    },
    "also_changed": [
@@ -1112,7 +1132,7 @@
    "note": "type 2 active, type 1 active",
    "variant": "",
    "copies": {
-    "360b1ab5-de3c-f9e8-bbae-49b29b3fc799": "360b1ab5-de3c-f9e8-c21e-cf6c9a009e99",
+    "360b1ab5-de3c-f9e8-bbae-49b29b3fc799": "0087a359-e933-9d9e-dd84-6851da9367bb",
     "360b1ab5-de3c-f9e8-b8b3-59557b733bf1": "360b1ab5-de3c-f9e8-8c77-bef7c106f829"
    },
    "also_changed": [
@@ -1130,7 +1150,7 @@
    "note": "type 2 active, type 1 active",
    "variant": "",
    "copies": {
-    "6fb3efbe-2f7e-6a53-a9a2-6c398893990a": "6fb3efbe-2f7e-6a53-5970-069a2fd431e8",
+    "6fb3efbe-2f7e-6a53-a9a2-6c398893990a": "0087a359-e933-9d9e-dd84-6851da9367bb",
     "6fb3efbe-2f7e-6a53-8afd-5d09a83ec629": "6fb3efbe-2f7e-6a53-30da-82097085423f"
    },
    "also_changed": [
@@ -1163,7 +1183,7 @@
    "note": "type 2 active, type 1 active",
    "variant": "",
    "copies": {
-    "5f6de80d-b14e-e97e-92ea-280db6874f90": "5f6de80d-b14e-e97e-fa4f-091459b4c2dc",
+    "5f6de80d-b14e-e97e-92ea-280db6874f90": "0087a359-e933-9d9e-dd84-6851da9367bb",
     "5f6de80d-b14e-e97e-9227-23177d9f6e19": "5f6de80d-b14e-e97e-3c1d-91bbbbffc9c8"
    },
    "also_changed": [
@@ -1181,7 +1201,7 @@
    "note": "type 2 active, type 1 active",
    "variant": "",
    "copies": {
-    "e35b32ca-d145-d543-8686-586d1582ef89": "e35b32ca-d145-d543-3ab3-4d07faf56efb",
+    "e35b32ca-d145-d543-8686-586d1582ef89": "0087a359-e933-9d9e-dd84-6851da9367bb",
     "e35b32ca-d145-d543-8cf6-1f20e1289243": "e35b32ca-d145-d543-f244-375e8b9fe756"
    },
    "also_changed": [
@@ -1244,7 +1264,7 @@
    "variant": "",
    "copies": {
     "628f4872-a778-1373-b198-d3a6d5d3ec2d": "628f4872-a778-1373-334e-e426ae9b0f2a",
-    "628f4872-a778-1373-a41e-cacf4f6673d5": "628f4872-a778-1373-7e77-21d28e56d65b"
+    "628f4872-a778-1373-a41e-cacf4f6673d5": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "628f4872-a778-1373-b198-d3a6d5d3ec2d"
@@ -1261,7 +1281,7 @@
    "variant": "",
    "copies": {
     "20f6d8e6-6cd1-731a-9832-43524b46e01d": "20f6d8e6-6cd1-731a-00d0-3f2af0e973b9",
-    "20f6d8e6-6cd1-731a-9fa9-224ce804e3c4": "20f6d8e6-6cd1-731a-9dca-d447d623067f"
+    "20f6d8e6-6cd1-731a-9fa9-224ce804e3c4": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "20f6d8e6-6cd1-731a-9832-43524b46e01d"
@@ -1278,7 +1298,7 @@
    "variant": "",
    "copies": {
     "5bb2e329-cf0a-52ef-bc92-81137bb221bf": "5bb2e329-cf0a-52ef-ad60-8a9aac658e7f",
-    "5bb2e329-cf0a-52ef-8ab3-de8e16877664": "5bb2e329-cf0a-52ef-4141-1013ec57e39a"
+    "5bb2e329-cf0a-52ef-8ab3-de8e16877664": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "5bb2e329-cf0a-52ef-bc92-81137bb221bf"
@@ -1295,7 +1315,7 @@
    "variant": "",
    "copies": {
     "b0abbde1-b01e-91b6-946e-2a263914b025": "b0abbde1-b01e-91b6-481f-b0248aedfbe7",
-    "b0abbde1-b01e-91b6-8190-d72d342026fe": "b0abbde1-b01e-91b6-8101-c3788ffa320e"
+    "b0abbde1-b01e-91b6-8190-d72d342026fe": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "b0abbde1-b01e-91b6-946e-2a263914b025"
@@ -1312,7 +1332,7 @@
    "variant": "",
    "copies": {
     "64455fd5-3727-1c50-833f-cafa0cd184f6": "64455fd5-3727-1c50-acc0-48d24106d45c",
-    "64455fd5-3727-1c50-887d-f421ca22a1d0": "64455fd5-3727-1c50-3894-71644871ff4c"
+    "64455fd5-3727-1c50-887d-f421ca22a1d0": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "64455fd5-3727-1c50-833f-cafa0cd184f6"
@@ -1329,7 +1349,7 @@
    "variant": "",
    "copies": {
     "9a955931-9b52-a885-86dd-8ddda97f20ae": "9a955931-9b52-a885-5e37-8c4b9122dec4",
-    "9a955931-9b52-a885-b351-aba6ecb3552c": "9a955931-9b52-a885-7b35-79aa1c2aaf33"
+    "9a955931-9b52-a885-b351-aba6ecb3552c": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "9a955931-9b52-a885-86dd-8ddda97f20ae"
@@ -1346,7 +1366,7 @@
    "variant": "",
    "copies": {
     "038a4a9e-905b-8ab6-8bd7-1cb0dc6a67f4": "038a4a9e-905b-8ab6-ed5e-1e5a3f2b10f5",
-    "038a4a9e-905b-8ab6-805d-0bc75d70c1b5": "038a4a9e-905b-8ab6-aa55-2936dd77646a"
+    "038a4a9e-905b-8ab6-805d-0bc75d70c1b5": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "038a4a9e-905b-8ab6-8bd7-1cb0dc6a67f4"
@@ -1363,7 +1383,7 @@
    "variant": "",
    "copies": {
     "2a874ecc-f5bf-cc04-8729-786b2511ebff": "2a874ecc-f5bf-cc04-3940-5813c6d40e38",
-    "2a874ecc-f5bf-cc04-b969-6b5e1a29c06e": "2a874ecc-f5bf-cc04-dab9-7d72903a622d"
+    "2a874ecc-f5bf-cc04-b969-6b5e1a29c06e": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "2a874ecc-f5bf-cc04-8729-786b2511ebff"
@@ -1380,7 +1400,7 @@
    "variant": "",
    "copies": {
     "2b54a2a1-7ad3-6044-b091-81c894afb6da": "2b54a2a1-7ad3-6044-1e49-efea3e1e561a",
-    "2b54a2a1-7ad3-6044-97b2-f94445e67620": "2b54a2a1-7ad3-6044-affb-09e917b625ef"
+    "2b54a2a1-7ad3-6044-97b2-f94445e67620": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "2b54a2a1-7ad3-6044-b091-81c894afb6da"
@@ -1397,7 +1417,7 @@
    "variant": "",
    "copies": {
     "f6e47689-c57f-716d-b386-5fedfd90b781": "f6e47689-c57f-716d-ec11-44a34999f975",
-    "f6e47689-c57f-716d-b78c-08fe58979a77": "f6e47689-c57f-716d-1086-5690b2792d34"
+    "f6e47689-c57f-716d-b78c-08fe58979a77": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "f6e47689-c57f-716d-b386-5fedfd90b781"
@@ -1413,7 +1433,7 @@
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "115362af-b27b-9fec-894e-0e8735279ab0": "115362af-b27b-9fec-0fe0-f6ca7e8f2de3"
+    "115362af-b27b-9fec-894e-0e8735279ab0": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -1427,7 +1447,7 @@
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "c3fec866-435e-7411-b794-79a418b60364": "c3fec866-435e-7411-79be-b2f46c4f9fff"
+    "c3fec866-435e-7411-b794-79a418b60364": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -1441,7 +1461,7 @@
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "1d2b57a9-230a-3363-a100-7fcdff10f402": "1d2b57a9-230a-3363-9ec6-931d35a53245"
+    "1d2b57a9-230a-3363-a100-7fcdff10f402": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -1455,7 +1475,7 @@
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "f1fa5b55-35ee-bdd7-852d-b6c6d3c1952e": "f1fa5b55-35ee-bdd7-1ce2-0583f2d03d63"
+    "f1fa5b55-35ee-bdd7-852d-b6c6d3c1952e": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -1469,7 +1489,7 @@
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "ad545c89-1f38-30cb-adad-c370d46a218c": "ad545c89-1f38-30cb-0aa1-1c30758f8a10"
+    "ad545c89-1f38-30cb-adad-c370d46a218c": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -1483,7 +1503,7 @@
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "9fe7fea8-f0c9-ba6d-986d-3f8830057422": "9fe7fea8-f0c9-ba6d-ee6e-6a7e9213c963"
+    "9fe7fea8-f0c9-ba6d-986d-3f8830057422": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -1497,7 +1517,7 @@
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "49a42ef0-bf35-e520-b3b5-ade019ef744e": "49a42ef0-bf35-e520-b9a5-80ea6f0d0d31"
+    "49a42ef0-bf35-e520-b3b5-ade019ef744e": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -1511,7 +1531,7 @@
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "16ad501c-1395-b8d0-83f4-9e29942013ba": "16ad501c-1395-b8d0-a6c5-097df56f6fa0"
+    "16ad501c-1395-b8d0-83f4-9e29942013ba": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -1525,7 +1545,7 @@
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "d57ba3df-f561-49ed-9483-a290792d6ce3": "d57ba3df-f561-49ed-f101-1b9357e7e52b"
+    "d57ba3df-f561-49ed-9483-a290792d6ce3": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -1539,7 +1559,7 @@
    "note": "hydralazine hydrochloride 25 MG Oral Tablet for high blood pressure",
    "variant": "",
    "copies": {
-    "83bbea76-d373-fee6-82ff-6a5ea2aa20b5": "83bbea76-d373-fee6-6c08-ff3d6f24484c"
+    "83bbea76-d373-fee6-82ff-6a5ea2aa20b5": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": []
   },
@@ -1554,7 +1574,7 @@
    "variant": "",
    "copies": {
     "017a99e7-8fb0-b790-a57b-461a9135034f": "017a99e7-8fb0-b790-8fba-369b335dd18d",
-    "017a99e7-8fb0-b790-b90c-522727ad2fd5": "017a99e7-8fb0-b790-5937-0fd87f2d10e7"
+    "017a99e7-8fb0-b790-b90c-522727ad2fd5": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "017a99e7-8fb0-b790-a57b-461a9135034f"
@@ -1571,7 +1591,7 @@
    "variant": "",
    "copies": {
     "fb210477-8d2a-4090-8163-dfa23263fbf5": "fb210477-8d2a-4090-796b-0d2dc299264a",
-    "fb210477-8d2a-4090-8c9a-14379a993e0d": "fb210477-8d2a-4090-13df-71bdab139db0"
+    "fb210477-8d2a-4090-8c9a-14379a993e0d": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "fb210477-8d2a-4090-8163-dfa23263fbf5"
@@ -1588,7 +1608,7 @@
    "variant": "",
    "copies": {
     "cfa7438c-da8d-45a8-ae3a-051e98f4b57c": "cfa7438c-da8d-45a8-7978-1458a1cc665c",
-    "cfa7438c-da8d-45a8-9f7c-abacb335c79c": "cfa7438c-da8d-45a8-4bb3-e484cfb94389"
+    "cfa7438c-da8d-45a8-9f7c-abacb335c79c": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "cfa7438c-da8d-45a8-ae3a-051e98f4b57c"
@@ -1605,7 +1625,7 @@
    "variant": "",
    "copies": {
     "194c0fb6-eab5-ea4a-a001-e0dd5a64ea82": "194c0fb6-eab5-ea4a-2b95-d1558e3e45a0",
-    "194c0fb6-eab5-ea4a-b2af-cf7f0b15232a": "194c0fb6-eab5-ea4a-afbc-f2409993f75d"
+    "194c0fb6-eab5-ea4a-b2af-cf7f0b15232a": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "194c0fb6-eab5-ea4a-a001-e0dd5a64ea82"
@@ -1622,7 +1642,7 @@
    "variant": "",
    "copies": {
     "868fe354-7294-c4cf-899d-726c97625352": "868fe354-7294-c4cf-48e7-62928851d351",
-    "868fe354-7294-c4cf-872f-5638e578e634": "868fe354-7294-c4cf-9292-aac16bd6fe16"
+    "868fe354-7294-c4cf-872f-5638e578e634": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "868fe354-7294-c4cf-899d-726c97625352"
@@ -1639,7 +1659,7 @@
    "variant": "",
    "copies": {
     "023f4f5c-2034-51b9-aff2-8df7b4c169f0": "023f4f5c-2034-51b9-2c73-c10c7addcc7f",
-    "023f4f5c-2034-51b9-8f97-1727fba28af1": "023f4f5c-2034-51b9-a500-96dc33409852"
+    "023f4f5c-2034-51b9-8f97-1727fba28af1": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "023f4f5c-2034-51b9-aff2-8df7b4c169f0"
@@ -1656,7 +1676,7 @@
    "variant": "",
    "copies": {
     "e96732ee-38f8-ded5-a84a-7187a3109d4e": "e96732ee-38f8-ded5-4912-16d09809afc4",
-    "e96732ee-38f8-ded5-bdfa-902b7e92c8d8": "e96732ee-38f8-ded5-a281-45b608e9aa23"
+    "e96732ee-38f8-ded5-bdfa-902b7e92c8d8": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "e96732ee-38f8-ded5-a84a-7187a3109d4e"
@@ -1673,7 +1693,7 @@
    "variant": "",
    "copies": {
     "53328fb9-f210-6129-a732-970e56efe97d": "53328fb9-f210-6129-bc36-d879cc056081",
-    "53328fb9-f210-6129-a075-a1657c70655a": "53328fb9-f210-6129-c386-251a69992bfd"
+    "53328fb9-f210-6129-a075-a1657c70655a": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "53328fb9-f210-6129-a732-970e56efe97d"
@@ -1690,7 +1710,7 @@
    "variant": "",
    "copies": {
     "b4320f06-4582-99dc-a571-352029d1240f": "b4320f06-4582-99dc-dd88-b9710f78c9fd",
-    "b4320f06-4582-99dc-8181-3b511d5eb77d": "b4320f06-4582-99dc-e263-28c7f2a42cd8"
+    "b4320f06-4582-99dc-8181-3b511d5eb77d": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "b4320f06-4582-99dc-a571-352029d1240f"
@@ -1707,7 +1727,7 @@
    "variant": "",
    "copies": {
     "c9f12d18-8cb2-68d1-b095-ee55a821612b": "c9f12d18-8cb2-68d1-7003-98b992da5bd3",
-    "c9f12d18-8cb2-68d1-811c-e8f62294dc68": "c9f12d18-8cb2-68d1-a54f-d6f8fccff6bb"
+    "c9f12d18-8cb2-68d1-811c-e8f62294dc68": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "c9f12d18-8cb2-68d1-b095-ee55a821612b"
@@ -1913,7 +1933,10 @@
    ],
    "note": "penicillin allergy resolved after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "42944da7-13f6-019a-bac7-ac8e6fe614fb": "02813ee2-9ddd-6290-3d8b-276f983121df",
+    "42944da7-13f6-019a-949f-1d21accc00f9": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "42944da7-13f6-019a-8451-e453acd59cc3"
    ]
@@ -1928,7 +1951,10 @@
    ],
    "note": "penicillin allergy resolved after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "4e92ba59-366c-7423-93f2-1b87fbe1bff2": "02813ee2-9ddd-6290-3d8b-276f983121df",
+    "4e92ba59-366c-7423-ad3e-f2bd5813a6c2": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "4e92ba59-366c-7423-a801-3a73f6a501c1"
    ]
@@ -1943,7 +1969,10 @@
    ],
    "note": "penicillin allergy resolved after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "15714adc-f6fa-def8-8de2-cfb065ee1be5": "02813ee2-9ddd-6290-3d8b-276f983121df",
+    "15714adc-f6fa-def8-966d-f9c10ae9c934": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "15714adc-f6fa-def8-812b-360dc9b6a0f6"
    ]
@@ -1958,7 +1987,10 @@
    ],
    "note": "penicillin allergy resolved after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "70df52ae-639e-a8a4-8723-ef6b20cfeb55": "02813ee2-9ddd-6290-3d8b-276f983121df",
+    "70df52ae-639e-a8a4-b5d5-647ae11355b1": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "70df52ae-639e-a8a4-8d99-249dd4b13cb9"
    ]
@@ -1973,7 +2005,10 @@
    ],
    "note": "penicillin allergy resolved after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "1c0cd73d-157f-bdc6-ac76-b4d293f66308": "02813ee2-9ddd-6290-3d8b-276f983121df",
+    "1c0cd73d-157f-bdc6-9f2c-85ce13e42246": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "1c0cd73d-157f-bdc6-9dcd-7312075c9c71"
    ]
@@ -1988,7 +2023,10 @@
    ],
    "note": "penicillin allergy resolved after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "f028de54-7eb5-de4a-b2c8-211fd5a7b19d": "02813ee2-9ddd-6290-3d8b-276f983121df",
+    "f028de54-7eb5-de4a-9600-a690c7e29825": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "f028de54-7eb5-de4a-8aa2-39859c375f40"
    ]
@@ -2003,7 +2041,10 @@
    ],
    "note": "penicillin allergy resolved after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "f8daee59-4e0a-7d3a-b9c6-5e228a3aa991": "02813ee2-9ddd-6290-3d8b-276f983121df",
+    "f8daee59-4e0a-7d3a-a13b-76e5892736c9": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "f8daee59-4e0a-7d3a-a9f3-a39fb15ceccd"
    ]
@@ -2018,7 +2059,10 @@
    ],
    "note": "penicillin allergy resolved after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "ab74eaf3-5aa5-a38b-a4f7-7922b5a97856": "02813ee2-9ddd-6290-3d8b-276f983121df",
+    "ab74eaf3-5aa5-a38b-9389-7688a450ad65": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "ab74eaf3-5aa5-a38b-bd2a-882fa98863cb"
    ]
@@ -2033,7 +2077,10 @@
    ],
    "note": "penicillin allergy resolved after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "1fc60603-5ce1-69d5-8a42-f40ac276b5e4": "02813ee2-9ddd-6290-3d8b-276f983121df",
+    "1fc60603-5ce1-69d5-8bd0-e5e9ba97010f": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "1fc60603-5ce1-69d5-a3a4-2a6872ff9179"
    ]
@@ -2048,7 +2095,10 @@
    ],
    "note": "penicillin allergy resolved after a negative test",
    "variant": "",
-   "copies": {},
+   "copies": {
+    "69db10b1-d488-cbf7-9e71-cdbed8740834": "02813ee2-9ddd-6290-3d8b-276f983121df",
+    "69db10b1-d488-cbf7-bc56-bd2426e0d24f": "02813ee2-9ddd-6290-3d8b-276f983121df"
+   },
    "also_changed": [
     "69db10b1-d488-cbf7-88c1-16fce5263165"
    ]
@@ -2302,7 +2352,7 @@
    "variant": "",
    "copies": {
     "1bec2454-3c24-e060-9bce-25f70fcc451f": "1bec2454-3c24-e060-b08c-fd0e562c9d53",
-    "1bec2454-3c24-e060-be54-ff83caab82c0": "1bec2454-3c24-e060-4956-12f5b90354e7"
+    "1bec2454-3c24-e060-be54-ff83caab82c0": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "1bec2454-3c24-e060-9bce-25f70fcc451f"
@@ -2319,7 +2369,7 @@
    "variant": "",
    "copies": {
     "5faf2e65-eba4-fdfb-aba0-6b1c747ed54a": "5faf2e65-eba4-fdfb-6877-98f16df9404c",
-    "5faf2e65-eba4-fdfb-babc-4a628c3f3f80": "5faf2e65-eba4-fdfb-7ed9-fafc28f6f5bc"
+    "5faf2e65-eba4-fdfb-babc-4a628c3f3f80": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "5faf2e65-eba4-fdfb-aba0-6b1c747ed54a"
@@ -2336,7 +2386,7 @@
    "variant": "",
    "copies": {
     "9b80df1d-5113-1c5f-b9de-f31f28dc72aa": "9b80df1d-5113-1c5f-a110-bd91ba1d7bb6",
-    "9b80df1d-5113-1c5f-abf7-3c45887354f8": "9b80df1d-5113-1c5f-1b13-eddd52e6d2fb"
+    "9b80df1d-5113-1c5f-abf7-3c45887354f8": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "9b80df1d-5113-1c5f-b9de-f31f28dc72aa"
@@ -2353,7 +2403,7 @@
    "variant": "",
    "copies": {
     "eaf9b8d2-c530-a66d-8181-9eef68defc41": "eaf9b8d2-c530-a66d-c7fd-353b97dc7985",
-    "eaf9b8d2-c530-a66d-86cf-0eda3bff32f8": "eaf9b8d2-c530-a66d-eea2-b45afdecb1e2"
+    "eaf9b8d2-c530-a66d-86cf-0eda3bff32f8": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "eaf9b8d2-c530-a66d-8181-9eef68defc41"
@@ -2370,7 +2420,7 @@
    "variant": "",
    "copies": {
     "bfff6c53-b564-f687-a74e-67e5b5f2f1ca": "bfff6c53-b564-f687-b0ac-dedab5770280",
-    "bfff6c53-b564-f687-9814-5ed1c4996c87": "bfff6c53-b564-f687-d105-729075faf00b"
+    "bfff6c53-b564-f687-9814-5ed1c4996c87": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "bfff6c53-b564-f687-a74e-67e5b5f2f1ca"
@@ -2387,7 +2437,7 @@
    "variant": "",
    "copies": {
     "a2f7e091-3331-a1db-8aa8-0b2899376556": "a2f7e091-3331-a1db-4d2b-b4d0d04286ec",
-    "a2f7e091-3331-a1db-80ce-8ba59aaf3229": "a2f7e091-3331-a1db-dfdd-04a6ae896ecb"
+    "a2f7e091-3331-a1db-80ce-8ba59aaf3229": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "a2f7e091-3331-a1db-8aa8-0b2899376556"
@@ -2404,7 +2454,7 @@
    "variant": "",
    "copies": {
     "10864a32-18f2-dd54-b7d7-86a2b68a1594": "10864a32-18f2-dd54-2010-4e50134419bc",
-    "10864a32-18f2-dd54-bbd4-563e33f0c640": "10864a32-18f2-dd54-8831-7b8cc749494e"
+    "10864a32-18f2-dd54-bbd4-563e33f0c640": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "10864a32-18f2-dd54-b7d7-86a2b68a1594"
@@ -2421,7 +2471,7 @@
    "variant": "",
    "copies": {
     "adb1f66f-a64a-a9a6-acc9-4b439a1e3660": "adb1f66f-a64a-a9a6-ccf2-3762e63f5350",
-    "adb1f66f-a64a-a9a6-8dc1-0a374a7c10e9": "adb1f66f-a64a-a9a6-c6e7-cf9862502e79"
+    "adb1f66f-a64a-a9a6-8dc1-0a374a7c10e9": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "adb1f66f-a64a-a9a6-acc9-4b439a1e3660"
@@ -2438,7 +2488,7 @@
    "variant": "",
    "copies": {
     "4ce70687-9255-f70d-9e8d-895e081eb80f": "4ce70687-9255-f70d-f080-0569f029340b",
-    "4ce70687-9255-f70d-bf88-19ce77701d14": "4ce70687-9255-f70d-29ef-0eac755bd1b1"
+    "4ce70687-9255-f70d-bf88-19ce77701d14": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "4ce70687-9255-f70d-9e8d-895e081eb80f"
@@ -2455,7 +2505,7 @@
    "variant": "",
    "copies": {
     "d55a13b2-db02-2499-806d-7a0ee2cf4b58": "d55a13b2-db02-2499-c21b-578371789aa8",
-    "d55a13b2-db02-2499-b4e3-65981917901d": "d55a13b2-db02-2499-5f17-193777237881"
+    "d55a13b2-db02-2499-b4e3-65981917901d": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "d55a13b2-db02-2499-806d-7a0ee2cf4b58"
@@ -2842,7 +2892,7 @@
    "note": "type 2 active, type 1 refuted",
    "variant": "",
    "copies": {
-    "6558b5aa-3900-230d-acad-956db63e3552": "6558b5aa-3900-230d-f2fe-68c7dc57cd13",
+    "6558b5aa-3900-230d-acad-956db63e3552": "0087a359-e933-9d9e-dd84-6851da9367bb",
     "6558b5aa-3900-230d-afd1-776f5a63b58b": "6558b5aa-3900-230d-e288-a4d31e848d7c"
    },
    "also_changed": [
@@ -2860,7 +2910,7 @@
    "note": "type 2 active, type 1 refuted",
    "variant": "",
    "copies": {
-    "54aa337b-2e2a-e61b-bc0c-4c122331f33f": "54aa337b-2e2a-e61b-7222-7b29b5c953e2",
+    "54aa337b-2e2a-e61b-bc0c-4c122331f33f": "0087a359-e933-9d9e-dd84-6851da9367bb",
     "54aa337b-2e2a-e61b-99a5-774620f28b18": "54aa337b-2e2a-e61b-c30a-05505779dcb3"
    },
    "also_changed": [
@@ -2878,7 +2928,7 @@
    "note": "type 2 active, type 1 refuted",
    "variant": "",
    "copies": {
-    "a744c4c9-0868-4de5-befd-49efc093319a": "a744c4c9-0868-4de5-f4c5-fdaf148b599a",
+    "a744c4c9-0868-4de5-befd-49efc093319a": "0087a359-e933-9d9e-dd84-6851da9367bb",
     "a744c4c9-0868-4de5-8ace-2c149783c4c0": "a744c4c9-0868-4de5-8a05-98d31a902976"
    },
    "also_changed": [
@@ -2956,7 +3006,7 @@
    "note": "type 2 active, type 1 refuted",
    "variant": "",
    "copies": {
-    "3984239d-47d7-6288-969b-1f2b3aac01b9": "3984239d-47d7-6288-12b0-642ef37f9123",
+    "3984239d-47d7-6288-969b-1f2b3aac01b9": "0087a359-e933-9d9e-dd84-6851da9367bb",
     "3984239d-47d7-6288-be4f-24c10f7107bf": "3984239d-47d7-6288-91fc-88634c283c86"
    },
    "also_changed": [
@@ -2974,7 +3024,7 @@
    "variant": "",
    "copies": {
     "d7f7cb2d-a0fe-198b-97ac-efea316feacf": "d7f7cb2d-a0fe-198b-14d8-be61736af5f1",
-    "d7f7cb2d-a0fe-198b-ad7c-0d70daef1d01": "d7f7cb2d-a0fe-198b-0d3a-135c13129e1a"
+    "d7f7cb2d-a0fe-198b-ad7c-0d70daef1d01": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "d7f7cb2d-a0fe-198b-97ac-efea316feacf"
@@ -2991,7 +3041,7 @@
    "variant": "",
    "copies": {
     "828e1731-2823-66aa-a5aa-d4f65e94e8da": "828e1731-2823-66aa-22f1-4ec0b1a45dd4",
-    "828e1731-2823-66aa-b9cb-2e2afe8f1276": "828e1731-2823-66aa-5aa0-7226f3474546"
+    "828e1731-2823-66aa-b9cb-2e2afe8f1276": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "828e1731-2823-66aa-a5aa-d4f65e94e8da"
@@ -3008,7 +3058,7 @@
    "variant": "",
    "copies": {
     "8d8865ba-5cb7-ff28-9042-5fa5954793ea": "8d8865ba-5cb7-ff28-ccd5-56622af32e20",
-    "8d8865ba-5cb7-ff28-840f-662ac8f7c69a": "8d8865ba-5cb7-ff28-7b41-517e7b3168b4"
+    "8d8865ba-5cb7-ff28-840f-662ac8f7c69a": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "8d8865ba-5cb7-ff28-9042-5fa5954793ea"
@@ -3025,7 +3075,7 @@
    "variant": "",
    "copies": {
     "81d82915-d30d-15c9-b430-533673295740": "81d82915-d30d-15c9-3dbc-543884f1c06e",
-    "81d82915-d30d-15c9-834f-19532d6c3517": "81d82915-d30d-15c9-60fb-ebb754f3ebea"
+    "81d82915-d30d-15c9-834f-19532d6c3517": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "81d82915-d30d-15c9-b430-533673295740"
@@ -3042,7 +3092,7 @@
    "variant": "",
    "copies": {
     "adacfb02-93c9-5c83-94cc-1c9836d7e6ef": "adacfb02-93c9-5c83-a427-32b5d743e189",
-    "adacfb02-93c9-5c83-83b7-9e1dca4369ef": "adacfb02-93c9-5c83-04ef-251b84e2d1ca"
+    "adacfb02-93c9-5c83-83b7-9e1dca4369ef": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "adacfb02-93c9-5c83-94cc-1c9836d7e6ef"
@@ -3059,7 +3109,7 @@
    "variant": "",
    "copies": {
     "13515093-8c1a-16be-bba5-66cfc153f6a3": "13515093-8c1a-16be-ab74-88a1ba77d3eb",
-    "13515093-8c1a-16be-989d-512c08009d84": "13515093-8c1a-16be-7650-403fdde78014"
+    "13515093-8c1a-16be-989d-512c08009d84": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "13515093-8c1a-16be-bba5-66cfc153f6a3"
@@ -3076,7 +3126,7 @@
    "variant": "",
    "copies": {
     "e6b1de7f-ee40-47f5-9ca8-6c274f21a707": "e6b1de7f-ee40-47f5-f30f-cc2c809d15d5",
-    "e6b1de7f-ee40-47f5-bc22-1ea6fed59fb6": "e6b1de7f-ee40-47f5-fbe5-a860ea85ce58"
+    "e6b1de7f-ee40-47f5-bc22-1ea6fed59fb6": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "e6b1de7f-ee40-47f5-9ca8-6c274f21a707"
@@ -3093,7 +3143,7 @@
    "variant": "",
    "copies": {
     "54a7893b-e719-d725-a818-d78bf240027d": "54a7893b-e719-d725-851a-7aaa91da0433",
-    "54a7893b-e719-d725-bb5a-6dabf6c9e435": "54a7893b-e719-d725-2b43-71902e6ad9f4"
+    "54a7893b-e719-d725-bb5a-6dabf6c9e435": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "54a7893b-e719-d725-a818-d78bf240027d"
@@ -3110,7 +3160,7 @@
    "variant": "",
    "copies": {
     "c261bc71-87a4-ab8f-8e7c-8df522b306e8": "c261bc71-87a4-ab8f-76e2-48aa5128b250",
-    "c261bc71-87a4-ab8f-a32b-516f9aa93519": "c261bc71-87a4-ab8f-8def-3c33b1b1f8ef"
+    "c261bc71-87a4-ab8f-a32b-516f9aa93519": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "c261bc71-87a4-ab8f-8e7c-8df522b306e8"
@@ -3127,7 +3177,7 @@
    "variant": "",
    "copies": {
     "c46d9dfc-62f4-9286-b50b-48827a878c89": "c46d9dfc-62f4-9286-c618-b2888541963b",
-    "c46d9dfc-62f4-9286-8fb7-78845f4dfc61": "c46d9dfc-62f4-9286-c327-aaa4e5d25635"
+    "c46d9dfc-62f4-9286-8fb7-78845f4dfc61": "0087a359-e933-9d9e-dd84-6851da9367bb"
    },
    "also_changed": [
     "c46d9dfc-62f4-9286-b50b-48827a878c89"
