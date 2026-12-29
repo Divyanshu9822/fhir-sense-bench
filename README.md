@@ -1,5 +1,8 @@
 # fhir-sense-bench
 
+[![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](pyproject.toml)
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue)](LICENSE)
+
 **Measures how well a tool finds FHIR records that are valid but wrong.**
 
 A record can follow the HL7® FHIR® standard perfectly and still make no sense:
@@ -12,7 +15,7 @@ A record can follow the HL7® FHIR® standard perfectly and still make no sense:
 
 Mistakes like these have reached real systems. In March 2024 the inspector general of the US Department of Veterans Affairs [reported](https://www.oversight.gov/sites/default/files/oig-reports/VA/vaoig-23-01450-114.pdf) that a software error had sent out wrong medication identifiers, and that data from approximately 120,000 patients was still incorrect. It is not known whether anyone was harmed.
 
-Until a checker is tested on known mistakes, nobody can say what it misses. This benchmark provides that test.
+Until a checker is tested on known mistakes, nobody can say what it misses. This benchmark provides that test, for people who write FHIR checkers or have to choose one.
 
 > A personal project with fictional patients only. Not for patient care. See the [disclaimer](#disclaimer).
 >
@@ -59,24 +62,20 @@ I wrote fhir-sense, chose the mistakes and ran the other two myself. Their maker
 
 ## Test a tool
 
+You need [uv](https://docs.astral.sh/uv/), and the tool you want to test. Clone the repository and run the line for that tool:
+
 ```
+uv sync
 uv run fhir-sense-bench run hl7-validator data/dev --program validator_cli.jar
 uv run fhir-sense-bench run cumulus data/dev --program cumulus-library
 uv run fhir-sense-bench run fhir-sense data/dev --program fhir-sense
-uv run fhir-sense-bench docs
 ```
 
-To add another tool, write a runner in `src/fhir_sense_bench/runners/` that returns findings, and a file in `tools/` that says which of its rules explain which errors.
+The Cumulus line needs `uv sync --extra cumulus` first. `uv run fhir-sense-bench docs` then updates the result pages.
 
-## Work on it
+## Contributing
 
-```
-uv sync --extra cumulus
-uv run fhir-sense-bench check
-uv run pytest
-```
-
-The pages for error types, traps and results are generated. Edit `spec/` or `tools/`, then run `uv run fhir-sense-bench docs`.
+Corrections to how a tool was run or scored are very welcome, above all from the people who make it. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to add a tool, an error type or a trap.
 
 ## Disclaimer
 
