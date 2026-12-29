@@ -31,9 +31,11 @@ Records are stored as NDJSON, one file per resource type, the same layout a FHIR
 
 All round 2 patients are new. Follow-up holds the eight kinds from the first sealed set and two [added later](../spec/follow-up/error_types.yaml).
 
-There are ten of every kind. The first sealed set also holds 15 ordinary results, such as two matching blood groups, so that a rare test on its own gives nothing away. The second holds 20 correct orders for the same reason.
+There are ten of every kind. The first sealed set also holds 15 ordinary results, such as two matching blood groups, so that a rare test on its own gives nothing away. The second holds 20 correct orders for the same reason. Its steps ask for the unit "tablet", but the data says "{tbl}" like every other order. The first run used "tablet", which made the validator comment on the wording of correct orders.
 
-The steps for each sealed kind are in [`spec/sealed/error_types.yaml`](../spec/sealed/error_types.yaml). One of its traps, blood pressure with the lower number listed first, is how Synthea writes every blood pressure anyway, so it tests very little.
+The steps for each sealed kind are in [`spec/sealed/error_types.yaml`](../spec/sealed/error_types.yaml). The second set is in [`spec/sealed-2/error_types.yaml`](../spec/sealed-2/error_types.yaml).
+
+One trap in the first set, blood pressure with the lower number listed first, is how Synthea writes every blood pressure anyway, so it tests very little.
 
 ## How a change is planted
 

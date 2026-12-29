@@ -30,26 +30,26 @@ flowchart LR
 
 - **[25 error types](docs/error-types.md)** in five families, each with a published source.
 - **[25 traps](docs/traps.md)**: records that look wrong but are fine.
-- **[Data](docs/data.md)**: 426 fictional patients in two groups, clean and changed copies of each.
+- **[Data](docs/data.md)**: fictional patients in six sets, clean and changed copies of each.
 - **[Method](docs/method.md)**: scoring, fairness rules and limits.
 
 ## Results
 
-Three sets of data, all in [`data/`](data):
+All six sets of data are in [`data/`](data). Mistakes found and correctly named:
 
-- [Dev](docs/results-dev.md): open while fhir-sense was being written.
-- [Test](docs/results-test.md): new patients, same 25 kinds of mistakes. Generated after the rules were finished.
-- [Sealed](docs/results-sealed.md): eight more kinds of mistakes, kept unread until the rules were finished.
-
-Mistakes found and correctly named:
-
-| Data | Cumulus data metrics | fhir-sense | HL7 validator |
+| Round 1 | Cumulus data metrics | fhir-sense 0.1 | HL7 validator |
 |---|---|---|---|
-| Dev | 40 of 250 | 208 of 250 | 43 of 250 |
-| Test | 40 of 250 | 208 of 250 | 41 of 250 |
-| Sealed | 0 of 80 | 0 of 80 | 0 of 80 |
+| [Dev](docs/results-dev.md): 25 kinds, open while fhir-sense was being written | 40 of 250 | 208 of 250 | 43 of 250 |
+| [Test](docs/results-test.md): the same kinds, new patients | 40 of 250 | 208 of 250 | 41 of 250 |
+| [Sealed](docs/results-sealed.md): 8 kinds, unread until the rules were finished | 0 of 80 | 0 of 80 | 0 of 80 |
 
-fhir-sense finds the kinds of mistakes it was written for, on patients it has never seen. It found none of the sealed kinds, because it has no rules for them. A checker made of rules only finds what someone thought to write down.
+| Round 2, all new patients | Cumulus data metrics | fhir-sense 0.1 | fhir-sense 0.2 | HL7 validator |
+|---|---|---|---|---|
+| [Test-2](docs/results-test-2.md): the same 25 kinds | 40 of 250 | 206 of 250 | 216 of 250 | 44 of 250 |
+| [Follow-up](docs/results-follow-up.md): the first sealed kinds and 2 more | 0 of 100 | 0 of 100 | 68 of 100 | 10 of 100 |
+| [Sealed-2](docs/results-sealed-2.md): 8 more kinds, unread until the rules of 0.2 were finished | 0 of 80 | 0 of 80 | 0 of 80 | 0 of 80 |
+
+fhir-sense finds the kinds of mistakes it has a rule for, on patients it has never seen. Version 0.2 has rules for seven of the ten follow-up kinds, written after I had read them, so that row is not a blind test. The sealed rows are, and it found nothing there either time. A checker made of rules only finds what someone thought to write down.
 
 ### Read this before comparing the tools
 
